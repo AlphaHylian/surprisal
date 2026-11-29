@@ -227,7 +227,8 @@ class Episode(SurprisalScene):
             self.play(FadeOut(grp), run_time=self.rt(0.4))
             items = row(col(icon("trash-2", CORAL, 1.3), T("what it throws away", 34, INK, False)),
                         col(icon("eye", MINT, 1.3), T("why you never notice", 34, INK, False)),
-                        col(icon("search", AMBER, 1.3), T("3 ways to catch it", 34, INK, False)), buff=1.4).move_to(UP * 0.1)
+                        col(icon("search", AMBER, 1.3), T("3 ways to catch it", 34, INK, False)), buff=1.0).move_to(UP * 0.1)
+            fit(items, 12.5, 3)
             self.to_word("throws away")
             self.show(items[0])
             self.to_word("never notice")
@@ -247,8 +248,7 @@ class Episode(SurprisalScene):
             yr = year_stamp("1992", INK, 130).move_to(UP * 0.9)
             self.show(yr)
             self.to_word("Joint")
-            name = row(T("J", 70, AMBER), T("oint", 56, MUTED), T("P", 70, AMBER), T("hotographic", 56, MUTED),
-                       T("E", 70, AMBER), T("xperts", 56, MUTED), T("G", 70, AMBER), T("roup", 56, MUTED), buff=0.05).move_to(DOWN * 0.9)
+            name = row(*[row(T(a, 70, AMBER), T(b, 56, MUTED), buff=0.04) for a, b in (("J", "oint"), ("P", "hotographic"), ("E", "xperts"), ("G", "roup"))], buff=0.35).move_to(DOWN * 0.9)
             fit(name, 12.5, 1.2)
             self.show(name)
             self.to_word("name")
@@ -444,7 +444,7 @@ class Episode(SurprisalScene):
             t = framed(pic(gray_tile(TILE), 3.6, nearest=True), AMBER).move_to(LEFT * 3.8 + DOWN * 0.3)
             self.show(t)
             self.to_word("64 brightness")
-            nums = num_grid(TILE, 24, cell=0.55).move_to(RIGHT * 2.8 + DOWN * 0.3)
+            nums = num_grid(TILE, 22, cell=0.62).move_to(RIGHT * 2.8 + DOWN * 0.3)
             self.play(FadeIn(nums, lag_ratio=0.02), run_time=self.rt(1.0))
             self.to_word("64 bytes")
             self.show(T("64 bytes", 40, MUTED).next_to(nums, UP, buff=0.3))
@@ -505,7 +505,7 @@ class Episode(SurprisalScene):
         with self.beat("d6"):
             self.clear()
             a = framed(pic(gray_tile(TILE), 2.6, nearest=True), AMBER).move_to(LEFT * 4.2)
-            w = num_grid(np.round(TCO), 20, cell=0.42, color_fn=lambda i, j, v: AMBER if abs(v) > 20 else MUTED)
+            w = num_grid(np.round(TCO), 16, cell=0.56, color_fn=lambda i, j, v: AMBER if abs(v) > 20 else MUTED)
             b = framed(pic(gray_tile(idctn(TCO, norm="ortho") + 128), 2.6, nearest=True), MINT).move_to(RIGHT * 4.2)
             self.show(a)
             self.show(w.move_to(ORIGIN))
@@ -516,13 +516,13 @@ class Episode(SurprisalScene):
 
         with self.beat("d7"):
             self.clear()
-            w = num_grid(np.round(TCO), 24, cell=0.55, color_fn=lambda i, j, v: AMBER if abs(v) > 20 else (INK if abs(v) > 5 else DIM))
-            self.show(w.move_to(LEFT * 2.0 + DOWN * 0.3))
+            w = num_grid(np.round(TCO), 22, cell=0.72, color_fn=lambda i, j, v: AMBER if abs(v) > 20 else (INK if abs(v) > 5 else DIM))
+            self.show(w.move_to(LEFT * 2.4 + DOWN * 0.3))
             self.to_word("almost the same")
             corner = SurroundingRectangle(VGroup(*[w[i * 8 + j] for i in range(3) for j in range(3)]), color=AMBER, buff=0.1)
             self.play(Create(corner), run_time=self.rt(0.5))
             self.to_word("nearly all the work")
-            self.show(T("big weights: top left", 44, AMBER).move_to(RIGHT * 4.0 + UP * 0.6))
+            self.show(T("big weights:\ntop left", 44, AMBER).move_to(RIGHT * 4.6 + UP * 0.6))
 
         with self.beat("d8"):
             self.clear()
