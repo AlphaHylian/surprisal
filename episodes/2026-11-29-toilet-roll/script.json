@@ -1,0 +1,81 @@
+{
+  "slug": "toilet-roll",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: when your toilet roll looks half gone, over 60% is already used (HookText Looks half gone. 62.5% used., over a side view of a roll: tube, paper ring, half its thickness shaded); rule out: you're not using more than usual, the roll's thickness lies about what's left; context: a roll is 12 cm across around a 4 cm tube, 4 cm of paper each side (Wikipedia, retail listings); step 1 look from the side, every wrap is a circle, its length is its distance around; step 2 outer wrap 38 cm, inner 13, three times shorter; re-hook: so a centimeter off the outside isn't a centimeter off the inside, how much is in each half?; step 3 every wrap is the same thickness, so the paper is the ring's area; step 4 area goes with radius squared: full 36 - 4 = 32, half thickness 16 - 4 = 12; payoff: 12 of 32, 37.5% left, the long outer wraps went first; CTA checkable comment: down to a quarter of its thickness, how much paper is left? (5 of 32, about 1 in 6). Experiment: CTA comment vs subscribe (comment at 12:00); hook claim at 12:00 (odd day).",
+  "title": "Why your toilet roll runs out faster than it looks",
+  "description": "A toilet roll's thickness lies about how much paper is left. A standard roll is about 12 cm across around a 4 cm tube, so the outer wrap is 38 cm long and the inner one only 13 cm: the outside holds far more paper. With every wrap the same thickness, the paper is proportional to the ring's area, radius squared minus the tube's: 36 - 4 = 32 for a full roll, 16 - 4 = 12 when half the thickness is left. So a roll that looks half gone has 37.5% of its paper left, and 62.5% is used. The same goes for tape, thread and cable on a spool.\n\nNumbers checked in code (verify.py): the ring areas, a wrap-by-wrap sum for three sheet thicknesses, and 100,000 random roll sizes (34-40% left at half thickness in every one). Sources: Wikipedia, Toilet paper (12 cm roll); retail listings for the 1.6 in tube.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "When your toilet roll looks half gone, over 60% of the paper is already used. The outer wraps are three times longer than the inner ones.",
+  "tags": [
+    "toilet paper",
+    "toilet roll",
+    "area of a circle",
+    "geometry",
+    "everyday math",
+    "radius squared",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.35,
+  "facts_checked": [
+    "Average modern roll about 12 cm in diameter, 10 cm wide (https://en.wikipedia.org/wiki/Toilet_paper, fetched 2026-11-29)",
+    "Inner tube about 1.6 in (4 cm) across; listings give 1.6-1.63 in for standard rolls, other sources 1.5-1.77 in (https://www.homenish.com/?p=19902, https://zoro.com/zoro-select-standard-core-2-ply-750-sheets-white-24-pk-tp250/i/G0214270, fetched 2026-11-29)",
+    "Outer wrap 2 pi 6 = 37.7 cm, inner 2 pi 2 = 12.6 cm, ratio 3 (verify.py)",
+    "Ring areas in radius-squared units: full 36 - 4 = 32, half thickness 16 - 4 = 12; 37.5% left, 62.5% used (verify.py)",
+    "Wrap-by-wrap sum for sheet thicknesses 0.08, 0.12, 0.2 mm: 37.5-37.7% left at half thickness (verify.py)",
+    "100,000 random rolls (11-13 cm across, 3.8-4.5 cm tube): 36.3-39.5% left at half thickness (verify.py)",
+    "CTA answer: a quarter of the thickness left (radius 3): 9 - 4 = 5 of 32 = 15.6%, about 1 in 6 (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your toilet roll looks half gone. Over 60% is used.",
+      "caption": "Looks half gone. Over 60% used."
+    },
+    {
+      "id": "ruleout",
+      "say": "You're not using more than usual. The roll is lying to you about what's left."
+    },
+    {
+      "id": "context",
+      "say": "A full roll is 12 centimeters across, wrapped around a 4 centimeter tube. That's 4 centimeters of paper on each side."
+    },
+    {
+      "id": "side",
+      "say": "Look at it from the side. Every wrap is a circle, and its length is the distance around."
+    },
+    {
+      "id": "wraps",
+      "say": "Your outer wrap is 38 centimeters long. Your inner wrap, right on the tube, is only 13. Three times shorter."
+    },
+    {
+      "id": "rehook",
+      "say": "So a centimeter off the outside is not a centimeter off the inside. How much paper is in each half?"
+    },
+    {
+      "id": "area",
+      "say": "Every wrap is the same thickness, so the paper you have is the area of that ring."
+    },
+    {
+      "id": "squares",
+      "say": "And area goes with the radius squared. Full roll: 6 squared minus the tube's 2 squared. 32."
+    },
+    {
+      "id": "half",
+      "say": "Half the thickness: 4 squared minus 2 squared. Just 12."
+    },
+    {
+      "id": "payoff",
+      "say": "12 out of 32. Only 37.5% is left. The long outer wraps went first."
+    },
+    {
+      "id": "cta",
+      "say": "Now your roll is down to a quarter of its thickness. How much paper is left? Put your answer in the comments."
+    }
+  ]
+}

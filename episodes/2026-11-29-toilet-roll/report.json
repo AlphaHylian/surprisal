@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 50.2,
+ "size_mb": 9.7,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9840425531914894,
+ "heard": "Your toilet roll looks half gone. Over 60 % is used. You're not using more than usual. The roll is lying to you about what's left. A full roll is 12 centimeters across, wrapped around a four centimeter tube. That's four centimeters of paper on each side. Look at it from the side. Every wrap is a circle, and its length is the distance around. Your outer wrap is 38 centimeters long. Your inner wrap right on the tube is only 13, three times shorter. So a centimeter off the outside is not a centimeter off the inside. How much paper is in each half? Every wrap is the same thickness, so the paper you have is the area of that ring. An area goes with the radius squared. Full roll, six squared minus the tubes two squared. 32, half the thickness, four squared minus two squared. Just 12, 12 out of 32. Only 37 .5 % is left. The long outer wraps went first. Now your roll is down to a quarter of its thickness. How much paper is left? Put your answer in the comments.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.1,
+ "build_seconds": 160,
+ "draft": false
+}
