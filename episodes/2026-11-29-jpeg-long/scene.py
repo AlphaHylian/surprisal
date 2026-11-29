@@ -148,13 +148,13 @@ def captioned(m, text, color=MUTED, size=34):
     return Group(m, T(text, size, color, bold=False).next_to(m, DOWN, buff=0.2))
 
 
-def num_grid(a, size=26, color_fn=None, cell=0.5):
+def num_grid(a, size=26, color_fn=None, cell=0.5, cell_y=None):
     g = VGroup()
     for i in range(8):
         for j in range(8):
             v = int(a[i, j])
             c = color_fn(i, j, v) if color_fn else INK
-            g.add(M(str(v), size, c).move_to(RIGHT * j * cell + DOWN * i * cell))
+            g.add(M(str(v), size, c).move_to(RIGHT * j * cell + DOWN * i * (cell_y or cell)))
     return g.move_to(ORIGIN)
 
 
@@ -561,14 +561,14 @@ class Episode(SurprisalScene):
 
         with self.beat("q2"):
             self.clear()
-            tab = num_grid(Q50, 26, cell=0.62, color_fn=lambda i, j, v: MINT if v < 30 else (INK if v < 80 else CORAL)).move_to(LEFT * 1.8 + DOWN * 0.3)
+            tab = num_grid(Q50, 24, cell=0.8, cell_y=0.6, color_fn=lambda i, j, v: MINT if v < 30 else (INK if v < 80 else CORAL)).move_to(LEFT * 2.2 + DOWN * 0.3)
             self.show(tab)
             self.to_word("16")
             self.play(Indicate(tab[0], color=AMBER, scale_factor=1.8), run_time=self.rt(0.5))
             self.to_word("99")
             self.play(Indicate(tab[63], color=AMBER, scale_factor=1.8), run_time=self.rt(0.5))
             self.to_word("eyes are weakest")
-            self.show(T("big numbers where\nyour eyes are weakest", 40, CORAL).move_to(RIGHT * 4.4 + DOWN * 0.3))
+            self.show(T("big numbers where\nyour eyes are weakest", 38, CORAL).move_to(RIGHT * 4.6 + DOWN * 0.3))
 
         with self.beat("q3"):
             self.clear()
@@ -635,13 +635,13 @@ class Episode(SurprisalScene):
             self.clear()
             QC = np.full((8, 8), 99)
             QC[:4, :4] = [[17, 18, 24, 47], [18, 21, 26, 66], [24, 26, 56, 99], [47, 66, 99, 99]]
-            tab = num_grid(QC, 26, cell=0.62, color_fn=lambda i, j, v: MINT if v < 30 else (INK if v < 80 else CORAL)).move_to(LEFT * 1.8 + DOWN * 0.3)
+            tab = num_grid(QC, 24, cell=0.8, cell_y=0.6, color_fn=lambda i, j, v: MINT if v < 30 else (INK if v < 80 else CORAL)).move_to(LEFT * 2.2 + DOWN * 0.3)
             self.show(T("color table", 44, AMBER).move_to(UP * 2.4))
             self.show(tab)
             self.to_word("17")
             self.play(Indicate(tab[0], color=AMBER, scale_factor=1.8), run_time=self.rt(0.5))
             self.to_word("rounded harder")
-            self.show(T("color: rounded\neven harder", 44, CORAL).move_to(RIGHT * 4.4))
+            self.show(T("color: rounded\neven harder", 40, CORAL).move_to(RIGHT * 4.7))
 
         with self.beat("q8"):
             self.clear()
