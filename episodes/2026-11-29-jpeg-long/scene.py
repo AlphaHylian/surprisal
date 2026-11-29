@@ -120,12 +120,16 @@ def big(s, color=AMBER, size=150):
     return Text(s, font=FONT_BOLD, color=color, font_size=size)
 
 
+def _grp(mobs):
+    return VGroup(*mobs) if all(isinstance(m, VMobject) for m in mobs) else Group(*mobs)
+
+
 def row(*mobs, buff=0.6):
-    return VGroup(*mobs).arrange(RIGHT, buff=buff)
+    return _grp(mobs).arrange(RIGHT, buff=buff)
 
 
 def col(*mobs, buff=0.35):
-    return VGroup(*mobs).arrange(DOWN, buff=buff)
+    return _grp(mobs).arrange(DOWN, buff=buff)
 
 
 def pic(arr, h=4.0, nearest=False):
