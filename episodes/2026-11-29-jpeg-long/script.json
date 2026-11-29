@@ -1,0 +1,252 @@
+{
+ "slug": "jpeg-long",
+ "format": "long",
+ "series": "tech",
+ "hook_style": "how-to",
+ "hook_type": "claim",
+ "angle": "long-form of the jpeg-tenth Short (24 Nov; the past 7 days' best by engaged views x average view %: 649 x 45.4% = 29,500 at day 4, the only 22-28 Nov Short with an analytics row yet). Chapters: 90% gone (several billion a day by 2015, 1992 standard) / your photo in numbers (3 bytes per pixel, 12 MP = 36 MB, Kodak parrots 1.18 MB raw, 77 KB at q90 = 15x, lossless PNG only 560 KB) / brightness and color (0.299/0.587/0.114, Cb/Cr, 4:2:0, 1.5 bytes per pixel, 38% smaller at q100) + subscribe / 64 patterns (6,144 tiles, DCT basis, Ahmed 1972/1974, lossless, 6 slowest patterns carry 97.5%) + re-hook / the ruthless step (table 16..99, only lossy step, feather tile 12 of 64 survive, error ~2 of 255, 56 zeros average, 43-56 across 6 photos, quality slider scales the table, color table 17..99, 77 / 42 / 12 KB) / packing the zeros (zigzag, end of block replaces 51 zeros, Huffman, 0.85 bits per pixel) / when you can tell (blocking at q10, ringing around text, re-saving same quality stable vs shifting quality 3x the error after 100) / your turn (CTA: 4000x3000 -> 3 million color samples per channel).",
+ "title": "How a JPEG deletes 90% of your photo, step by step",
+ "description": "A JPEG throws away what your eyes are bad at seeing, in four steps. It splits each pixel into brightness and two color channels and keeps color at half width and half height (one sample per 4 pixels), so 3 bytes per pixel become 1.5. It cuts the brightness into 8x8 tiles and rewrites each one as a mix of 64 patterns (the discrete cosine transform, proposed by Nasir Ahmed in 1972). Then it divides each weight by a number from a table (16 for the flat pattern up to 99 for the finest checkerboard) and rounds: most fine-detail weights become zero, the only step that loses anything. Last, it reads each tile in a zigzag, ends it with one end-of-block code, and Huffman-codes the rest. A Kodak test photo of two parrots goes from 1.18 MB raw to 77 KB at quality 90 and 42 KB at quality 75, under one bit per pixel. You can catch it at very low quality (8x8 blocks), around sharp edges and text (ringing), and after many re-saves with changing settings.\n\nNumbers checked in code (verify.py): file sizes at six quality settings, the effect of halving the color, energy in the slowest patterns, zeroed weights in 6 Kodak test photos (43 to 56 of 64 at quality 75), the on-screen tile, zigzag and end-of-block runs, and 100-save re-encoding tests. Photos: Kodak test set (kodim23 and others, r0k.us/graphics/kodak). Sources: en.wikipedia.org/wiki/JPEG, en.wikipedia.org/wiki/Discrete_cosine_transform, en.wikipedia.org/wiki/Chroma_subsampling.",
+ "tags": [
+  "jpeg",
+  "image compression",
+  "discrete cosine transform",
+  "chroma subsampling",
+  "how jpeg works",
+  "huffman coding",
+  "computer science",
+  "math",
+  "maths"
+ ],
+ "music_moods": [
+  "calm"
+ ],
+ "facts_checked": [
+  "JPEG approved September 1992 as ITU-T T.81; Joint Photographic Experts Group; typically 10:1; several billion JPEG images produced every day as of 2015; 4:2:0 halves chroma in both directions; 8x8 blocks; quantization matrix for quality 50 from 16 to 99; zigzag order, run-length, end-of-block, Huffman coding; noise around contrasting edges, blocking; not well suited for line drawings and text; generation loss on recompression (https://en.wikipedia.org/wiki/JPEG, fetched 2026-11-29)",
+  "Nasir Ahmed proposed the DCT for image compression in 1972; Ahmed, Natarajan and Rao published it in 1974 (https://en.wikipedia.org/wiki/JPEG, https://en.wikipedia.org/wiki/Discrete_cosine_transform)",
+  "JFIF luma weights 0.299, 0.587, 0.114 (verify.py; https://en.wikipedia.org/wiki/YCbCr)",
+  "Kodak test images released for unrestricted usage (as understood by the hosting page) (https://r0k.us/graphics/kodak/)",
+  "Parrots (kodim23) 768x512 = 1,179,648 bytes raw; Pillow JPEG q95 118 KB, q90 77 KB (15x), q75 42 KB (28x, 0.85 bits per pixel), q50 28 KB, q10 12 KB (101x); PNG 557 KB (verify.py)",
+  "Quality 100: 4:2:0 file 38% smaller than 4:4:4 (439,668 -> 271,887 bytes), 44.4 dB vs 50.3 dB (verify.py)",
+  "6,144 brightness tiles; 6 lowest DCT patterns carry 97.5% of the energy (verify.py)",
+  "Quality-75 table = half the quality-50 table (IJG scaling); quality 10 = 5x, capped at 255; colour table 17 top-left, 99 in 51 of 64 cells (verify.py)",
+  "Zeros per 64 at quality 75: parrots 56.3; six Kodak photos 43.4-56.3; on-screen tile (row 33, col 56) keeps 12 of 64, mean error 2.3 of 255; after the last nonzero weight, 51.2 zeros on average (verify.py)",
+  "Re-saving 100 times at q75: 37.1 dB after 1, 36.3 after 10 and 100; with quality shifting between 60 and 89: 36.4 -> 26.8 dB, rms error 3.9 -> 11.6, 3.0x (verify.py)",
+  "CTA: 4000 x 3000 with 4:2:0 -> 2000 x 1500 = 3,000,000 samples per colour channel (verify.py)",
+  "On-screen Huffman codes read out of a real libjpeg file's brightness AC table (the standard's Annex K table): a lone +-1 (run 0, size 1) = 00, end of block = 1010, 15 zeros then a size-10 value = 1111111111111110 (verify.py)"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "JPEG deletes about 90% of your photo, and you can't tell.",
+   "chapter": "90% gone"
+  },
+  {
+   "id": "promise",
+   "say": "By the end of this, you'll know exactly what it throws away, why your eyes never notice, and the three ways to catch it in the act."
+  },
+  {
+   "id": "p1",
+   "say": "Almost every photo you've taken, sent or scrolled past today was a JPEG. By 2015, people were making several billion of them every day."
+  },
+  {
+   "id": "p2",
+   "say": "And the trick inside has barely changed since 1992, when a committee called the Joint Photographic Experts Group published it. That's where the name comes from."
+  },
+  {
+   "id": "n1",
+   "say": "Start with what a photo is: a grid of pixels. Each pixel is three numbers. How much red, how much green, how much blue, each from 0 to 255.",
+   "chapter": "Your photo in numbers"
+  },
+  {
+   "id": "n2",
+   "say": "That's one byte per number, three bytes per pixel. Your 12 megapixel phone photo is 36 million bytes before anyone touches it."
+  },
+  {
+   "id": "n3",
+   "say": "We'll follow one real photo the whole way: these two parrots, a standard test picture from Kodak. 768 by 512 pixels. Raw, that's 1.18 megabytes."
+  },
+  {
+   "id": "n4",
+   "say": "Saved as a JPEG at quality 90, it's 77 kilobytes. 15 times smaller. Put the two side by side, and you won't find the difference."
+  },
+  {
+   "id": "n4b",
+   "say": "There are two ways to make a file smaller. Zip-style compression hunts for repeats and loses nothing, but in a photo no two pixels are exactly alike. Saved without losing anything, the parrots only get down to about 560 kilobytes, half. JPEG takes the other road: keep what you'll see, and throw away what you won't."
+  },
+  {
+   "id": "n5",
+   "say": "So where did 14 out of every 15 bytes go? JPEG gets there in four steps, and every one of them is aimed at a weakness in your eyes."
+  },
+  {
+   "id": "c1",
+   "say": "Step one: stop storing red, green and blue. Store brightness and color separately.",
+   "chapter": "Brightness and color"
+  },
+  {
+   "id": "c2",
+   "say": "Brightness is a weighted mix: about 30% of the red, 59% of the green and 11% of the blue. Green counts most, because your eyes are most sensitive to it."
+  },
+  {
+   "id": "c3",
+   "say": "What's left over goes into two color channels. One says how blue the pixel is compared to its brightness. The other says how red."
+  },
+  {
+   "id": "c4",
+   "say": "Look at them separately. The brightness channel is the whole picture in black and white, every feather and every edge. The color channels are soft, blurry blobs."
+  },
+  {
+   "id": "c5",
+   "say": "That matches your eyes. You see fine detail in brightness far better than in color. So step two: keep the color at half the width and half the height."
+  },
+  {
+   "id": "c6",
+   "say": "One color sample for every square of 4 pixels, while brightness keeps all its detail. Three bytes per pixel becomes one and a half. Half the photo is gone before anything clever happens."
+  },
+  {
+   "id": "c7",
+   "say": "Here's the parrot with full color and with a quarter of the color, zoomed right in. Even here, you have to hunt for the difference. At normal size, nobody can."
+  },
+  {
+   "id": "c8",
+   "say": "Measured on this photo at top quality, halving the color makes the file 38% smaller."
+  },
+  {
+   "id": "sub",
+   "say": "If you like finding the math hiding inside everyday things, subscribe. There's a new one twice a day."
+  },
+  {
+   "id": "d1",
+   "say": "Now the brightness. Cut it into tiny tiles, 8 pixels by 8. This photo has 6,144 of them, and from here on, JPEG works on one tile at a time.",
+   "chapter": "64 patterns"
+  },
+  {
+   "id": "d2",
+   "say": "Here's one real tile from the parrot's feathers: 64 brightness numbers. Stored as they are, that's 64 bytes. JPEG rewrites them in a different language."
+  },
+  {
+   "id": "d3",
+   "say": "Take these 64 patterns. The first is flat, the same everywhere. Then come slow waves, left to right and top to bottom. Then faster and faster, all the way down to a fine checkerboard."
+  },
+  {
+   "id": "d4",
+   "say": "Any 8 by 8 tile, any at all, is exactly some mix of these 64 patterns. A bit of this one, minus a bit of that one. So instead of 64 pixels, you store 64 weights."
+  },
+  {
+   "id": "d5",
+   "say": "That's called the discrete cosine transform. Nasir Ahmed proposed it for compressing pictures in 1972, and published it with two colleagues in 1974."
+  },
+  {
+   "id": "d6",
+   "say": "So far, nothing is lost. Run it backwards, and you get the exact same 64 pixels."
+  },
+  {
+   "id": "d7",
+   "say": "But look where the weight goes. In a real photo, neighbouring pixels are almost the same, so the flat pattern and the slow waves do nearly all the work."
+  },
+  {
+   "id": "d8",
+   "say": "Across this whole photo, the 6 slowest patterns, up in the top left corner, carry over 97% of the brightness. The fast stripes in the opposite corner barely matter."
+  },
+  {
+   "id": "rehook",
+   "say": "Same 64 numbers, nothing saved yet. But now the numbers that matter and the numbers that don't sit in different corners. And the next step is built to exploit that."
+  },
+  {
+   "id": "q1",
+   "say": "This is where JPEG really throws things away. Divide each weight by a number from a table, and round to the nearest whole number.",
+   "chapter": "The ruthless step"
+  },
+  {
+   "id": "q2",
+   "say": "The table in the standard starts at 16 for the flat pattern and climbs to 99 for the finest checkerboard. The biggest numbers sit in the corner where your eyes are weakest."
+  },
+  {
+   "id": "q3",
+   "say": "Divide a small weight by 99, round it, and you get zero. Gone for good. This is the only step that loses anything you can't get back. Everything after it is bookkeeping."
+  },
+  {
+   "id": "q4",
+   "say": "Here's our feather tile at quality 75, a common default. Of its 64 weights, only 12 survive. The other 52 are zero."
+  },
+  {
+   "id": "q5",
+   "say": "Rebuild the tile from those 12, and each pixel is off by about 2, out of 255. You'd need software to see it."
+  },
+  {
+   "id": "q6",
+   "say": "Across the whole parrot photo, an average tile keeps 8 numbers and zeros the other 56. Across 6 test photos, between 43 and 56 of every 64 turn to zero, depending on how much fine detail the picture has."
+  },
+  {
+   "id": "q7",
+   "say": "And this is what the quality slider in every app really does: it scales the table. At quality 75, the numbers are halved. At quality 10, they're 5 times bigger, up to a cap of 255."
+  },
+  {
+   "id": "q7b",
+   "say": "The two color channels get a table of their own, with even bigger numbers, from 17 up to 99 almost everywhere. Color gets rounded harder still, for the same reason it was shrunk."
+  },
+  {
+   "id": "q8",
+   "say": "The parrots at quality 90 are 77 kilobytes. At 75, 42. At quality 10, 12 kilobytes, a hundred times smaller than raw. That's where you finally start to see it."
+  },
+  {
+   "id": "z1",
+   "say": "Now JPEG has to write those numbers down. It reads each tile in a zigzag, from the top left corner to the bottom right, slow patterns first.",
+   "chapter": "Packing the zeros"
+  },
+  {
+   "id": "z2",
+   "say": "So the few survivors come out at the start, and the rest is one long run of zeros. A single short code, end of block, says the rest are all zero. In this photo, that one code stands in for 51 zeros on average."
+  },
+  {
+   "id": "z3",
+   "say": "Last, values that come up often get short codes, and rare ones get long codes. It's the same trick zip uses for common letters, called Huffman coding."
+  },
+  {
+   "id": "z4",
+   "say": "Add it all up. The parrots started at 24 bits per pixel. At quality 75, they average 0.85. Less than one bit, for a pixel that needed 24."
+  },
+  {
+   "id": "z5",
+   "say": "Split brightness from color. Shrink the color. Rewrite each tile as 64 patterns. Round off the ones your eyes ignore. That's how a JPEG deletes about 90% of your photo, and you can't tell."
+  },
+  {
+   "id": "f1",
+   "say": "But sometimes you can tell. There are three ways to catch JPEG in the act.",
+   "chapter": "When you can tell"
+  },
+  {
+   "id": "f2",
+   "say": "One: turn the quality right down. Each tile keeps only its flat pattern and maybe one slow wave, and the 8 by 8 grid shows through. A smooth background turns into little squares."
+  },
+  {
+   "id": "f3",
+   "say": "Two: sharp edges. Text, line drawings, a black line on white. A hard edge needs the fast patterns, and those are exactly the ones that got rounded away. So you get a faint ripple around every letter."
+  },
+  {
+   "id": "f4",
+   "say": "That's why screenshots of text look grubby as JPEGs. For text and drawings, a lossless format like PNG wins."
+  },
+  {
+   "id": "f5",
+   "say": "Three: saving again and again. Re-save the parrots 100 times at the same quality, and after the first few saves it barely changes. The same rounding, on numbers that are already rounded, lands in the same place."
+  },
+  {
+   "id": "f6",
+   "say": "But change the settings every time, like a picture passed from app to app, and every save rounds something new. After 100 saves with shifting quality, each pixel is off by about 3 times as much as after one."
+  },
+  {
+   "id": "f7",
+   "say": "That's the crunchy, smeared look of a meme that's been shared a thousand times."
+  },
+  {
+   "id": "y1",
+   "say": "So here's the whole trick once more. Your eyes see detail in brightness, not in color, so keep a quarter of the color. Your eyes miss fine stripes, so rewrite every tile as patterns and round the fine ones to zero. Then write the zeros down cheaply.",
+   "chapter": "Your turn"
+  },
+  {
+   "id": "y2",
+   "say": "Now your turn. Your phone takes a photo 4,000 pixels wide and 3,000 tall. How many color samples does JPEG keep in each of its two color channels? Put your answer in the comments."
+  }
+ ]
+}
