@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 52.2,
+ "size_mb": 9.7,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9789473684210527,
+ "heard": "Late for your flight, sprint on the walkway or on the floor. You'd sprint on the walkway where you're already fast. That's the slower choice. You walk at 1 .4 meters per second. The bell adds half a meter, and you get one sprint at three meters a second for 20 seconds. Sprint on the floor. That's 60 meters in 20 seconds. Walking it takes 43. You saved 23 seconds. Sprint on the belt. Three plus a half is 3 .5. That's 70 meters. Walking there, you'd take 37. You saved only 17. More meters, but less time back. Where did it go? Your sprint adds the same 32 extra meters either way. On the floor, walking those takes 23 seconds. On the belt, it's helping you, so just 17. A meter is worth the most where you're slowest, so spend your effort there. It works backwards, too. Need to tie your shoe. Do it on the belt. It keeps carrying you. Sprint on the floor, rest on the belt. Same sprint, six seconds. Subscribe if you'd have sprinted on the walkway.",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.2,
+ "build_seconds": 183,
+ "draft": false
+}

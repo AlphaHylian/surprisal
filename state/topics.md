@@ -30,6 +30,8 @@ through verify.py.
 - Ideas added 2026-11-23: your phone's 'storage full' with 128 GB (system share + binary units, follow-up to drive-gigabytes) (tech) [check]; Black Friday 'was $X' anchor prices and how a % off hides the base (everyday) [check]; why 10% tip then 10% tax isn't the same as 20% (everyday).
 
 ## Used
+- (new, not in Ready) 2026-11-30 12:00 (jchTGj1BnSU): walkway-sprint (everyday, versus, CTA subscribe): airport walkway puzzle: walk 1.4 m/s, belt 0.5, 20 s sprint at 3 m/s: floor 60 m saves 23 s, belt 70 m saves 17 s; same 32 extra m either way, /1.4 vs /1.9; tie your shoe on the belt.
+- (new, not in Ready) 2026-11-30 20:00 (kjoSRWIHTHI): login-code (tech, claim, CTA comment): TOTP (RFC 6238/4226): shared secret, 30 s blocks since 1970 (59,868,720), HMAC-SHA-1 -> 20 bytes, last 4 bits = offset 6, 4 bytes 612,008,425 -> 008425; CTA codes per day (2,880).
 - (new, not in Ready) 2026-11-28 12:00 (wj8wKROkhlI): checkout-cart (everyday, versus): 4 baskets of 10 vs 1 cart of 50; 48 s per person + 3 s per item (Dan Meyer 2009): cart 3:18 vs baskets 5:12; 1 person = 16 items; cart wins up to 88 items.
 - (new, not in Ready) 2026-11-28 20:00 (ViJTHxAVutw): spell-teh (tech, claim): Norvig spell corrector: 80% of typos one slip (Damerau 1964), teh -> 187 edits (54n+25) -> 8 known words -> the 79,809 vs ten 219; CTA acress -> across.
 - (new, not in Ready) How Shazam finds a song in a loud bar: spectrogram -> loudest peaks (constellation), pair each with ~10 later peaks (2 pitches + gap = 30 bits, 1 in a billion), look up, hits agree on one offset; 1-2% of pairs surviving is enough (Wang, ISMIR 2003). (tech, claim, CTA comment: half the stars -> 1 in 4 pairs) — used 2026-11-27 12:00, song-stars, iDTWwYFmhCA

@@ -1,0 +1,82 @@
+{
+  "slug": "walkway-sprint",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: late for your flight, sprint on the moving walkway or on the floor? (HookText Sprint on the walkway vs on the floor, over a terminal floor strip and a moving belt with a runner); rule out: you'd sprint on the belt where you're already fast, that's the slower choice; context: you walk 1.4 m/s, the belt adds 0.5, one 20 s sprint at 3 m/s; step 1 floor: 60 m, walking that takes 43 s, saved 23; step 2 belt: 3.5 m/s, 70 m, walking there takes 37 s, saved 17; re-hook: more meters, less time saved, why?; step 3 the sprint adds the same 32 m either way (1.6 m every second); on the floor 32 m costs 23 s of walking, on the belt the belt helps, only 17; step 4 rule: a meter is worth most where you're slowest; step 5 backwards: tie your shoe on the belt, it keeps carrying you; payoff: sprint on the floor, rest on the belt, 6 s back for the same sprint; CTA subscribe if you'd have sprinted on the walkway. Experiment: CTA subscribe at 12:00 (30 Nov), hook versus at 12:00 (even day).",
+  "title": "Late for your flight? Don't sprint on the walkway",
+  "description": "Late for your gate with one burst of speed left? Spend it on the plain floor, not the moving walkway. Walking at 1.4 m/s with a 0.5 m/s belt, a 20-second sprint at 3 m/s adds the same 32 extra meters either way. On the floor those 32 meters would have cost you 23 seconds of walking; on the belt, where you'd be doing 1.9 m/s anyway, only 17. So the same sprint buys you 6 more seconds off the walkway. The rule runs backwards too: if you have to stop to tie your shoe, do it on the belt, which keeps carrying you.\n\nNumbers checked in code (verify.py): the formulas, a step-by-step simulation of a floor-belt-floor route, and 100,000 random walking, belt and sprint speeds (the floor sprint saved more in every one). Sources: Wikipedia, Preferred walking speed (1.4 m/s) and Moving walkway (0.5 m/s example speed); the airport walkway puzzle (sigh.github.io/puzzles/airport-walkway).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Late for your flight: sprint on the moving walkway or on the floor? The floor wins you 6 more seconds for the same sprint.",
+  "tags": [
+    "moving walkway",
+    "airport",
+    "travel hacks",
+    "relative speed",
+    "airport walkway puzzle",
+    "everyday math",
+    "math",
+    "maths",
+    "physics"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.35,
+  "facts_checked": [
+    "Typical walking speed 1.4 m/s used in design guides (https://en.wikipedia.org/wiki/Preferred_walking_speed, fetched 2026-11-30)",
+    "Moving walkway example speed 0.5 m/s; walkways generally move slower than walking pace (https://en.wikipedia.org/wiki/Moving_walkway, fetched 2026-11-30)",
+    "Sprint off the walkway saves t(v'/v - 1), on it t((v'+w)/(v+w) - 1); off wins whenever v' > v; stop on the walkway (https://sigh.github.io/puzzles/airport-walkway, fetched 2026-11-30)",
+    "Floor: 20 s at 3 m/s = 60 m, walking it 42.9 s, saved 22.9 s (verify.py)",
+    "Belt: 3.5 m/s, 70 m, walking it at 1.9 m/s 36.8 s, saved 16.8 s; floor saves 6.0 s more (verify.py)",
+    "Extra distance 1.6 m/s x 20 s = 32 m either way; 32/1.4 = 22.9 s, 32/1.9 = 16.8 s (verify.py)",
+    "Simulated 100 m floor + 100 m belt + 100 m floor route: sprint off the belt arrives 6.0 s sooner; stopping 15 s on the belt beats stopping on the floor (verify.py)",
+    "100,000 random walking 1.0-1.7, belt 0.3-1.0 m/s, sprints: floor sprint saved more in all 100,000 (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Late for your flight: sprint on the walkway, or on the floor?"
+    },
+    {
+      "id": "ruleout",
+      "say": "You'd sprint on the walkway, where you're already fast. That's the slower choice."
+    },
+    {
+      "id": "context",
+      "say": "You walk at 1.4 meters per second. The belt adds half a meter. And you get one sprint, at 3 meters a second, for 20 seconds."
+    },
+    {
+      "id": "floor",
+      "say": "Sprint on the floor. That's 60 meters in 20 seconds. Walking, it takes 43. You saved 23 seconds."
+    },
+    {
+      "id": "belt",
+      "say": "Sprint on the belt. 3 plus a half is 3.5. That's 70 meters. Walking there, you'd take 37. You saved only 17."
+    },
+    {
+      "id": "rehook",
+      "say": "More meters, but less time back. Where did it go?"
+    },
+    {
+      "id": "extra",
+      "say": "Your sprint adds the same 32 extra meters either way. On the floor, walking those takes 23 seconds. On the belt, it's helping you, so just 17."
+    },
+    {
+      "id": "rule",
+      "say": "A meter is worth the most where you're slowest. So spend your effort there."
+    },
+    {
+      "id": "shoe",
+      "say": "It works backwards too. Need to tie your shoe? Do it on the belt. It keeps carrying you."
+    },
+    {
+      "id": "payoff",
+      "say": "Sprint on the floor, rest on the belt. Same sprint, 6 seconds back."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you'd have sprinted on the walkway."
+    }
+  ]
+}

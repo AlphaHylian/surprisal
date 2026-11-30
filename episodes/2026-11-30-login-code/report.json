@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 50.2,
+ "size_mb": 9.3,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9639175257731959,
+ "heard": "Your phone makes your login code offline. The bank still knows it. Nothing gets sent to your phone. You and the bank are doing the same math at the same moment. When you scan that QR code, you both got the same secret 20 random bytes. Step one, count the 30 second block since 1970. Right now, that's almost 60 million. Step two, blend the secret and that count through a hash. Outcome 20 bytes of noise, but these 20 bytes make a 48 digit number. How do you get just six? Look at the last byte. Its last four bits tell you where to start reading. Care, byte six. Read four bytes from there. That's 612 million in change. Keep the last six digit. That's your code. The bank does the same with its copy and gets the same six. 30 seconds later, the count ticks and everything changes. The secret plus the clock is the whole message. That's why it works on a plane. So how many different codes does your phone make in one day? Put your answer in the comments.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.1,
+ "build_seconds": 179,
+ "draft": false
+}
