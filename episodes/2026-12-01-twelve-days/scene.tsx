@@ -57,7 +57,7 @@ const RuleoutBody: React.FC = () => {
     <>
       <Headline>Not 78</Headline>
       <At x={CX} y={365}><Appear at={0.05} from="pop"><Text size={60} color={C.coral} font={F.mono}>1+2+…+12 = 78</Text></Appear></At>
-      <Grid top={450} cell={52} rows={tween(t, tRepeat - 0.3, tRepeat + 0.9, 1, 12)} col={{}} row={{ 1: C.coral }} />
+      <Grid top={450} cell={52} row={t < tRepeat - 0.3 ? { 12: C.coral } : {}} fade={tween(t, tRepeat - 0.3, tRepeat + 0.5, 0.25, 1)} />
       <At x={CX} y={1125}><Appear at={tRepeat - 0.2} from="up"><Chip color={C.mint} size={48}>every verse repeats the rest</Chip></Appear></At>
       <Sfx name="pack/wrong" at={t78} volume={0.25} />
     </>
@@ -145,9 +145,9 @@ const DrummersBody: React.FC = () => {
   return (
     <>
       <Headline>Not the drummers</Headline>
-      <Camera keys={[[0, { zoom: 1 }], [tLast, { zoom: 1.18, x: 760, y: 1000 }]]}>
+      <Punch at={tLast}>
         <Grid top={450} cell={52} col={{ 12: C.coral }} fade={0.5} />
-      </Camera>
+      </Punch>
       <At x={CX} y={365}><Appear at={t12 - 0.2} from="slam"><Text size={66} color={C.coral}>1 day × 12 = 12</Text></Appear></At>
       <Sfx name="pack/drum-roll" at={0.1} volume={0.25} dur={1.4} />
     </>
@@ -232,9 +232,8 @@ const CtaBody: React.FC = () => {
   return (
     <>
       <Headline>Your turn</Headline>
-      <At x={CX} y={365}><Appear at={t24 - 0.2} from="pop"><Text size={66} color={C.amber}>24 days?</Text></Appear></At>
-      <Grid n={24} cell={27} top={470} rows={rows} nums={false} />
-      <At x={CX} y={1130}><Appear at={tGifts - 0.4} from="up"><Text size={60} color={C.amber}>how many gifts?</Text></Appear></At>
+      <At x={CX} y={365}><Appear at={t24 - 0.2} from="pop"><Text size={60} color={C.amber}>{t >= tGifts - 0.4 ? "24 days: how many gifts?" : "24 days?"}</Text></Appear></At>
+      <Grid n={24} cell={27} top={450} rows={rows} nums={false} />
       <Sfx name="pack/riser-ascend" at={t24 - 0.2} volume={0.25} dur={1.6} />
     </>
   );
