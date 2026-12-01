@@ -21,7 +21,7 @@
     "100,000-trial Poisson-blink simulation: one shot of 15 clean 53.7%, 5 shots 97.8%, one shot of 30 28.5% (verify.py)"
   ],
   "beats": [
-    {"id": "hook", "say": "Group photo of 15 people: one shot, or five? One's a coin flip.", "caption": "Group photo of 15: one shot, or five?"},
+    {"id": "hook", "say": "Group photo of 15: one shot, or five? One's a coin flip.", "caption": "Group photo of 15: one shot, or five?"},
     {"id": "ruleout", "say": "It looks fine on your screen. Then you zoom in, and somebody's eyes are shut."},
     {"id": "context", "say": "When people pose, they blink about 10 times a minute. Each blink takes a quarter of a second."},
     {"id": "shut", "say": "So everyone's eyes are shut for 2.5 seconds of every minute. That's one moment in 24."},
