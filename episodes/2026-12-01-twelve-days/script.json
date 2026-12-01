@@ -26,7 +26,7 @@
     {"id": "doves", "say": "The doves come on 11 days, two each time. 22. The hens, 10 days of three. 30."},
     {"id": "rehook", "say": "Every gift is its number times the days it shows up. So which gift do you get the most of?"},
     {"id": "drummers", "say": "Not the drummers. They only come on the last day. Just 12 drummers."},
-    {"id": "geese", "say": "The winners sit in the middle. Six geese on 7 days is 42. And seven swans on 6 days is 42 too."},
+    {"id": "geese", "say": "The winners sit in the middle. Six geese for 7 days makes 42 geese. Seven swans for 6 days makes 42 swans."},
     {"id": "pairs", "say": "Now pair your list from both ends. 12 and 12, 22 and 22. It's twice 182."},
     {"id": "payoff", "say": "364 gifts. One for every day of the year, but one."},
     {"id": "cta", "say": "Now make it 24 days, like an advent calendar. How many gifts is that? Put your answer in the comments."}
