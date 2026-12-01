@@ -158,7 +158,7 @@ const DrummersBody: React.FC = () => {
 const GeeseBody: React.FC = () => {
   const t = useT();
   const at = useAt();
-  const tMid = at.word("middle", 1, 1.4), tGeese = at.word("geese", 1, 2.4), tSwans = at.word("swans", 1, 3.8), t42 = at.word("42", 1, 5.2);
+  const tMid = at.word("middle", 1, 1.4), tGeese = at.word("geese", 1, 2.4), tSwans = at.word("swans", 1, 3.8), t42 = at.word("42", 2, 5.2);
   const col: Record<number, string> = {};
   if (t >= tGeese - 0.3) col[6] = C.amber;
   if (t >= tSwans - 0.3) col[7] = C.amber;
@@ -173,7 +173,7 @@ const GeeseBody: React.FC = () => {
         </div>
       </At>
       <Punch at={t42}>
-        <At x={CX} y={1125}><Appear at={t42 - 0.2} from="slam"><Chip color={C.amber} size={60}>42 of each</Chip></Appear></At>
+        <At x={CX} y={1125}><Appear at={t42 - 0.2} from="slam"><Chip color={C.amber} size={60}>42 each</Chip></Appear></At>
       </Punch>
       <Sfx name="pack/whoosh-tiny" at={tMid} volume={0.3} />
       <Sfx name="pack/win" at={t42} volume={0.35} />
