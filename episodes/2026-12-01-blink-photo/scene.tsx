@@ -49,16 +49,14 @@ const Group: React.FC<{ x?: number; y?: number; scale?: number; shut?: number[];
 // ---------------------------------------------------------------- hook
 const HookBody: React.FC = () => {
   const at = useAt();
-  const tCoin = at.word("coin", 1, 2.6);
   return (
     <>
-      <Riser to={tCoin} volume={0.45} />
+      <Riser to={at.dur} volume={0.45} />
       <HookText y={270} size={104}>{"1 shot vs\n**5 shots**"}</HookText>
       <Camera keys={[[0, { zoom: 1.0 }], [at.dur, { zoom: 1.06 }]]}>
         <Group y={720} shut={[8]} />
       </Camera>
       <Sfx name="pack/shutter" at={0.15} volume={0.5} />
-      <At x={CX} y={1120}><Appear at={tCoin - 0.2} from="slam"><Chip color={C.coral} size={54}>one is a coin flip</Chip></Appear></At>
     </>
   );
 };
@@ -66,13 +64,14 @@ const HookBody: React.FC = () => {
 // ---------------------------------------------------------------- rule out: zoom in, eyes shut
 const RuleoutBody: React.FC = () => {
   const at = useAt();
-  const tZoom = at.word("zoom", 1, 1.6), tShut = at.word("shut", 1, 3.2);
+  const tCoin = at.word("coin", 1, 0.8), tFine = at.word("fine", 1, 2.2), tZoom = at.word("zoom", 1, 3.4), tShut = at.word("shut", 1, 5.0);
   return (
     <>
-      <Headline>Looks fine…</Headline>
+      <Headline at={tFine - 0.3}>Looks fine…</Headline>
       <Camera keys={[[0, { zoom: 1 }], [tZoom - 0.1, { zoom: 1 }], [tZoom + 0.5, { zoom: 2.2, x: 690, y: 700 }]]}>
         <Group y={700} shut={[8]} />
       </Camera>
+      <At x={CX} y={300}><Appear at={tCoin - 0.3} out={tFine - 0.4} from="slam"><Chip color={C.coral} size={60}>one is a coin flip</Chip></Appear></At>
       <At x={CX} y={1120}><Appear at={tShut - 0.2} from="slam"><Text size={68} color={C.coral}>eyes shut</Text></Appear></At>
       <Sfx name="pack/zoom-in-out" at={tZoom} volume={0.35} />
       <Sfx name="pack/wrong" at={tShut - 0.1} volume={0.25} />
