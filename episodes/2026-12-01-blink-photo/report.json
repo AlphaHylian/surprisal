@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 49.4,
+ "size_mb": 3.2,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9776536312849162,
+ "heard": "Group photo of 15 one -shot or one's a coin flip. It looks fine on your screen. Then you zoom in and somebody's eyes are shut. When people pose, they blink about 10 times a minute. Each blink takes a quarter of a second. So everyone's eyes are shut for 2 .5 seconds of every minute. That's one moment in 24. For one person, that's 23 and 24, their eyes are open. 96%, easy. But your photo needs all 15 open at once. Multiply 96 % by itself 15 times. 53%. Your one careful shot is a coin flip. With 30 people, it drops to 28%. So take more. 5 shots all fail only if every one of them does. 47 % 5 times over. 2%. That's the rule of thumb. Divide your group by 3. In bad light people blink more, so divide by 2. 15 people, 5 shot. A 98 % chance one of them has every eye open. Subscribe if you'd have trusted one shot.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.1,
+ "build_seconds": 140,
+ "draft": true
+}

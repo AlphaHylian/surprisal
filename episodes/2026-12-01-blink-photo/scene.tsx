@@ -55,7 +55,7 @@ const HookBody: React.FC = () => {
       <Riser to={tCoin} volume={0.45} />
       <HookText y={270} size={104}>{"1 shot vs\n**5 shots**"}</HookText>
       <Camera keys={[[0, { zoom: 1.0 }], [at.dur, { zoom: 1.06 }]]}>
-        <Group y={760} shut={[8]} />
+        <Group y={720} shut={[8]} />
       </Camera>
       <Sfx name="pack/shutter" at={0.15} volume={0.5} />
       <At x={CX} y={1120}><Appear at={tCoin - 0.2} from="slam"><Chip color={C.coral} size={54}>one is a coin flip</Chip></Appear></At>
