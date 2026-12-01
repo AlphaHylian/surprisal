@@ -1,0 +1,36 @@
+{
+  "slug": "blink-photo",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: group photo of 15 people, one shot or five? one is a coin flip (HookText 1 shot vs 5 shots, over a row of 15 faces, one with eyes shut); rule out: the photo looks fine on the screen, then you zoom in and someone's eyes are shut; context: posing, people blink about 10 times a minute, a quarter second each (Barnes & Svenson via Omni Calculator); step 1 eyes shut 2.5 s of every minute = 1 moment in 24; step 2 one person 23 in 24 open = 96%; step 3 all 15 at once: 96% times itself 15 times; re-hook/answer: 53%, one careful shot is a coin flip, with 30 people 28%; step 4 five shots fail only if each one does: 47% five times over = 2%; step 5 rule of thumb: divide the group by 3, bad light (more blinking) divide by 2; payoff: 15 people, 5 shots, 98% one has every eye open; CTA subscribe if you'd have trusted one shot. Experiment: CTA subscribe at 20:00 (1 Dec), hook versus at 20:00 (odd day).",
+  "title": "Group photo of 15? One shot is a coin flip",
+  "description": "Posing for a photo, a person blinks about 10 times a minute and each blink takes a quarter of a second, so their eyes are shut 2.5 seconds a minute: one moment in 24. One person is open 23 times in 24 (96%), but a group shot needs everyone open at once: 0.96 to the 15th power is 53%, so one shot of 15 people is a coin flip, and with 30 people it's 28%. Five shots all fail only 0.47^5 = 2% of the time, which is where the rule of thumb comes from: take the number of people divided by 3 (divided by 2 in bad light, when people blink more).\n\nNumbers checked in code (verify.py): the exact chances, the rule for every group size from 3 to 19, and a 100,000-trial simulation. Sources: Omni Calculator, Blink-free photo calculator (Piers Barnes and Nic Svenson's model: 10 blinks a minute, 250 ms each); kottke.org (2007) for the divide-by-3 rule.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "One shot of a 15-person group photo has only a 53% chance that nobody blinks. Five shots get you to 98%.",
+  "tags": ["group photo", "blinking", "photography tips", "probability", "everyday math", "christmas photo", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.35,
+  "facts_checked": [
+    "Model: per-person chance of not blinking P = 1 - x t; posing, mean blink rate drops to ten times per minute (15 in bad light); a blink lasts 250 ms; group chance P^n; from Piers Barnes and Nic Svenson (https://www.omnicalculator.com/other/blink-free-photos, fetched 2026-12-01)",
+    "Rule of thumb: divide the number of people by three, or by two if the light is bad; e.g. 12 people, at least 4 photos (https://kottke.org/07/02/rule-of-thumb-to-avoid-photographing-people, fetched 2026-12-01); groups under 20, same rule reported by SWPP 2007 (https://swpp.co.uk/articles/blinkingheck-page1.htm, search result)",
+    "10 x 0.25 s = 2.5 s shut per minute = 1/24; 23/24 = 95.8% (96%) (verify.py)",
+    "15 people: (23/24)^15 = 52.8% (53%); 30 people: 27.9% (28%) (verify.py)",
+    "One shot fails 47.2%; five all fail 0.472^5 = 2.3% (2%); at least one clean 97.7% (98%) (verify.py)",
+    "Rule n/3 (good light) gives 88-98% for every group of 3-19, n/2 in bad light (1 in 16 shut) 97-98% (verify.py)",
+    "100,000-trial Poisson-blink simulation: one shot of 15 clean 53.7%, 5 shots 97.8%, one shot of 30 28.5% (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "Group photo of 15 people: one shot, or five? One's a coin flip.", "caption": "Group photo of 15: one shot, or five?"},
+    {"id": "ruleout", "say": "It looks fine on your screen. Then you zoom in, and somebody's eyes are shut."},
+    {"id": "context", "say": "When people pose, they blink about 10 times a minute. Each blink takes a quarter of a second."},
+    {"id": "shut", "say": "So everyone's eyes are shut for 2.5 seconds of every minute. That's one moment in 24."},
+    {"id": "one", "say": "For one person, that's 23 in 24 their eyes are open. 96%. Easy."},
+    {"id": "all", "say": "But your photo needs all 15 open at once. Multiply 96% by itself, 15 times."},
+    {"id": "coin", "say": "53%. Your one careful shot is a coin flip. With 30 people, it drops to 28%."},
+    {"id": "five", "say": "So take more. Five shots all fail only if every one of them does. 47%, five times over. 2%."},
+    {"id": "rule", "say": "That's the rule of thumb. Divide your group by 3. In bad light people blink more, so divide by 2."},
+    {"id": "payoff", "say": "15 people, five shots. A 98% chance one of them has every eye open."},
+    {"id": "cta", "say": "Subscribe if you'd have trusted one shot."}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "twelve-days",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: the 12 days of Christmas add up to 364 gifts (HookText 12 days = 364 gifts, over a 12-row triangle of gift dots); rule out: not 78, the numbers added once, every verse repeats all the gifts before it; context: day 1 one partridge, day 2 two doves plus another partridge = 3, day 3 = 6, day 12 alone 78; step 1 don't add day by day, count by gift: the partridge comes all 12 days = 12; step 2 doves 11 days x 2 = 22, hens 10 x 3 = 30; re-hook: each gift is its number times the days left, so which gift do you get most of?; step 3 not the drummers, only day 12: 12; step 4 the middle wins: 6 geese on 7 days, 7 swans on 6 days, 42 each; step 5 pair from both ends: 12+12, 22+22 ... twice 182 = 364; payoff: one gift for every day of the year but one; CTA checkable comment: 24 days like an advent calendar? (2,600). Experiment: CTA comment at 12:00 (1 Dec), hook claim at 12:00 (odd day).",
+  "title": "Why the 12 days of Christmas is 364 gifts, not 78",
+  "description": "In The Twelve Days of Christmas every verse repeats all the earlier gifts, so day 12 alone brings 78 gifts and the whole song brings 364, not the 78 you get by adding 1 to 12 once. The fast way to count: go by gift, not by day. Gift number k arrives on 13 - k days, k at a time: 12 partridges, 22 doves, 30 hens... and the most common gifts are the 6 geese and 7 swans, 42 each, while there are only 12 drummers. Pair the list from both ends and it sums to twice 182: 364, one gift for every day of the year but one.\n\nNumbers checked in code (verify.py): the day-by-day and gift-by-gift sums, a simulation that sings the song and counts every gift, and the formula n(n+1)(n+2)/6. Source: Wikipedia, The Twelve Days of Christmas (song) (Frederic Austin's 1909 version).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "The 12 days of Christmas add up to 364 gifts, not 78. And you get more geese and swans than anything else.",
+  "tags": ["twelve days of christmas", "12 days of christmas", "christmas math", "triangular numbers", "tetrahedral numbers", "christmas", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.35,
+  "facts_checked": [
+    "Standard (Frederic Austin, 1909) gifts: partridge, 2 turtle doves, 3 French hens, 4 calling birds, 5 gold rings, 6 geese, 7 swans, 8 maids, 9 ladies, 10 lords, 11 pipers, 12 drummers; 'a total of 364 items by the twelfth day'; daily counts are triangular numbers, the running total tetrahedral (https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song), fetched 2026-12-01)",
+    "1 + ... + 12 = 78; day 1 = 1, day 2 = 3, day 3 = 6, day 12 = 78 (verify.py)",
+    "By gift: k x (13 - k): partridge 12, doves 22, hens 30, drummers 12; max 42 for geese (6 x 7 days) and swans (7 x 6 days) (verify.py)",
+    "Symmetric list, half sums to 182, total 364 = 12 x 13 x 14 / 6 = 365 - 1 (verify.py, plus a simulation counting every gift)",
+    "CTA answer: 24 days -> 24 x 25 x 26 / 6 = 2,600 (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "The 12 days of Christmas add up to 364 gifts.", "caption": "12 days of Christmas = 364 gifts."},
+    {"id": "ruleout", "say": "Not 78, the numbers 1 to 12 added once. Every verse repeats all the gifts before it."},
+    {"id": "context", "say": "Day 1, a partridge. Day 2, two doves and another partridge. That's 3. Day 3 is 6. And day 12 alone is 78."},
+    {"id": "bygift", "say": "So don't add it up day by day. Count each gift instead. The partridge comes every day. 12 partridges."},
+    {"id": "doves", "say": "The doves come on 11 days, two at a time. 22. The hens, 10 days of three. 30."},
+    {"id": "rehook", "say": "Every gift is its number times the days it shows up. So which gift do you get the most of?"},
+    {"id": "drummers", "say": "Not the drummers. They only come on the last day. Just 12 drummers."},
+    {"id": "geese", "say": "The winners sit in the middle. Six geese on 7 days, seven swans on 6 days. 42 of each."},
+    {"id": "pairs", "say": "Now pair your list from both ends. 12 and 12, 22 and 22. It's twice 182."},
+    {"id": "payoff", "say": "364 gifts. One for every day of the year, but one."},
+    {"id": "cta", "say": "Now make it 24 days, like an advent calendar. How many gifts is that? Put your answer in the comments."}
+  ]
+}
