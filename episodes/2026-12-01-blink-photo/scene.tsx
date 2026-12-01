@@ -172,7 +172,7 @@ const CoinBody: React.FC = () => {
           {t >= t28 - 0.2 ? <Text size={80} color={C.coral}>28%</Text> : <Text size={80} color={C.muted}>…</Text>}
         </div>
       </Appear></At>
-      <Sfx name="pack/coin" at={tCoin - 0.2} volume={0.4} />
+      <Sfx name="coin" at={tCoin - 0.2} volume={0.4} />
     </>
   );
 };
