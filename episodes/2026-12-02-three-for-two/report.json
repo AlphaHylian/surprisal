@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 46.2,
+ "size_mb": 8.3,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9881656804733728,
+ "heard": "by three for two or take 30 % off, which saves more. Three for two sounds like a third off. It almost never is. Read the small print. By three and the cheapest one is free. Three gifts at 20 each. You pay 40 instead of 60. That's 33%. So far, three for two wins. But your real basket is 30, 20, and 10. Guess which one is free? The 10. You save 10 out of 60, just 17%. With 30 % off, you'd pay 42 instead of 50. So when does three for two ever win? Only when the cheapest item costs nearly as much as the others. Two at 20 each? The third has to cost more than 17. And if you only wanted two, the free third saves you nothing. 30 % off saves you 12. So line up three things at nearly the same price. Otherwise, take the 30%. Subscribe if you thought three for two was a third off.",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.0,
+ "build_seconds": 240,
+ "draft": false
+}

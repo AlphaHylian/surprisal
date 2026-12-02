@@ -1,0 +1,35 @@
+{
+  "slug": "three-for-two",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: 3 for 2, or 30% off, which saves more? (HookText 3 for 2 vs 30% off, over two shop tags); rule out: 3 for 2 sounds like a third off, it almost never is; context: the small print, the cheapest one is free (Ocado/Morrisons offer pages); step 1 three gifts at 20: pay 40 not 60, 33%, 3 for 2 wins; step 2 your real basket 30, 20, 10: the free one is the 10; step 3 save 10 of 60 = 17%; 30% off pays 42 instead of 50; re-hook: so when does 3 for 2 ever win?; step 4 only when the cheapest costs nearly as much as the others: two at 20, the third must cost more than 17; step 5 only wanted two? the free third saves nothing, 30% off saves 12; payoff: three items at nearly the same price, otherwise take the 30%; CTA subscribe if you thought 3 for 2 was a third off. Experiment: CTA subscribe at 12:00 (2 Dec), hook versus at 12:00 (even day).",
+  "title": "3 for 2 or 30% off? The small print decides",
+  "description": "A '3 for 2' offer gives you the cheapest of your three items free, so what you save is the cheapest price divided by the total. Three gifts at 20 each: you pay 40 instead of 60, a third off, and it beats 30% off. But a basket of 30, 20 and 10 saves only 10 of 60, 17%, and 30% off would have been 8 cheaper (42 vs 50). 3 for 2 beats 30% off only when the cheapest item costs more than 3/7 of the other two together (two at 20: the third above 17.14), and it can never beat a third off.\n\nNumbers checked in code (verify.py), including 200,000 random baskets. Offer rule ('buy any 3, the cheapest item will be free') from Ocado and Morrisons offer pages.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "3 for 2 sounds like a third off, but the free item is the cheapest one. With a 30, 20 and 10 basket you save just 17%.",
+  "tags": ["3 for 2", "buy 2 get 1 free", "discounts", "christmas shopping", "percent off", "everyday math", "shopping math", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.3,
+  "facts_checked": [
+    "Offer rule: 'Buy any 3 the cheapest item will be free' (https://www.ocado.com/offers/buy-any-3-for-2/571537b1-9a63-401b-8ec9-8cc1ced13a15, search result 2026-12-02); 'Add 3 items to your basket and receive the cheapest item free' (https://groceries.morrisons.com/offers/buy-3-for-the-price-of-2/1010961261, search result 2026-12-02)",
+    "3 x 20: pay 40 instead of 60, save 1/3 = 33% > 30% (verify.py)",
+    "30 + 20 + 10 = 60, free 10 = 16.7% (17%); 30% off 60 = 42 vs 50 paid (verify.py)",
+    "3 for 2 saving = cheapest / total, at most 1/3 (200,000 random baskets, max 0.3331) (verify.py)",
+    "Beats 30% only if cheapest > 3/7 of the other two; two at 20 -> above 17.14 (20, 20, 18 = 31%; 20, 20, 17 = 30%) (verify.py)",
+    "Only wanted two at 20: 3 for 2 pays 40, 30% off pays 28, saves 12 (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "Buy 3 for 2, or take 30% off? Which saves more?"},
+    {"id": "ruleout", "say": "3 for 2 sounds like a third off. It almost never is."},
+    {"id": "context", "say": "Read the small print. Buy three, and the cheapest one is free."},
+    {"id": "equal", "say": "Three gifts at 20 each. You pay 40 instead of 60. That's 33%. So far, 3 for 2 wins."},
+    {"id": "real", "say": "But your real basket is 30, 20 and 10. Guess which one is free. The 10."},
+    {"id": "save", "say": "You save 10 out of 60. Just 17%. With 30% off, you'd pay 42 instead of 50."},
+    {"id": "rehook", "say": "So when does 3 for 2 ever win?"},
+    {"id": "close", "say": "Only when the cheapest item costs nearly as much as the others. Two at 20 each? The third has to cost more than 17."},
+    {"id": "two", "say": "And if you only wanted two, the free third saves you nothing. 30% off saves you 12."},
+    {"id": "payoff", "say": "So line up three things at nearly the same price. Otherwise, take the 30%."},
+    {"id": "cta", "say": "Subscribe if you thought 3 for 2 was a third off."}
+  ]
+}
