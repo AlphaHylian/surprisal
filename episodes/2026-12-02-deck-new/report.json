@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 50.8,
+ "size_mb": 9.9,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9893048128342246,
+ "heard": "Shuffle a deck well, nobody has ever held that order. Not just unlikely. All the shuffles in history have not come close to repeating one. Count the orders. Your top card can be any of 52 cards, the next any of the 51 left. Then 50. Three cards in, that's already 132 ,600 ways. Keep going, all the way down to the last card. You get a number with 68 digits. But people have shuffled a lot of decks. Is that enough to repeat one? Be generous. Eight billion people, one shuffle every second since the Big Bang. That's a number of shuffles with 28 digits. Your deck has orders with 68. The chance that any two of them ever matched is under one in 10 trillion. One catch. It only works if you really shuffled seven riffles. One riffle of a new pack barely mixes it. Seven riffles and the order in your hands is a first in history. Easy one for the comments. How many orders can you make with just the four aces?",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.1,
+ "build_seconds": 174,
+ "draft": false
+}

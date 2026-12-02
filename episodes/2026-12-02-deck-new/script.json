@@ -1,0 +1,86 @@
+{
+  "slug": "deck-new",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: shuffle a deck well: nobody has ever held that order (HookText Your shuffle: a world first, over a fanned 52-card deck); rule out: not just unlikely, every shuffle ever made hasn't come close; context: count the orders, top card any of 52, next any of 51; step 1 then 50: three cards in, 132,600 ways; step 2 all the way down to 1: a 68-digit number, 8 followed by 67 more digits (52! = 8.07e67, Wikipedia Shuffling); re-hook: people have shuffled a lot, is that enough?; step 3 be generous: 8 billion people, one shuffle a second, since the Big Bang; step 4 that's a 28-digit number of shuffles against a 68-digit number of orders; step 5 the chance any two ever matched is under 1 in 10 trillion; catch: only if you shuffle well, 7 riffles (Bayer & Diaconis), one riffle from a new pack barely mixes it; payoff: seven riffles and the order in your hands is brand new; CTA checkable comment: how many orders for just the 4 aces? (24). Experiment: CTA comment at 20:00 (2 Dec), hook claim at 20:00 (even day).",
+  "title": "Every good shuffle makes a deck no one has ever held",
+  "description": "A deck can be ordered 52 x 51 x 50 x ... x 1 ways: 52 factorial, about 8 x 10^67, a 68-digit number. Even if 8 billion people had shuffled once a second since the Big Bang, that's only about 3.5 x 10^27 shuffles, so the chance that any two of them ever matched is under 1 in 10 trillion, and your deck is almost surely a first. The catch: it has to be really shuffled. Bayer and Diaconis showed it takes about seven riffle shuffles; one riffle of a new pack reaches only a tiny corner of the orders.\n\nNumbers checked in code (verify.py), including a 100,000-trial shuffle simulation. Sources: Wikipedia, Shuffling (52! = 8.0658 x 10^67; Bayer and Diaconis, seven riffles).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "A well-shuffled deck is almost surely in an order no one has ever held: 52 factorial is a 68-digit number.",
+  "tags": [
+    "deck of cards",
+    "card shuffle",
+    "52 factorial",
+    "probability",
+    "big numbers",
+    "card games",
+    "everyday math",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.3,
+  "facts_checked": [
+    "52! orderings, approximately 8.0658 x 10^67 (https://en.wikipedia.org/wiki/Shuffling, fetched 2026-12-02); 68 digits (verify.py)",
+    "Bayer and Diaconis: not random until five good riffles, truly random after seven (https://en.wikipedia.org/wiki/Shuffling, fetched 2026-12-02)",
+    "52 x 51 x 50 = 132,600 (verify.py)",
+    "8 billion people x 1 shuffle/s x 13.8 billion years = 3.5 x 10^27 shuffles, a 28-digit number (verify.py)",
+    "Chance any two of those ever matched <= n^2 / (2 x 52!) = 7.5 x 10^-14, under 1 in 10 trillion (verify.py)",
+    "One riffle (GSR model) reaches only 2^52 - 52 = 4.5 x 10^15 orders (verify.py)",
+    "4 aces: 4! = 24 orders (CTA answer) (verify.py)",
+    "Shuffle simulation: 120,000 random orders of 5 cards hit all 120 orders evenly; 14 shuffles of 5 cards repeat 54.5% (simulated 100,000 trials) vs 52 cards never (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Shuffle a deck well: nobody has ever held that order."
+    },
+    {
+      "id": "ruleout",
+      "say": "Not just unlikely. All the shuffles in history have not come close to repeating one."
+    },
+    {
+      "id": "context",
+      "say": "Count the orders. Your top card can be any of 52 cards. The next, any of the 51 left."
+    },
+    {
+      "id": "three",
+      "say": "Then 50. Three cards in, that's already 132,600 ways."
+    },
+    {
+      "id": "all",
+      "say": "Keep going, all the way down to the last card. You get a number with 68 digits."
+    },
+    {
+      "id": "rehook",
+      "say": "But people have shuffled a lot of decks. Is that enough to repeat one?"
+    },
+    {
+      "id": "generous",
+      "say": "Be generous. 8 billion people, one shuffle every second, since the Big Bang."
+    },
+    {
+      "id": "compare",
+      "say": "That's a number of shuffles with 28 digits. Your deck has orders with 68."
+    },
+    {
+      "id": "chance",
+      "say": "The chance that any two of them ever matched is under one in 10 trillion."
+    },
+    {
+      "id": "catch",
+      "say": "One catch. It only works if you really shuffle. Seven riffles. One riffle of a new pack barely mixes it."
+    },
+    {
+      "id": "payoff",
+      "say": "Seven riffles, and the order in your hands is a first in history."
+    },
+    {
+      "id": "cta",
+      "say": "Easy one for the comments. How many orders can you make with just the 4 aces?"
+    }
+  ]
+}
