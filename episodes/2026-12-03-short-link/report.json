@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 44.9,
+ "size_mb": 8.7,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9874213836477987,
+ "heard": "Six characters can name over 56 billion links. No compression. Your long link isn't squeezed into those six at all. You keep a table. Short code on one side, the long link on the other. Each code just has to be new. Use digits, small letters, and capitals. That's 62 symbols for every spot. Six spots with 62 choices in each spot. That gives you over 56 billion codes. So pick a random code for every new link. That's the trap. Random codes collide early. After just 281 ,000 links, it's a coin flip that two of them share a code. And then somebody's link opens a stranger's page. So count instead. Link number 1 million just becomes 4C92. No code ever comes up twice. With one counter in six characters, you won't run out until link 56 billion. So how many links can seven characters name? Comment your number.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.0,
+ "build_seconds": 159,
+ "draft": false
+}

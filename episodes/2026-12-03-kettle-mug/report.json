@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 49.9,
+ "size_mb": 8.3,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9427083333333334,
+ "heard": "boil a full kettle or one mug, one takes seven times the energy. It's not the kettle being slow. Every drop you heat costs the same, even the ones you never pour. Each liter of water takes 4 .18 kilojoules for every degree. Tap to boiling is 80 degree. One mug is 250 milliliters. That's 84 kilojoules. A 3 kilowatt kettle does it in 28 seconds. A full kettle is 1 .7 liter, 569 kilojoules and 3 minutes 10 seconds of boiling. Almost seven times the energy for the same cup of tea. But that's only pennies, right? Four mugs a day, each from a full kettle. You heat 1 .45 liters of water you never drink every time. Over a year that's 197 kilowatt hours. At the UK price cap, 52 pounds of heat that just cools back down. So fill your mug, pour it in and boil just that above the minimum line. Tea in 28 seconds, not 3 minutes. Subscribe if you've been filling the kettle to the top.",
+ "music": "Late Night Radio",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.7,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.1,
+ "build_seconds": 174,
+ "draft": false
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "short-link",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: six characters can name over 56 billion links (HookText 6 characters = 56 billion links, over a long URL collapsing into a 6-slot code); rule out: no compression, the long link never goes into the code; context: a table, short code on one side, long link on the other, each code just has to be new; step 1 digits, small letters and capitals: 62 symbols per spot; step 2 six spots, 62 six times over: over 56 billion codes (62^6 = 56,800,235,584); re-hook: pick a random code for each new link? that's the trap; step 3 random codes collide early: after 281,000 links it's a coin flip two share a code (birthday bound 1.1774 sqrt(62^6)); step 4 then one link opens somebody else's page; step 5 count instead: link 1,000,000 becomes 4c92 in base 62, never the same code twice; payoff: a counter and six characters last until link 56 billion; CTA checkable comment: how many links can seven characters name? (3.5 trillion). Experiment: CTA comment at 12:00 (3 Dec), hook claim at 12:00 (odd day).",
+  "title": "How 6 characters can name 56 billion links",
+  "description": "A link shortener doesn't compress your link: it stores it in a table and hands you a short code. With digits, small letters and capitals, each spot has 62 symbols, so six spots give 62^6 = 56,800,235,584 codes. Picking codes at random backfires early: by the birthday problem, after about 281,000 links there's a 50% chance two got the same code. Counting instead, and writing the count in base 62, never repeats: link 1,000,000 is '4c92'.\n\nNumbers checked in code (verify.py), including 100,000 simulated clash runs. Base-62 keys: Wikipedia, URL shortening; collision formula: Wikipedia, Birthday problem.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Six characters are enough for over 56 billion short links. The catch: pick them at random and two collide after only 281,000.",
+  "tags": [
+    "url shortener",
+    "short links",
+    "base 62",
+    "birthday problem",
+    "hash collision",
+    "computer science",
+    "tech math",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.3,
+  "facts_checked": [
+    "Short keys use base 36 or base 62 ('each character can represent a single digit within a number of base 62'); keys can be random so the sequence isn't predictable (https://en.wikipedia.org/wiki/URL_shortening, fetched 2026-12-03)",
+    "62 symbols (10 + 26 + 26); 62^6 = 56,800,235,584 (over 56 billion) (verify.py)",
+    "50% collision after sqrt(2 d ln 2) = 1.1774 sqrt(d) draws (https://en.wikipedia.org/wiki/Birthday_problem, fetched 2026-12-03); for d = 62^6: 280,610, exact P(clash) at 281,000 = 0.501; 100,000-trial simulation at 62^3 (median ratio 1.180) and 200 full-size runs (median 283,691) (verify.py)",
+    "1,000,000 in base 62 (0-9a-zA-Z) = 4c92; largest 6-char code ZZZZZZ = 62^6 - 1 (verify.py)",
+    "62^7 = 3,521,614,606,208 (3.5 trillion), the CTA answer (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Six characters can name over 56 billion links."
+    },
+    {
+      "id": "ruleout",
+      "say": "No compression. Your long link isn't squeezed into those six at all."
+    },
+    {
+      "id": "context",
+      "say": "You keep a table. Short code on one side, the long link on the other. Each code just has to be new."
+    },
+    {
+      "id": "alphabet",
+      "say": "Use digits, small letters and capitals. That's 62 symbols for every spot."
+    },
+    {
+      "id": "count",
+      "say": "Six spots, with 62 choices in each spot. That gives you over 56 billion codes."
+    },
+    {
+      "id": "rehook",
+      "say": "So pick a random code for every new link? That's the trap."
+    },
+    {
+      "id": "clash",
+      "say": "Random codes collide early. After just 281,000 links, it's a coin flip that two of them share a code."
+    },
+    {
+      "id": "wrong",
+      "say": "And then somebody's link opens a stranger's page."
+    },
+    {
+      "id": "counter",
+      "say": "So count instead. Link number 1,000,000 just becomes four, C, nine, two. No code ever comes up twice.",
+      "caption": "So count instead. Link number 1,000,000 just becomes 4c92. No code ever comes up twice."
+    },
+    {
+      "id": "payoff",
+      "say": "With one counter and six characters, you won't run out until link 56 billion."
+    },
+    {
+      "id": "cta",
+      "say": "So how many links can seven characters name? Comment your number."
+    }
+  ]
+}
