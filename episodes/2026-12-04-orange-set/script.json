@@ -1,0 +1,74 @@
+{
+  "slug": "orange-set",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: Monopoly, orange or dark blue? one gets almost twice the landings (HookText Orange vs dark blue, over a board ring with the orange and dark blue squares lit); rule out: dark blue looks like the prize, the priciest squares, but the dice don't care what a square costs; context: two dice, 7 is most common (1 in 6), then 6 and 8; step 1 the busiest square is jail (Go To Jail, cards, three doubles); step 2 the whole table keeps leaving from square 10; step 3 from jail a 6, 8, 9 land on the three oranges, even a 7 lands in the middle of them (Community Chest); re-hook: 7 rolls in 18 out of jail hit orange, so what's wrong with dark blue?; step 4 dark blue sits just past Go To Jail, the corner sends people away before they reach it; payoff: 2 million simulated turns, orange about 10 landings per 100 turns, dark blue about 5, and each orange square beats both blues; CTA subscribe if you'd have saved up for dark blue. Experiment: CTA subscribe at 12:00 (4 Dec), hook versus at 12:00 (even day).",
+  "title": "Orange or dark blue? Monopoly's dice pick orange",
+  "description": "Two dice make 7 the most common roll (1 in 6), then 6 and 8. Jail is the busiest square on a Monopoly board (Go To Jail, the cards, three doubles), so players keep leaving from square 10: a 6, 8 or 9 lands on the three orange properties, 7 rolls in 18. Dark blue sits just past the Go To Jail corner. In 2 million simulated turns (US rules, standard Chance and Community Chest cards, trying for doubles in jail), the orange set got about 9.7 landings per 100 turns and dark blue about 5.3 (10.4 vs 5.7 if you pay to leave jail at once), and every orange square beat both dark blue ones.\n\nNumbers checked in code (verify.py, 2,000,000-turn simulation). Sources: Wikipedia, Monopoly (game) and the Monopoly board layout.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "In Monopoly the orange set gets landed on almost twice as often as dark blue. The reason is jail and the most common dice rolls.",
+  "tags": [
+    "monopoly",
+    "monopoly strategy",
+    "board games",
+    "dice probability",
+    "game night",
+    "probability",
+    "everyday math",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.3,
+  "facts_checked": [
+    "Board order: Jail 10, St. James Place 16, Community Chest 17, Tennessee 18, New York 19 (orange); Go To Jail 30, Chance 36, Park Place 37, Boardwalk 39 (dark blue); Chance 7/22/36, Community Chest 2/17/33 (https://en.wikipedia.org/wiki/Template:Monopoly_board_layout, fetched 2026-12-04)",
+    "Jail rules: Go to Jail square, Go to Jail card, three doubles in a row; leave by doubles or pay; Park Place and Boardwalk the priciest streets (350, 400); orange among the most landed on, Park Place among the least (https://en.wikipedia.org/wiki/Monopoly_(game), fetched 2026-12-04)",
+    "Two dice: P(7) = 1/6, P(6) = P(8) = 5/36, P(9) = 4/36; from jail 6/8/9 -> 16/18/19, 14/36 = 7/18; 7 -> 17 Community Chest (verify.py, exact)",
+    "2,000,000-turn simulation, try-for-doubles jail: orange 9.68 landings per 100 turns, dark blue 5.31, ratio 1.82; pay-at-once: 10.36 vs 5.68, 1.82; every orange square > both blue squares in both; Park Place 32nd of 40 squares (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Monopoly: orange or dark blue? One gets almost twice the landings."
+    },
+    {
+      "id": "ruleout",
+      "say": "Dark blue looks like the prize, the priciest squares on the board. But the dice don't care what a square costs."
+    },
+    {
+      "id": "dice",
+      "say": "You roll two dice, so 7 comes up most, 1 time in 6. Then 6 and 8."
+    },
+    {
+      "id": "jail",
+      "say": "Now find the busiest square on the board. It's jail. Go To Jail, the cards, three doubles in a row: they all send you there."
+    },
+    {
+      "id": "leave",
+      "say": "So the whole table keeps leaving from the same corner."
+    },
+    {
+      "id": "orange",
+      "say": "From jail, a 6 lands on the first orange. An 8 on the second, a 9 on the third. Even a 7 drops you right in the middle of them."
+    },
+    {
+      "id": "rehook",
+      "say": "That's 7 rolls in 18 out of jail that hit orange. So what's wrong with dark blue?"
+    },
+    {
+      "id": "blue",
+      "say": "It sits just past Go To Jail. That corner sends people away before they ever get there."
+    },
+    {
+      "id": "payoff",
+      "say": "A computer plays 2 million turns. Orange gets landed on about 10 times every 100 turns. Dark blue, about 5. And every orange square beats both blues."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you'd have saved up for dark blue."
+    }
+  ]
+}

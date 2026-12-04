@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 47.2,
+ "size_mb": 7.4,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9783783783783784,
+ "heard": "Monopoly orange or dark blue. One gets almost twice the landings. Dark blue looks like the prize the Preciest squares on the board, but the dice don't care what a square costs. You roll two dice so seven comes up most one time in six, then six and eight. Now find the busiest square on the board, it's jail. Go to jail, the cards, three doubles in a row, they all send you there. So the whole table keeps leaving from the same corner. From jail a six lands on the first orange, an eight on the second, a nine on the third. Even a seven drops you right in the middle of them. That's seven rolls and 18 out of jail that hit orange. So what's wrong with dark blue? It sits just pass go to jail. That corner sends people away before they ever get there. A computer plays two million turn. Orange gets landed on about 10 times every 100 turns. Dark blue about five. And every orange square beats both blues. Subscribe if you'd have saved up for dark blue.",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.0,
+ "build_seconds": 164,
+ "draft": false
+}

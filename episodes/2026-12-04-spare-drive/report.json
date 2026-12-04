@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 44.1,
+ "size_mb": 8.0,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9829545454545454,
+ "heard": "lose any one of your five drives and not one byte is gone. There's no copy of each drive. A copy would double what you pay. This costs one extra drive. Your files are spread over four drives. Take one bit from each, 1011. Add a fifth drive. For every position it stores one bit is the number of ones odd. Here there are three ones, so write a one. Now every column has an even number of ones counting the fifth drive. Then drive three dies. The fifth drive never kept a copy of drive three. So how does it come back? Count the ones that are left three, but every column has to be even. So the missing bit is a one. Do that for every bit and drive three comes back exactly. It works for any drive even the fifth. One extra drive protects all four. You pay a quarter more not double. That's RAID 5. But what if two drives die at once? Can you still get them back?",
+ "music": "Airport Lounge",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.0,
+ "build_seconds": 160,
+ "draft": false
+}
