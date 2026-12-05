@@ -1,0 +1,81 @@
+{
+  "slug": "password-reset",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: forgot your password? the site can't tell you, it never knew it (HookText Forgot it? They never knew it., over a login card with a 'Forgot password?' link); rule out: not hidden, not locked in a safe, thrown away the moment you made it; context: it keeps a fingerprint; step 1 hash: hunter2 -> 64 characters (SHA-256 f52fbd32...); step 2 change one letter (hunter3 fb8c2e2b...): 61 of 64 characters change, and nothing runs it backwards; step 3 login: hash what you typed, compare; re-hook: sites get hacked, a hacker hashes a list of common passwords once and matches every account; step 4 salt: 16 random bytes per user, same password, different fingerprints, start over for every account; step 5 slow: bcrypt cost 12 = 4,096 rounds, every guess pays it; payoff: nothing to send back, that's why you get a reset link; CTA checkable comment: a site emails you your old password, what does that tell you? (it stored it readable). Experiment: voice speed 1.15 at 12:00 (5 Dec), hook claim + comment CTA (odd day).",
+  "title": "Why a site can't tell you your password",
+  "description": "A well-built site never stores your password. It runs it through a hash (SHA-256 turns \"hunter2\" into 64 characters starting f52fbd32; \"hunter3\" gives fb8c2e2b, with 61 of the 64 characters different) and keeps only that fingerprint; at login it hashes what you type and compares. Each user also gets a random 16-byte salt mixed in, so a leaked list can't be matched against one precomputed table of common passwords, and a slow hash like bcrypt (cost 12 = 4,096 rounds) makes every guess expensive. So there's nothing to send back, only a reset link.\n\nNumbers checked in code (verify.py: the on-screen hashes, 100,000 random one-letter changes flip 50.0% of the bits). Sources: OWASP Password Storage Cheat Sheet, Wikipedia (bcrypt).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Forgot your password? The site can't tell you, because it never kept it. Here's what it keeps instead.",
+  "tags": [
+    "password",
+    "password hashing",
+    "salt",
+    "bcrypt",
+    "sha-256",
+    "cybersecurity",
+    "computer science",
+    "tech",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "chill"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "Hashing is one-way, the right approach for password validation; a unique random salt per password defeats precomputed rainbow tables / lookups; work factor = iterations, bcrypt minimum 10; passwords should never be stored in plain text (https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html, fetched 2026-12-05)",
+    "bcrypt: 16-byte (128-bit) salt; cost is log2 of iterations, cost 12 = 2^12 = 4,096; Provos & Mazieres, USENIX 1999; can be made arbitrarily slow (https://en.wikipedia.org/wiki/Bcrypt, fetched 2026-12-05)",
+    "SHA-256('hunter2') = f52fbd32b2b3b86f...; SHA-256('hunter3') = fb8c2e2b85ca81eb...; 64 hex characters; 61 of 64 differ (verify.py)",
+    "100,000 random passwords with one character changed: 128.0 of 256 bits flip on average, ~60 of 64 hex characters change (verify.py)",
+    "Same password with two different 16-byte salts gives different hashes (e8d1e185... vs d68a9313...) (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Forgot your password? The site never even knew it.",
+      "speed": 1.35
+    },
+    {
+      "id": "ruleout",
+      "say": "It's not hiding it, or locking it in a safe. Your password was thrown away the moment you made it."
+    },
+    {
+      "id": "context",
+      "say": "The site keeps a fingerprint instead."
+    },
+    {
+      "id": "hash",
+      "say": "Your password goes through a hash. Hunter 2 comes out as 64 characters of noise."
+    },
+    {
+      "id": "onechar",
+      "say": "Change one letter, and almost every character changes. And nothing can run it backwards."
+    },
+    {
+      "id": "login",
+      "say": "When you log in, the site hashes what you typed. Same fingerprint? You're in."
+    },
+    {
+      "id": "rehook",
+      "say": "But sites get hacked. A hacker hashes a list of common passwords once, and checks every account against it."
+    },
+    {
+      "id": "salt",
+      "say": "So the site adds salt: 16 random bytes per user. Same password, different fingerprints. The hacker starts over for every account."
+    },
+    {
+      "id": "slow",
+      "say": "Then it makes the hash slow on purpose. Bcrypt repeats its work 4,096 times. A hacker pays that on every guess."
+    },
+    {
+      "id": "payoff",
+      "say": "So there's nothing to send back. That's why you only ever get a reset link."
+    },
+    {
+      "id": "cta",
+      "say": "So if a site ever emails you your old password, what does that tell you?"
+    }
+  ]
+}

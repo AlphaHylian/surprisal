@@ -1,0 +1,78 @@
+{
+  "slug": "toast-pan",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: three slices of toast, a pan that fits two: 4 minutes or 3? (HookText 3 slices, room for 2: 4 min vs 3 min, over a pan with two spots and three slices); rule out: everyone does 4, two slices both sides, then the last alone, half the pan empty for 2 minutes; context: 1 minute a side, 3 slices = 6 sides; step 1 the pan does 2 sides a minute, 6 / 2 = 3 minutes is the floor; step 2 minute 1: A and B first side; step 3 minute 2: flip A, take B off half done, put C in; re-hook: B and C both half toasted, sounds like a mess; step 4 minute 3: B and C second sides, all done in 3; step 5 rule: count sides not slices, never leave a spot empty: 5 slices = 10 sides = 5 minutes, not 6; payoff: pausing a job halfway so nothing sits idle is how machines and computers get scheduled too (preemptive scheduling, McNaughton 1959); CTA subscribe if you'd have taken 4 minutes (loops to the hook). Experiment: voice speed 1.3 at 20:00 (5 Dec), hook versus + subscribe CTA (odd day).",
+  "title": "3 slices, a pan for 2: why it takes 3 minutes, not 4",
+  "description": "Three slices of toast, a pan with room for two, one minute a side. The usual way (two slices, both sides, then the last one alone) takes 4 minutes with half the pan empty for two of them. Count sides instead: 6 sides, 2 per minute, so 3 minutes is the floor, and you can hit it: minute 1 A and B, minute 2 A's second side and C, minute 3 B and C. The rule: total sides divided by pan space, rounded up, never leaving a spot empty (5 slices: 5 minutes, not 6). Splitting a job and finishing it later so no machine sits idle is preemptive scheduling (McNaughton's rule, 1959).\n\nNumbers checked in code (verify.py: every possible schedule searched for 1 to 8 slices with room for 2 or 3).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Three slices of toast, a pan that fits two. Everyone takes 4 minutes; it only needs 3. Count sides, not slices.",
+  "tags": [
+    "toast puzzle",
+    "scheduling",
+    "cooking hack",
+    "puzzle",
+    "optimization",
+    "math puzzle",
+    "math",
+    "maths",
+    "everyday math"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.3,
+  "facts_checked": [
+    "Fastest time for n slices, pan for k, 1 min per side = max(2, ceil(2n/k)); brute force over all schedules for n = 1..8, k = 2, 3; naive batches 2*ceil(n/k): 3 slices 3 vs 4 min, 5 slices 5 vs 6 (verify.py)",
+    "On-screen schedule A+B, A+C, B+C toasts every side twice in 3 minutes with no empty spot; naive leaves 2 spot-minutes empty (verify.py)",
+    "Preemptive scheduling on identical machines: optimal makespan max(total work / m, longest job), reached by McNaughton's wrap-around rule (R. McNaughton, 'Scheduling with deadlines and loss functions', Management Science 6(1), 1959; summarized at https://www.slideshare.net/slideshow/parallel-machines/12029698 and https://core.ac.uk/download/82894099.pdf, fetched 2026-12-05)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Three slices of toast, a pan for two: 4 minutes, or 3 minutes?",
+      "speed": 1.4
+    },
+    {
+      "id": "ruleout",
+      "say": "Everyone takes 4. Two slices, both sides, then the last one alone. Half your pan sits empty for 2 minutes."
+    },
+    {
+      "id": "context",
+      "say": "Each side takes a minute. So count the work: 3 slices have 6 sides in total."
+    },
+    {
+      "id": "floor",
+      "say": "Your pan does 2 sides a minute. 6 sides, 2 at a time: 3 minutes is the floor. Can you hit it?"
+    },
+    {
+      "id": "min1",
+      "say": "Minute 1: slices A and B toast their first side."
+    },
+    {
+      "id": "min2",
+      "say": "Minute 2: flip A. Take B off, half done, and put slice C in its place."
+    },
+    {
+      "id": "rehook",
+      "say": "Now slices B and C are each toasted on one side. Sounds like a mess."
+    },
+    {
+      "id": "min3",
+      "say": "Minute 3: B's other side, C's other side. All three done. 3 minutes."
+    },
+    {
+      "id": "rule",
+      "say": "The rule: count sides, not slices, and keep both spots busy every minute. Got 5 slices? That's 10 sides: 5 minutes instead of 6 minutes."
+    },
+    {
+      "id": "payoff",
+      "say": "Pause a job halfway so nothing sits idle. That's how factory machines and computer processors get scheduled too."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you'd have taken 4 minutes."
+    }
+  ]
+}

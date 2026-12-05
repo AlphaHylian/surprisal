@@ -25,7 +25,7 @@ if [ ! -x "$VENV/bin/manim" ]; then
   log "creating Python environment"
   python3 -m venv "$VENV"
   "$VENV/bin/pip" install -q --upgrade pip
-  "$VENV/bin/pip" install -q manim kokoro-onnx soundfile faster-whisper num2words fonttools numpy
+  "$VENV/bin/pip" install -q manim kokoro-onnx soundfile faster-whisper "av<16" num2words fonttools numpy
 fi
 "$VENV/bin/python" -c "import msgpack, requests" 2>/dev/null || "$VENV/bin/pip" install -q msgpack requests
 

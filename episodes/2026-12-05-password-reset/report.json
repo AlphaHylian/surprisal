@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 52.7,
+ "size_mb": 9.6,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9827586206896551,
+ "heard": "forgot your password, the site never even knew it. It's not hiding it or locking it in a safe. Your password was thrown away the moment you made it. The site keeps a fingerprint instead. Your password goes through a hash. Hunter 2 comes out as 64 characters of noise. Change one letter and almost every character changes and nothing can run it backwards. When you log in, the site hashes what you typed. Same fingerprint, you're in, but sites get hacked. A hacker hashes a list of common passwords once and checks every account against it. So the site adds salt, 16 random bytes per user. Same password, different fingerprints. The hacker starts over for every account. Then it makes the hash slow on purpose. B -crip repeats its work 4 ,096 times. A hacker pays that on every guess. So there's nothing to send back. That's why you only ever get a reset link. So if a site ever emails you your old password, what does that tell you?",
+ "music": "Wallpaper",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.2,
+ "build_seconds": 147,
+ "draft": false
+}

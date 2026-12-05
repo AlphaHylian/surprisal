@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 47.5,
+ "size_mb": 8.3,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9885714285714285,
+ "heard": "Three slices of toast, a pan for two. Four minutes or three minutes? Everyone takes four. Two slices both sides and the last one alone. Half your pan sits empty for two minutes. Each side takes a minute. So count the work. Three slices have six sides in total. Your pan does two sides a minute. Six sides, two at a time. Three minutes is the floor. Can you hit it? Minute one slices A and B toast their first side. Minute two, flip A. Take B off half done and put slice C in its place. Now slices B and C are each toasted on one side. Sounds like a mess. Minute three, B's other side, C's other side. All three done. Three minutes. The rule, count sides not slices and keep both spots busy every minute. Got five slices? That's 10 sides, five minutes instead of six minutes. Pause a job halfway so nothing sits idle. That's how factory machines and computer processors get scheduled to. Subscribe if you'd have taken four minutes.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.0,
+ "build_seconds": 131,
+ "draft": false
+}
