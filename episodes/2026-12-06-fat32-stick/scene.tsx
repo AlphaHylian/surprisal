@@ -47,8 +47,8 @@ const HookBody: React.FC = () => {
       <HookText>{"**5 GB** movie:\nFAT32 vs exFAT"}</HookText>
       <Riser to={tOne} volume={0.5} />
       <Camera keys={[[0, { zoom: 1.03 }], [at.dur, { zoom: 1.1 }]]}>
-        <At x={CX} y={640}><Appear at={0} from="pop"><Movie /></Appear></At>
-        <At x={CX} y={980}><Appear at={0} from="pop"><Stick fs="FAT32 ?" w={520} /></Appear></At>
+        <At x={CX} y={660}><Appear at={0} from="pop"><Movie size={1.35} /></Appear></At>
+        <At x={CX} y={1040}><Appear at={0} from="pop"><Stick fs="FAT32 ?" w={680} /></Appear></At>
       </Camera>
     </>
   );
@@ -230,7 +230,7 @@ const PayoffBody: React.FC = () => {
     <>
       <Headline color={C.mint}>Reformat as exFAT</Headline>
       <At x={CX} y={820}><Shake at={tRef} amp={8}><Stick fs={reformatted ? "exFAT" : "FAT32"} fsColor={reformatted ? C.mint : C.ink} fill={tween(t, tOn, tOn + 0.6, 0.5, 0.66)} w={600} /></Shake></At>
-      <div style={{ position: "absolute", left: CX - 120, top: tween(slide, 0, 1, 330, 560), width: 240, opacity: 1 - tween(slide, 0.75, 1, 0, 1) }}>
+      <div style={{ position: "absolute", left: CX - 120, top: tween(slide, 0, 1, 330, 700), width: 240, opacity: 1 - tween(slide, 0.6, 1, 0, 1) }}>
         <div style={{ display: "flex", justifyContent: "center" }}><Movie size={0.8} /></div>
       </div>
       <At x={CX} y={1080}><Appear at={tSame - 0.2} from="pop"><Chip color={C.mint} size={50}>same stick, same space</Chip></Appear></At>
@@ -243,7 +243,7 @@ const PayoffBody: React.FC = () => {
 // ---------------------------------------------------------------- CTA
 const CtaBody: React.FC = () => (
   <>
-    <At x={CX} y={640}><Stick fs="FAT32 ?" w={560} /></At>
+    <At x={CX} y={640}><Stick fs="FAT32 ?" w={680} /></At>
     <At x={CX} y={860}><Appear at={0.2} from="pop"><Text size={60} color={C.amber}>full? not even close</Text></Appear></At>
   </>
 );

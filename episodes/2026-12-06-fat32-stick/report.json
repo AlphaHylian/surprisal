@@ -1,0 +1,20 @@
+{
+ "ok": false,
+ "problems": [
+  "speech starts at 0.07s; the first word must start at 0 (check the first beat is the first thing in construct() and nothing plays before it)"
+ ],
+ "warnings": [],
+ "duration_s": 56.5,
+ "size_mb": 3.5,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9195979899497487,
+ "heard": "Your movie is 5 gigabyte fat 32 or X fat. Your 32 gigabyte stick is half empty, and it still says the file is too large. It isn't out of space. It can't write the number down. Every file on the stick gets a label with its size and bytes. Fat 32 gives that size 32 bits. Every bit you add doubles what you can count. 10 bits reach about 1 ,000, 20 bits a million, 30 bits a billion. All 32 bits top out at 4 ,294 ,967 ,295 bytes. That's 4 gigabytes minus 1 byte. Your movie needs a bigger number than the label can hold. So why is fat 32 still on so many sticks? Because almost every TV camera and car stereo can read it. X fat gives the size 64 bits. That counts past 18 billion billion bytes. Copy your files off, reformat the stick is X fat, and the movie goes straight on. Same stick, same free space. Subscribe if you thought your stick was full.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.07,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.4,
+ "build_seconds": 1043,
+ "draft": true
+}
