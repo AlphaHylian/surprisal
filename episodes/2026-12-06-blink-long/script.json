@@ -1,0 +1,303 @@
+{
+ "slug": "blink-long",
+ "format": "long",
+ "series": "everyday",
+ "hook_style": "how-to",
+ "hook_type": "claim",
+ "angle": "long-form of the blink-photo Short (1 Dec; best engaged views x average view % among the past 7 days' Shorts with numbers: 587 x 51.8% = 30,400 at day 3, next toilet-roll 365 x 62.5% = 22,800 at day 5). Chapters: one shot or five (the zoom-in disappointment, CSIRO, Ig Nobel 2006) / one person, one moment (10 blinks a minute posing, 0.25 s, 2.5 s a minute = 1 in 24, 96%) / everyone at once (24x24 grid 529/576 = 92%, x96% per person: 3 88%, 4 84%, 10 65%, 15 53%, below half at 17, 30 28%, 50 12%, 100 1 in 70) + subscribe / how many shots (adding trap 106%, flip to all-fail 47%^5 = 2%, 53/78/89/95/98, 100,000-photo simulation 53%/98%, 7 for 99%, n/3 rule, bad light 1 in 16 n/2, 88-99% under 20) / where the rule breaks (30: 96%, 60: 80%, 90: 48%, cliff vs straight line, ~4 mid-blink, 210 shots for 99%) / bursts and countdowns (burst 0.1 s apart 90% vs 1 s apart 98%, gap > blink = independent, viewer's '1 2 3' comment = worst case) / the phone's trick (Best Take: each person needs one open frame, 1 in 8 million, 99.9998%; Christmas lights in series 0.99^50 = 61%, shunts) / your turn (CTA: face swapping, 15 people, 99%: how many shots? answer 3: 2 shots 97.4%, 3 shots 99.9%).",
+ "title": "How many shots so nobody blinks in your group photo",
+ "description": "Posing for a photo, people blink about 10 times a minute and each blink lasts a quarter of a second, so any one person's eyes are shut one moment in 24: 96% open. A group shot needs everyone open at once, so the chances multiply: 15 people 53%, 30 people 28%, 100 people about 1 in 70. Five shots all fail only 0.47^5 = 2% of the time, which gives the rule of thumb from Nic Svenson and Piers Barnes (CSIRO, Ig Nobel Prize in mathematics 2006): divide the group by 3, by 2 in bad light. The rule breaks for big groups (90 people, 30 shots: 48%), shots in a fast burst aren't independent (5 shots 0.1 s apart: 90%; 1 s apart: 98%), and face-swapping phones change the question so each person only needs one open frame (99.9998% from 5 shots).\n\nNumbers checked in code (verify.py): every percentage in the video, the n/3 and n/2 rules for every group size, and two 100,000-trial simulations with random blinks. Sources: omnicalculator.com/other/blink-free-photos (Barnes and Svenson's model), en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners, kottke.org/07/02/rule-of-thumb-to-avoid-photographing-people, blog.google/products/photos/how-google-photos-best-take-works, en.wikipedia.org/wiki/Christmas_lights.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics",
+ "tags": [
+  "group photo",
+  "blinking",
+  "photography tips",
+  "probability",
+  "ig nobel",
+  "best take",
+  "christmas lights",
+  "everyday math",
+  "math",
+  "maths"
+ ],
+ "music_moods": [
+  "calm"
+ ],
+ "facts_checked": [
+  "Model P = 1 - x t per person, group P^n; posing blink rate drops to ten times per minute, 15 in bad light; blink lasts 250 ms; Nic Svenson and Dr Piers Barnes from CSIRO; photos for 99%: T >= log(0.01)/log(1 - P^n), rounded up (https://www.omnicalculator.com/other/blink-free-photos, fetched 2026-12-06)",
+  "Ig Nobel Prize 2006, Mathematics: Nic Svenson and Piers Barnes, for calculating the number of photographs you must take to (almost) ensure that nobody in a group photo will have their eyes closed (https://en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners, fetched 2026-12-06)",
+  "Rule of thumb: divide the number of people by three, by two in bad light (https://kottke.org/07/02/rule-of-thumb-to-avoid-photographing-people, fetched 2026-12-01)",
+  "Best Take: Google Pixel feature that blends faces from a series of similar shots; take consecutive photos within 10 seconds, then pick faces (https://blog.google/products/photos/how-google-photos-best-take-works/ and https://store.google.com/gb/magazine/pixel-best-take, search 2026-12-06)",
+  "Series-wired Christmas light sets of the 1950s-60s went completely dark when a single bulb failed; mini-lights have shunts so a set keeps working with a burned-out bulb (https://en.wikipedia.org/wiki/Christmas_lights, fetched 2026-12-06)",
+  "1/24 shut, 96% open; 2 people 92% (529/576); 3 88%, 4 84%, 10 65%, 15 53%, first below half at 17, 30 28%, 50 12%, 100 1.4% (1 in 70) (verify.py)",
+  "15 people: one shot fails 47%; 1-5 shots 53/78/89/95/98%; 7 shots for 99%; n/3 for 3-19 people 88-99%; bad light 15/16 per person, 15 people 38% one shot, n/2 rule 95%+ (verify.py)",
+  "Rule n/3 for 30/60/90 people: 96/80/48%; 90 people one shot 2.2%, 210 shots for 99%; 90/24 = 3.75 people mid-blink (verify.py)",
+  "100,000-trial Poisson-blink simulation, 15 people: one shot 53.4%, 5 shots 1 s apart 97.9%, 0.3 s apart the same, 0.1 s apart 90.4% (verify.py)",
+  "Face swap: one person shut in all 5 shots (1/24)^5 = 1 in 7,962,624; all 15 99.9998%; CTA: 2 shots 97.4%, 3 shots 99.9% -> 3; lights 0.99^50 = 60.5% (verify.py)"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Group photo of 15 people: one careful shot is a coin flip.",
+   "chapter": "One shot or five"
+  },
+  {
+   "id": "promise",
+   "say": "By the end of this, you'll know exactly how many shots any group needs, why the usual rule falls apart for big groups, and the trick your phone uses to cheat the math."
+  },
+  {
+   "id": "s1",
+   "say": "You've got everyone lined up. The light is good, everyone's smiling, and you take one careful shot. On the little screen, it looks perfect."
+  },
+  {
+   "id": "s2",
+   "say": "Then you zoom in at home, and somebody's eyes are shut. Again. It happens so often it feels like a curse."
+  },
+  {
+   "id": "s3",
+   "say": "It isn't a curse. It's a number. Two researchers at CSIRO, Australia's national science agency, worked it out, and in 2006 it won them an Ig Nobel Prize in mathematics."
+  },
+  {
+   "id": "s4",
+   "say": "Their model fits on a napkin, and it explains why your photos fail, how many shots fix it, and where even that stops working."
+  },
+  {
+   "id": "o1",
+   "say": "Start with one person. When people pose for a photo, they blink about 10 times a minute.",
+   "chapter": "One person, one moment"
+  },
+  {
+   "id": "o2",
+   "say": "Each blink keeps the eyes shut for about a quarter of a second."
+  },
+  {
+   "id": "o2b",
+   "say": "Your camera's shutter is open for a far thinner slice than that, often a hundredth of a second or less. So all that matters is whether the eyes are shut at that one instant."
+  },
+  {
+   "id": "o3",
+   "say": "So in every minute, that person's eyes are shut for 10 quarter seconds. That's 2.5 seconds of every minute."
+  },
+  {
+   "id": "o3b",
+   "say": "Over a whole hour of posing, that adds up to two and a half minutes with eyes shut."
+  },
+  {
+   "id": "o4",
+   "say": "2.5 seconds out of 60 is one in 24. Pick a random moment, and there's a one in 24 chance you catch them in the middle of a blink."
+  },
+  {
+   "id": "o5",
+   "say": "Flip it around: 23 times out of 24, their eyes are open. That's 96%. For one person, one shot is almost always fine."
+  },
+  {
+   "id": "o6",
+   "say": "Hold on to that 96%. Everything else in this video is built out of it."
+  },
+  {
+   "id": "e1",
+   "say": "Now add a second person. Your shot only works if both of them have their eyes open at the very same moment.",
+   "chapter": "Everyone at once"
+  },
+  {
+   "id": "e2",
+   "say": "Draw it as a grid. 24 moments for the first person across the top, 24 for the second down the side. That's 576 squares."
+  },
+  {
+   "id": "e3",
+   "say": "The first person blinks in one column, the second in one row. Every square outside them is a good photo: 23 times 23, that's 529 of the 576."
+  },
+  {
+   "id": "e4",
+   "say": "529 out of 576 is 92%. Their blinks have nothing to do with each other, so the chances multiply: 96% times 96%."
+  },
+  {
+   "id": "e5",
+   "say": "Every person you add multiplies by 96% again. It feels like a tiny cost each time. It isn't."
+  },
+  {
+   "id": "e5b",
+   "say": "Three people: 96% three times is 88%. Four people: 84%. Each step down looks small."
+  },
+  {
+   "id": "e6",
+   "say": "10 people: 65%. 15 people: 53%. That's your coin flip."
+  },
+  {
+   "id": "e7",
+   "say": "By 17 people, it drops below a half. 30 people: 28%. 50 people: 12%. A school photo of 100 people works about one time in 70."
+  },
+  {
+   "id": "e7b",
+   "say": "Look at what that means for a big family gathering. Doubling the group from 15 to 30 doesn't halve your chances. It squares them: 53% times 53% is 28%."
+  },
+  {
+   "id": "e8",
+   "say": "No single person is the problem. Each one only takes away 4% of what's left. But 4% of what's left, again and again, eats almost everything."
+  },
+  {
+   "id": "sub",
+   "say": "If you like seeing the math inside small everyday problems, subscribe. There are two of these every day."
+  },
+  {
+   "id": "m1",
+   "say": "So take more shots. But how many? The tempting move is to add. One shot is 53%, so two shots must be 106%. That can't be right.",
+   "chapter": "How many shots"
+  },
+  {
+   "id": "m1b",
+   "say": "Adding counts the good outcomes twice. A set where shot one and shot two both work gets counted once for each, and the total runs past 100%."
+  },
+  {
+   "id": "m2",
+   "say": "Turn the question around. Instead of asking when a shot works, ask when every shot fails."
+  },
+  {
+   "id": "m3",
+   "say": "One shot of your 15 fails 47% of the time. Five shots all fail only if each one of them does: 47% times 47%, five times over."
+  },
+  {
+   "id": "m4",
+   "say": "That's about 2%. So with five shots, there's a 98% chance at least one of them has every eye open."
+  },
+  {
+   "id": "m4b",
+   "say": "Each extra shot cuts the chance of total failure roughly in half, because each one fails a little under half the time."
+  },
+  {
+   "id": "m5",
+   "say": "Watch it climb. One shot: 53%. Two shots: 78%. Three shots: 89%. Four shots: 95%. Five shots: 98%."
+  },
+  {
+   "id": "m6",
+   "say": "We checked it with 100,000 simulated photos of 15 people, blinking at random. One shot came out clean 53% of the time. Five shots, 98%."
+  },
+  {
+   "id": "m7",
+   "say": "Want 99%? You need 7 shots. The researchers turned all of this into a rule of thumb: divide the number of people by 3."
+  },
+  {
+   "id": "m8",
+   "say": "In bad light, people blink more, about 15 times a minute. Then one moment in 16 is a blink, and the rule becomes: divide by 2."
+  },
+  {
+   "id": "m9",
+   "say": "For any group under 20, dividing by 3 lands you between 88% and 99%. That's why the rule works for family photos."
+  },
+  {
+   "id": "r1",
+   "say": "But try it on a big group. 30 people, 10 shots: 96%. Still fine.",
+   "chapter": "Where the rule breaks"
+  },
+  {
+   "id": "r2",
+   "say": "60 people, 20 shots: 80%. 90 people, 30 shots: 48%. Worse than a coin flip, after 30 shots."
+  },
+  {
+   "id": "r3",
+   "say": "Here's why. Every person you add shrinks one shot's chance by 4% of what's left, so that chance falls off a cliff. The rule only adds shots in a straight line. The cliff wins."
+  },
+  {
+   "id": "r3b",
+   "say": "Another way to see it: with 90 people, about 4 of them are mid-blink in any one shot. Getting zero is the rare event."
+  },
+  {
+   "id": "r4",
+   "say": "For 90 people, one shot works about 2% of the time. To be 99% sure, you'd need 210 shots."
+  },
+  {
+   "id": "r4b",
+   "say": "At one photo a second, 210 shots is three and a half minutes of everyone holding a smile."
+  },
+  {
+   "id": "r5",
+   "say": "So for big groups, don't divide by 3. Work out one shot's chance first, then count the shots you need from there."
+  },
+  {
+   "id": "i1",
+   "say": "There's a catch hiding in all this multiplying. It only works if the shots are independent, and the easiest way to break that is to hold down the button.",
+   "chapter": "Bursts and countdowns"
+  },
+  {
+   "id": "i2",
+   "say": "A burst can fire 10 shots in one second. But a blink lasts a quarter of a second, so somebody who's blinking in one frame is still blinking in the next two."
+  },
+  {
+   "id": "i2b",
+   "say": "How far apart is enough? Once the gap is longer than a blink, a quarter of a second, one frame tells you nothing about the next. A second apart is comfortably there."
+  },
+  {
+   "id": "i3",
+   "say": "We simulated it. 15 people, 5 shots. Taken a tenth of a second apart, at least one is clean 90% of the time. Spaced a second apart, 98%."
+  },
+  {
+   "id": "i3b",
+   "say": "Five frames packed into less than half a second behave more like three independent shots than five."
+  },
+  {
+   "id": "i4",
+   "say": "That's the difference between one failed set in 10 and one in 50. Same five shots. Just spread them out."
+  },
+  {
+   "id": "i5",
+   "say": "A viewer made a good point about the last video: if you count 1, 2, 3, people can hold their eyes open for the click. That breaks the random-blink idea in your favor, so treat these numbers as the worst case."
+  },
+  {
+   "id": "p1",
+   "say": "Now the cheat. Some phones, like Google's Pixel with its Best Take feature, take a few shots and let you swap in each person's face from any of them.",
+   "chapter": "The phone's trick"
+  },
+  {
+   "id": "p1b",
+   "say": "Google's advice is to take a few photos in a row within about 10 seconds, then pick the faces afterwards."
+  },
+  {
+   "id": "p2",
+   "say": "That changes the question completely. You no longer need everyone open in the same shot. Each person only needs to be open in one of them."
+  },
+  {
+   "id": "p3",
+   "say": "For one person to be shut in all 5 shots: one in 24, five times over. That's about one in 8 million."
+  },
+  {
+   "id": "p4",
+   "say": "So for all 15 people, it's close to certain. Same five shots, but from 98% to 99.9998%."
+  },
+  {
+   "id": "p4b",
+   "say": "Even with 50 people, five swapped shots still get you past 99.99%."
+  },
+  {
+   "id": "p5",
+   "say": "It's the difference between needing everyone to be lucky at the same time, and needing each person to be lucky once."
+  },
+  {
+   "id": "p6",
+   "say": "You've met this math every December. Old Christmas lights were wired in a chain, and one dead bulb turned off the whole string."
+  },
+  {
+   "id": "p7",
+   "say": "Say each bulb has a 99% chance of lasting the season. A string of 50 bulbs only works if all 50 do: 99% to the 50th power is 61%."
+  },
+  {
+   "id": "p8",
+   "say": "Newer strings put a tiny bypass in each bulb, so a dead one doesn't break the chain. Same fix as the phone: each part only has to work for itself."
+  },
+  {
+   "id": "y1",
+   "say": "So here's your plan. Count your group. Divide by 3, or by 2 in bad light. Space your shots out. And for a big group, do the math, or let the phone swap the faces.",
+   "chapter": "Your turn"
+  },
+  {
+   "id": "y1b",
+   "say": "15 people, one shot: 53%. Five spaced shots: 98%. Five shots with face swapping: as close to certain as photography gets."
+  },
+  {
+   "id": "y2",
+   "say": "Here's one to try. With a phone that swaps faces, how many shots does your group of 15 people need, to be 99% sure everyone has their eyes open?"
+  },
+  {
+   "id": "y3",
+   "say": "Put your answer in the comments. It's fewer than you'd think."
+  }
+ ]
+}

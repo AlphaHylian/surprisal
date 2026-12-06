@@ -1,0 +1,34 @@
+{
+  "slug": "fat32-stick",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: your movie is 5 GB, FAT32 or exFAT, only one can hold it (HookText '5 GB movie: FAT32 vs exFAT', over a USB stick and a movie file); rule out: your 32 GB stick is half empty and still says file too large, it's not out of space, it can't write the number down; context: every file gets a label with its size in bytes, FAT32 gives it 32 bits; step 1 each bit doubles: 10 bits about a thousand, 20 a million, 30 a billion; step 2 32 bits top out at 4,294,967,295; step 3 4 GB minus one byte, the 5 GB movie needs a bigger number; re-hook: so why is FAT32 still on so many sticks? almost every TV, camera and car stereo reads it; step 4 exFAT gives the size 64 bits, past 18 billion billion bytes; payoff: copy files off, reformat as exFAT, the movie goes straight on, same stick same free space; CTA subscribe if you thought your stick was full (loops to the hook). Experiment: voice speed 1.15 at 12:00 (6 Dec), hook versus + subscribe CTA (even day).",
+  "title": "Why a half-empty USB stick refuses your 5 GB file",
+  "description": "FAT32 writes every file's size into a 4-byte (32-bit) field, and 32 bits top out at 4,294,967,295: 4 GB minus one byte. So a 5 GB movie can't go on a FAT32 stick even when it has 16 GB free; the stick isn't full, it just can't write the number down. exFAT stores the size in 8 bytes (64 bits), which counts past 18 billion billion bytes. Copy your files off, reformat the stick as exFAT and the file fits (check first that your TV or car stereo reads exFAT; FAT32 is still common because almost everything reads it).\n\nNumbers checked in code (verify.py: the 32- and 64-bit limits, the doubling, and 200,000 random file sizes). Sources: Wikipedia, File Allocation Table (FAT32 maximum file size 4,294,967,295 bytes, from the 4-byte file length entry) and exFAT (file size stored in eight bytes).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Your USB stick is half empty and still says the 5 GB file is too large. FAT32 can only write a file size up to 4,294,967,295 bytes.",
+  "tags": ["fat32", "exfat", "usb stick", "file too large", "binary", "bits", "computer science", "tech tips", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.15,
+  "facts_checked": [
+    "FAT32 maximum file size is 4 GB minus 1 byte, 4,294,967,295 (2^32 - 1) bytes, a consequence of the 4-byte file length entry in the directory table (https://en.wikipedia.org/wiki/File_Allocation_Table, fetched 2026-12-06)",
+    "exFAT stores file size references in eight instead of four bytes (64 bits); exFAT is the default file system for SDXC cards over 32 GB (https://en.wikipedia.org/wiki/ExFAT, fetched 2026-12-06)",
+    "2^10 = 1,024 (about a thousand), 2^20 = 1,048,576 (a million), 2^30 = 1,073,741,824 (a billion); 2^32 - 1 = 4,294,967,295 = 4 GiB - 1 byte (verify.py)",
+    "5 GB = 5,000,000,000 bytes > 4,294,967,295, doesn't fit a 32-bit unsigned field, fits 64 bits; 32 GB stick half empty = 16 GB free > 5 GB (verify.py)",
+    "2^64 - 1 = 18,446,744,073,709,551,615, past 18 billion billion (verify.py)",
+    "200,000 random file sizes 0-10 GB: a size fits and round-trips in 32 bits exactly when it is at most 2^32 - 1 (42.9%), always in 64 bits (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "Your movie is 5 gigabytes. FAT 32 or ex-FAT: only one can hold it.", "speed": 1.35},
+    {"id": "ruleout", "say": "Your 32 gigabyte stick is half empty, and it still says the file is too large. It isn't out of space. It can't write the number down."},
+    {"id": "context", "say": "Every file on the stick gets a label with its size in bytes. FAT 32 gives that size 32 bits."},
+    {"id": "double", "say": "Every bit you add doubles what you can count. 10 bits reach about a thousand. 20 bits, a million. 30 bits, a billion."},
+    {"id": "max", "say": "All 32 bits top out at 4,294,967,295 bytes."},
+    {"id": "short", "say": "That's 4 gigabytes, minus one byte. Your movie needs a bigger number than the label can hold."},
+    {"id": "rehook", "say": "So why is FAT 32 still on so many sticks? Because almost every TV, camera and car stereo can read it."},
+    {"id": "fix", "say": "Ex-FAT gives the size 64 bits. That counts past 18 billion billion bytes."},
+    {"id": "payoff", "say": "Copy your files off, reformat the stick as ex-FAT, and the movie goes straight on. Same stick, same free space."},
+    {"id": "cta", "say": "Subscribe if you thought your stick was full."}
+  ]
+}
