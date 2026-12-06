@@ -3,8 +3,8 @@
  "problems": [],
  "warnings": [],
  "duration_s": 57.4,
- "size_mb": 3.5,
- "resolution": "540x960",
+ "size_mb": 9.8,
+ "resolution": "1080x1920",
  "caption_match_ratio": 0.9800995024875622,
  "heard": "your five gigabyte movie, fat 32 or ex -fat format. Only one of them can hold it. Your 32 gigabyte stick is half empty and it still says the file is too large. It isn't out of space. It can't write the number down. Every file on the stick gets a label with its size and bytes. Fat 32 gives that size 32 bits. Every bit you add doubles what you can count. 10 bits reach about 1 ,000, 20 bits a million, 30 bits a billion. All 32 bits top out at 4 billion, 294 million, 967 ,295 bytes. That's 4 gigabytes minus one byte. Your movie needs a bigger number than the label can hold. So why is fat 32 still on so many sticks? Because almost every TV camera and car stereo can read it. Ex -fat gives the size 64 bits. That counts past 18 billion billion bytes. Copy your files off, reformat the stick as ex -fat, and the movie goes straight on. Same stick, same free space. Subscribe if you thought your stick was full.",
  "music": "Somewhere Sunny",
@@ -13,6 +13,6 @@
  "final_lufs": -14.9,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.4,
- "build_seconds": 2943,
- "draft": true
+ "build_seconds": 296,
+ "draft": false
 }

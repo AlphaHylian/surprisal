@@ -30,6 +30,7 @@ through verify.py.
 - Ideas added 2026-11-23: your phone's 'storage full' with 128 GB (system share + binary units, follow-up to drive-gigabytes) (tech) [check]; Black Friday 'was $X' anchor prices and how a % off hides the base (everyday) [check]; why 10% tip then 10% tax isn't the same as 20% (everyday).
 
 ## Used
+- (new, not in Ready) 2026-12-06 12:00 (WaUS-PolbHY): fat32-stick (tech, versus, CTA subscribe, speed 1.15): half-empty 32 GB stick refuses a 5 GB file: FAT32 stores file size in 32 bits, max 4,294,967,295 (4 GB - 1 byte); 10/20/30 bits ~ thousand/million/billion; exFAT 64 bits, past 18 billion billion; reformat (TVs/car stereos read FAT32).
 - (new, not in Ready) 2026-12-05 12:00 (13Hc-izbQtc): password-reset (tech, claim, CTA comment): why a site can't tell you your password: SHA-256 hunter2 f52fbd32 / hunter3 fb8c2e2b (61 of 64 chars change), compare fingerprints at login, leaked list + common passwords, 16-byte salt per user, bcrypt cost 12 = 4,096 rounds, reset link; CTA site emails your old password? (stored readable).
 - (new, not in Ready) 2026-12-05 20:00 (tHgwJuZcANk): toast-pan (everyday, versus, CTA subscribe): 3 slices, pan for 2, 1 min a side: 4 min naive vs 3 (6 sides / 2); A+B, A+C, B+C; rule max(2, ceil(2n/k)), 5 slices 5 not 6; preemptive scheduling (McNaughton 1959).
 - (new, not in Ready) 2026-12-01 12:00 (MdM3h6HMo9g): twelve-days (everyday/seasonal, claim, new topic, not from Ready): 12 days of Christmas = 364 gifts, not 78; count by gift k x (13 - k); geese and swans 42 each, drummers 12; 2 x 182; CTA 24 days -> 2,600.
