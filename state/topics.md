@@ -30,6 +30,7 @@ through verify.py.
 - Ideas added 2026-11-23: your phone's 'storage full' with 128 GB (system share + binary units, follow-up to drive-gigabytes) (tech) [check]; Black Friday 'was $X' anchor prices and how a % off hides the base (everyday) [check]; why 10% tip then 10% tax isn't the same as 20% (everyday).
 
 ## Used
+- (new, not in Ready) 2026-12-07 12:00 (T4lbIpyFRrQ): email-third (tech, claim, CTA comment, speed 1.15): 25 MB email limit rejects a 20 MB file: Base64, 64 safe characters = 6 bits, 3 bytes -> 4 characters (+33%), MIME 76-char lines + CRLF (+37%), 20 -> 27 MB, max file ~18 MB; Hi! -> SGkh; CTA 16 characters -> 40 MB.
 - (long-form) 2026-12-06 20:00 (MwdazDc2bY4): blink-long: long-form of blink-photo (1 Dec).
 - (new, not in Ready) 2026-12-06 12:00 (WaUS-PolbHY): fat32-stick (tech, versus, CTA subscribe, speed 1.15): half-empty 32 GB stick refuses a 5 GB file: FAT32 stores file size in 32 bits, max 4,294,967,295 (4 GB - 1 byte); 10/20/30 bits ~ thousand/million/billion; exFAT 64 bits, past 18 billion billion; reformat (TVs/car stereos read FAT32).
 - (new, not in Ready) 2026-12-05 12:00 (13Hc-izbQtc): password-reset (tech, claim, CTA comment): why a site can't tell you your password: SHA-256 hunter2 f52fbd32 / hunter3 fb8c2e2b (61 of 64 chars change), compare fingerprints at login, leaked list + common passwords, 16-byte salt per user, bcrypt cost 12 = 4,096 rounds, reset link; CTA site emails your old password? (stored readable).
