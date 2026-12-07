@@ -3,8 +3,8 @@
  "problems": [],
  "warnings": [],
  "duration_s": 52.4,
- "size_mb": 3.3,
- "resolution": "540x960",
+ "size_mb": 9.5,
+ "resolution": "1080x1920",
  "caption_match_ratio": 0.9454545454545454,
  "heard": "A 25 megabyte email limit won't take your 20 megabyte file. There's room to spare and nothing gets added. Your file just can't travel the way it is. Email was built for text. It safely carries just 64 characters, letters, digits, plus, and slash. 64 is two to the six, so each character holds six bits. Every byte of your file has eight. So take three bytes, 24 bits, and cut them into four pieces of six. So HI and an exclamation mark go out as the letters SGK and H4 characters and all. Every three bytes become four characters. Your file is a third bigger before it leaves, and there's one more tax on top of that. Email lines stop at 76 characters, and every line break adds two more. Now it's 37 % bigger. Your 20 megabytes leave as 27, over the limit. The biggest file that fits is about 18. So if email only allowed 16 characters, how big would your 20 megabyte file get?",
  "music": "Digital Lemonade",
@@ -13,6 +13,6 @@
  "final_lufs": -14.9,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.2,
- "build_seconds": 985,
- "draft": true
+ "build_seconds": 242,
+ "draft": false
 }
