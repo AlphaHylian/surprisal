@@ -74,8 +74,8 @@ const RuleoutBody: React.FC = () => {
     <>
       <Headline>Room to spare</Headline>
       <At x={CX} y={520}><Appear at={0.05} from="fade"><Meter fill={20} /></Appear></At>
-      <At x={790} y={410}><Appear at={0.4} from="pop"><Chip color={C.mint} size={44}>5 MB free</Chip></Appear></At>
-      <At x={CX} y={760}><Appear at={tAdded - 0.3} from="pop"><Text size={58} color={C.ink}>nothing added</Text></Appear></At>
+      <At x={CX} y={650}><Appear at={0.4} from="pop"><Chip color={C.mint} size={44}>5 MB free</Chip></Appear></At>
+      <At x={CX} y={800}><Appear at={tAdded - 0.3} from="pop"><Text size={58} color={C.ink}>nothing added</Text></Appear></At>
       <At x={CX} y={980}><Appear at={tTravel - 0.4} from="slam">
         <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
           <Icon name="Mail" size={120} color={C.amber} /><Text size={60} color={C.amber}>can't travel as is</Text>
@@ -113,7 +113,7 @@ const ContextBody: React.FC = () => {
 // ---------------------------------------------------------------- 6 bits vs 8
 const BitsBody: React.FC = () => {
   const at = useAt();
-  const t6 = at.word("6", 2, 2.2), t8 = at.word("8", 1, 4.0);
+  const t6 = at.word("holds", 1, 2.2), t8 = at.word("byte", 1, 3.4);
   const boxes = (n: number, col: string) => (
     <div style={{ display: "flex", gap: 12 }}>{Array.from({ length: n }, (_, i) => (
       <div key={i} style={{ width: 70, height: 70, borderRadius: 12, background: col, boxShadow: `0 0 14px ${col}88` }} />))}</div>
@@ -156,7 +156,7 @@ const RegroupBody: React.FC = () => {
 // ---------------------------------------------------------------- Hi! -> SGkh
 const ExampleBody: React.FC = () => {
   const at = useAt();
-  const tS = at.word("S", 1, 2.0);
+  const tS = at.word("letters", 1, 2.4) + 0.3;
   const tile = (ch: string, col: string) => (
     <div style={{ width: 130, height: 130, borderRadius: 18, border: `4px solid ${col}`, background: `${col}22`, display: "flex", alignItems: "center",
       justifyContent: "center", fontFamily: F.mono, fontSize: 90, color: C.ink }}>{ch}</div>
