@@ -1,0 +1,87 @@
+{
+  "slug": "email-third",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: a 25 MB email limit won't take your 20 MB file (HookText '20 MB won't fit in 25 MB', over a paperclip file card bouncing off a 25 MB bar); rule out: room to spare, nothing added to the file, it just can't travel as it is; context: email was built for text, 64 safe characters (A-Z, a-z, 0-9, +, /); step 1: 64 = 2^6, 6 bits per character, a byte has 8; step 2: 3 bytes = 24 bits, cut into 4 pieces of 6; step 3: 'Hi!' goes out as 'SGkh'; step 4: every 3 bytes -> 4 characters, a third bigger; re-hook: one more tax; step 5: lines stop at 76 characters, each break adds 2: 37% bigger; payoff: 20 MB leaves as 27, over the limit, biggest that fits about 18; CTA checkable comment: only 16 characters, how big would 20 MB get? (40). Experiment: voice speed 1.15 at 12:00 (7 Dec), hook claim + comment CTA (odd day).",
+  "title": "Why a 25 MB email limit rejects your 20 MB file",
+  "description": "Email was built to carry text, so attachments travel in Base64: only 64 safe characters (A-Z, a-z, 0-9, + and /), and since 64 = 2^6, each character holds 6 bits. Every 3 bytes of your file (24 bits) are cut into 4 six-bit pieces, so \"Hi!\" goes out as \"SGkh\" and the file grows by a third; MIME also breaks lines every 76 characters, adding 2 bytes per line, for about 37% in total. A 20 MB file leaves as about 27 MB, so a 25 MB message limit fits only about 18 MB of attachment.\n\nNumbers checked in code (verify.py encodes 100,000 random files and a 20 MB one: 36.8% bigger every time). Sources: Wikipedia (Base64), Microsoft Exchange message size limits docs (64 MB limit = about 48 MB realistic maximum).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "A 25 MB email limit can't send your 20 MB file. Here's the hidden third your attachment gains on the way out.",
+  "tags": [
+    "email attachment",
+    "base64",
+    "attachment size limit",
+    "mime",
+    "how email works",
+    "binary",
+    "computer science",
+    "tech",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "Base64 uses 64 printable characters (A-Z, a-z, 0-9, + and /) for each 6-bit segment; four characters for every three bytes; size grows 33%; MIME lines are at most 76 characters, so MIME Base64 is about 137% of the original (4/3 x 78/76); used for attachments because SMTP was designed for 7-bit ASCII (https://en.wikipedia.org/wiki/Base64, fetched 2026-12-07)",
+    "Message size limits count the Base64-encoded message: Microsoft says to set a limit about 33% larger than the size you want, a 64 MB limit gives a realistic maximum of about 48 MB (https://learn.microsoft.com/exchange/mail-flow/message-size-limits, via search 2026-12-07)",
+    "'Hi!' = 01001000 01101001 00100001 -> 010010 000110 100100 100001 = 18, 6, 36, 33 = S G k h (verify.py)",
+    "20 MB x 4/3 x 78/76 = 27.4 MB; 25 MB / 1.368 = 18.3 MB (verify.py)",
+    "100,000 random files encoded with MIME line breaks: mean 1.3685x; a 20,000,000-byte file -> 27,368,424 bytes, decodes back exactly (verify.py)",
+    "CTA answer: 16 characters = 4 bits each, 20 MB -> 40 MB (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "A 25 megabyte email limit won't take your 20 megabyte file.",
+      "caption": "A 25 MB email limit won't take your 20 MB file.",
+      "speed": 1.35
+    },
+    {
+      "id": "ruleout",
+      "say": "There's room to spare, and nothing gets added. Your file just can't travel the way it is."
+    },
+    {
+      "id": "context",
+      "say": "Email was built for text. It safely carries just 64 characters: letters, digits, plus and slash."
+    },
+    {
+      "id": "bits",
+      "say": "64 is two to the six, so each character holds 6 bits. Every byte of your file has 8.",
+      "caption": "64 is 2⁶, so each character holds 6 bits. Every byte of your file has 8."
+    },
+    {
+      "id": "regroup",
+      "say": "So take 3 bytes, 24 bits, and cut them into 4 pieces of 6."
+    },
+    {
+      "id": "example",
+      "say": "H, i, exclamation mark goes out as S, G, small k, small h.",
+      "caption": "\"Hi!\" goes out as \"SGkh\"."
+    },
+    {
+      "id": "third",
+      "say": "Every 3 bytes become 4 characters. Your file is a third bigger before it leaves."
+    },
+    {
+      "id": "rehook",
+      "say": "And there's one more tax on top of that."
+    },
+    {
+      "id": "lines",
+      "say": "Email lines stop at 76 characters, and every line break adds 2 more. Now it's 37% bigger."
+    },
+    {
+      "id": "payoff",
+      "say": "Your 20 megabytes leave as 27. Over the limit. The biggest file that fits is about 18.",
+      "caption": "Your 20 MB leave as 27. Over the limit. The biggest file that fits is about 18."
+    },
+    {
+      "id": "cta",
+      "say": "So if email only allowed 16 characters, how big would your 20 megabyte file get?",
+      "caption": "So if email only allowed 16 characters, how big would your 20 MB file get?"
+    }
+  ]
+}
