@@ -1,20 +1,18 @@
 {
- "ok": false,
- "problems": [
-  "the hook beat 'hook' is 3.7s of voice; it must be under 3.2 s (one sentence, 8-14 words: the stakes, not the job title)"
- ],
+ "ok": true,
+ "problems": [],
  "warnings": [],
- "duration_s": 59.9,
- "size_mb": 3.6,
- "resolution": "540x960",
- "caption_match_ratio": 0.9395604395604396,
- "heard": "Drive 50 or 60, one stops the other still doing 43 kilometers an hour. You'd guess 10 faster means stopping a bit later. It's much worse than that. Stopping comes in two parts. First, you react. About one and a half seconds before you hit the brake. At 50, that's 21 meters. At 60, 25 meters without slowing down at all. Then you brake, and braking distance grows with your speed squared. 50 needs 14 meters. 60 needs 20 meters, so it's 35 meters to stop against 45 meters. Now someone steps out 35 meters ahead. The 50 car stops just in time. How fast is the 60 car going? It spent 25 meters just reacting. It's had only 10 meters of brakes. And brakes take speed off slowest at the start. Half its braking is done, and it's lost under a third of its speed. It's still doing 43. 10 more on the dial, and you arrive at 43 instead of stopping in time. Subscribe if you thought 10 faster meant hitting at 10.",
+ "duration_s": 59.3,
+ "size_mb": 10.0,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9398907103825137,
+ "heard": "Drive 50 or 61 stops, the other still doing 43 on impact. You'd guess 10 faster means stopping a bit later. It's much worse than that. Stopping comes in two parts. First you react. About one and a half seconds before you hit the brake. At 50, that's 21 meters. At 60, 25 meters without slowing down at all. Then you brake, and braking distance grows with your speed squared. 50 needs 14 meters. 60 needs 20 meters. So it's 35 meters to stop against 45 meters. Now someone steps out 35 meters ahead. The 50 car stops just in time. How fast is the 60 car going? It's spent 25 meters just reacting. It's had only 10 meters of brakes. And brakes take speed off slowest at the start. Half its braking is done, and it's lost under a third of its speed. It's still doing 43. 10 more on the dial, and you arrive at 43 instead of stopping in time. Subscribe if you thought 10 faster meant hitting at 10.",
  "music": "Tech Talk",
  "music_gap_db": 8.0,
  "speech_starts_at_s": 0.01,
  "final_lufs": -15.0,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.5,
- "build_seconds": 138,
- "draft": true
+ "build_seconds": 175,
+ "draft": false
 }
