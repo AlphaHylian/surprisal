@@ -5,7 +5,7 @@ import React from "react";
 import { Appear, At, C, Counter, Chip, F, Headline, HookText, Icon, Punch, Riser, Sfx, Shake, Span, Text, tween, useAt, useT } from "../kit";
 
 const CX = 540;
-const X0 = 110, PX = 17;              // road starts at x 110, 17 px per metre (50 m = 850 px)
+const X0 = 160, PX = 16;              // road starts at x 160, 16 px per metre (50 m = 800 px)
 const mx = (m: number) => X0 + m * PX;
 const R50 = 20.83, B50 = 14.05, R60 = 25.0, B60 = 20.23; // verify.py
 const HIT = 34.88;                     // where the 50 car stops (m)
@@ -16,7 +16,7 @@ const Axis: React.FC<{ y: number }> = ({ y }) => (
   <>
     <div style={{ position: "absolute", left: X0, top: y, width: 50 * PX, height: 4, background: C.dim }} />
     {[0, 10, 20, 30, 40, 50].map((m) => (
-      <div key={m} style={{ position: "absolute", left: mx(m) - 40, top: y + 12, width: 80, textAlign: "center", fontFamily: F.med, fontSize: 36, color: C.muted }}>{m} m</div>
+      <div key={m} style={{ position: "absolute", left: mx(m) - 60, top: y + 12, width: 120, textAlign: "center", fontFamily: F.med, fontSize: 36, color: C.muted, whiteSpace: "nowrap" }}>{m} m</div>
     ))}
   </>
 );
@@ -31,13 +31,13 @@ const Lane: React.FC<{ v: 50 | 60; r: number; b: number; pr?: number; pb?: numbe
         <div style={{ position: "absolute", left: mx(0), top: y + 34, width: r * pr * PX, height: 18, background: C.coral, borderRadius: 9, opacity: 0.85 }} />
         <div style={{ position: "absolute", left: mx(r), top: y + 34, width: b * pb * PX, height: 18, background: C.mint, borderRadius: 9 }} />
         <div style={{ position: "absolute", left: mx(pos) - 96, top: y - 66 }}><Icon name="Car" size={96} color={carColor} /></div>
-        <div style={{ position: "absolute", left: 6, top: y - 50, fontFamily: F.bold, fontSize: 52, color: C.ink, width: 90, textAlign: "center" }}>{v}</div>
-        {tag ? <div style={{ position: "absolute", left: mx(pos) - 30, top: y - 140 }}>{tag}</div> : null}
+        <div style={{ position: "absolute", left: X0 - 20, top: y - 150, fontFamily: F.bold, fontSize: 46, color: C.muted, whiteSpace: "nowrap" }}>{v} km/h</div>
+        {tag ? <div style={{ position: "absolute", left: mx(pos) - 300, width: 190, top: y - 60, display: "flex", justifyContent: "flex-end" }}>{tag}</div> : null}
       </>
     );
   };
 
-const Person: React.FC<{ m?: number }> = ({ m = HIT + 1.6 }) => (
+const Person: React.FC<{ m?: number }> = ({ m = HIT + 2.5 }) => (
   <div style={{ position: "absolute", left: mx(m) - 30, top: LANE[50] - 80, height: 360, display: "flex", flexDirection: "column", alignItems: "center" }}>
     <Icon name="PersonStanding" size={90} color={C.amber} />
     <div style={{ width: 0, height: 250, borderLeft: `5px dashed ${C.amber}aa` }} />
