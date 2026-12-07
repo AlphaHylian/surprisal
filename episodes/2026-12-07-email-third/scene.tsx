@@ -234,7 +234,7 @@ const LinesBody: React.FC = () => {
 const PayoffBody: React.FC = () => {
   const t = useT();
   const at = useAt();
-  const t27 = at.word("27", 1, 1.6), tOver = at.word("Over", 1, 2.4), t18 = at.word("18", 1, 4.8);
+  const t27 = at.word("27", 1, 1.6), tOver = at.word("Over", 1, 2.4), t18 = at.word("biggest", 1, 3.6) + 0.5;
   const fill = t < t18 - 0.3 ? tween(t, 0.2, t27, 20, 27.4) : tween(t, t18 - 0.3, t18, 27.4, 18.3);
   const col = t < t18 - 0.3 ? (fill > 25 ? C.coral : C.mint) : C.amber;
   return (
