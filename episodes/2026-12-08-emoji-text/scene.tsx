@@ -59,9 +59,10 @@ const RuleoutBody: React.FC = () => {
   return (
     <>
       <Headline>160 fit in one</Headline>
-      <At x={CX} y={600}><Appear at={0.05} from="pop"><Emoji char={EMO} size={260} /></Appear></At>
-      <At x={CX} y={820}><Appear at={tTiny - 0.3} from="pop"><Text size={54} color={C.muted}>it isn't big</Text></Appear></At>
-      <Shake at={tList}><At x={CX} y={1000}><Appear at={tList - 0.3} from="slam"><Chip color={C.coral} size={60}>not on the list</Chip></Appear></At></Shake>
+      <At x={CX} y={680}><Appear at={tFull} from="pop"><Emoji char={EMO} size={220} /></Appear></At>
+      <At x={500} y={470}><Appear at={0.05} from="up"><Bubble w={700} lines={1} count="160/160 = 1 text" countColor={C.mint} /></Appear></At>
+      <At x={CX} y={870}><Appear at={tTiny - 0.3} from="pop"><Text size={54} color={C.muted}>it isn't big</Text></Appear></At>
+      <Shake at={tList}><At x={CX} y={1030}><Appear at={tList - 0.3} from="slam"><Chip color={C.coral} size={60}>not on the list</Chip></Appear></At></Shake>
       <Sfx name="pack/access-denied" at={tList} volume={0.25} />
     </>
   );
@@ -74,7 +75,7 @@ const ContextBody: React.FC = () => {
   return (
     <>
       <Headline>Room in one text</Headline>
-      <At x={CX} y={500}><Appear at={t140 - 0.4} from="pop"><Text size={110} color={C.ink}>140 bytes</Text></Appear></At>
+      <At x={CX} y={500}><Appear at={0.05} from="pop"><Text size={110} color={C.ink}>140 bytes</Text></Appear></At>
       <At x={CX} y={680}><Appear at={tBits - 0.5} from="fade"><Counter from={0} to={1120} t0={tBits - 0.5} t1={tBits + 0.3} size={140} color={C.amber} comma suffix=" bits" /></Appear></At>
       <At x={CX} y={900}><Appear at={tMore - 0.3} from="slam"><Chip color={C.coral} size={54}>not one more</Chip></Appear></At>
     </>

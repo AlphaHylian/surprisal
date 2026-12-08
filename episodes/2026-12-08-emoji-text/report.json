@@ -1,20 +1,18 @@
 {
- "ok": false,
- "problems": [
-  "the hook beat 'hook' is 4.1s of voice; it must be under 3.2 s (one sentence, 8-14 words: the stakes, not the job title)"
- ],
+ "ok": true,
+ "problems": [],
  "warnings": [],
- "duration_s": 61.2,
- "size_mb": 3.8,
- "resolution": "540x960",
- "caption_match_ratio": 0.9696969696969697,
- "heard": "Put one emoji in your 160 character text, and it goes out as three separate texts. The emoji isn't big. It's one tiny picture. The problem is that it isn't on the list. Every text has room for 140 bytes. That's 1 ,120 bits, and not one more. Old phones only needed 128 characters, letters, digits, and punctuation. 128 is 2 to the 7, so each character takes 7 bits. 1 ,120 bits divided by 7 is 160. That's where the 160 character limit comes from. Your emoji isn't one of the 128. So your phone switches the whole text to a bigger code 16 bits for every character. Now 1 ,120 bits fit only 70 characters, and the emoji alone takes up two of them. 160 letters plus the emoji need 162 slots. Too long, so it splits. And every part gives three slots to a label saying which part it is. 67 slots eat. 162 slots, 67 per text. That's three texts. Delete the emoji in its one text again. So with one emoji in it, how many letters still fit in a single text message?",
+ "duration_s": 58.8,
+ "size_mb": 10.5,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9824561403508771,
+ "heard": "Put one emoji in your text, and it can go out as three texts. A full 160 character text fits in one. The emoji isn't big. It just isn't on the list. Every text has room for 140 bytes. That's 1 ,120 bits, and not one more. Old phones only needed 128 characters. That's two to the seven, so each character takes seven bits. 1 ,120 bits divided by seven is 160. That's where the 160 character limit comes from. Your emoji isn't one of the 128. So your phone switches the whole text to a bigger code, 16 bits for every character. Now 1 ,120 bits fit only 70 characters, and the emoji alone takes up two of them. 160 letters plus the emoji need 162 slots. Too long, so it splits. And every part gives three slots to a label, saying which part it is, leaving 67 slots in every part. 162 slots, 67 per text. That's three texts. Take the emoji out, and it fits in a single text again. So with one emoji in it, how many letters still fit in a single text message?",
  "music": "Digital Lemonade",
  "music_gap_db": 8.0,
- "speech_starts_at_s": 0.02,
+ "speech_starts_at_s": 0.01,
  "final_lufs": -14.8,
  "voice_engine": "omnivoice",
- "contact_sheet_every_s": 2.6,
- "build_seconds": 980,
- "draft": true
+ "contact_sheet_every_s": 2.4,
+ "build_seconds": 196,
+ "draft": false
 }
