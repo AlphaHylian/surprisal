@@ -1,0 +1,20 @@
+{
+ "ok": false,
+ "problems": [
+  "the hook beat 'hook' is 3.4s of voice; it must be under 3.2 s (one sentence, 8-14 words: the stakes, not the job title)"
+ ],
+ "warnings": [],
+ "duration_s": 55.4,
+ "size_mb": 3.4,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9261363636363636,
+ "heard": "Drawing straws with five friends. Do you pull first or wait till last? Going last feels safer. Someone else might pull the short one for you. It isn't safer and it isn't riskier. Six straws one short. Pull first and your chance is one and six. Go second. You only pull if the first person missed. That's five and six. Then it's one short straw among five straws. Five and six times one and five. That's one and six again. Third, five and six, then four and five, then one and four. Everything cancels and you're back at one and six. But go last and five times and six you never pull it all. Doesn't that help you? It only reaches you one time and six. And then the straw that's left is the short one every single time. Here's the clean way to see it. Lay the straws in a row first. Pulling in turns is just reading that row from the left and the short one is equally likely in every spot. So first or last it's one and six either way. The order only changes when you find out. Subscribe if you'd have waited till last.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.3,
+ "build_seconds": 1253,
+ "draft": true
+}

@@ -4,12 +4,24 @@
   "series": "everyday",
   "hook_style": "how-to",
   "hook_type": "versus",
-  "angle": "versus hook: drawing straws with 5 friends, pull first or wait till last? (HookText 'Pull first vs pull last', over a fist of 6 straws, one short); rule out: going last feels safer, someone else might pull it first, it isn't safer and it isn't riskier; context: 6 straws, 1 short, first pull 1 in 6; step 1 second: only if the first missed, 5 in 6, then 1 short among 5 = 1 in 5; step 2 5/6 x 1/5 = 1 in 6; step 3 third: 5/6 x 4/5 x 1/4, everything cancels, 1 in 6; re-hook: last, 5 in 6 you never pull at all, doesn't that help?; step 4 it reaches you 1 time in 6, and then the last straw is the short one every time; step 5 lay the straws in a row first, pulling in turns is reading the row, the short one is equally likely in every spot; payoff: first or last, 1 in 6 either way, the order only changes when you find out; CTA subscribe if you'd have waited till last (loops to the hook). Experiment: voice speed 1.15 at 12:00 (8 Dec), hook versus + subscribe CTA (even day).",
+  "angle": "versus hook: drawing straws, pull first or wait till last? (HookText 'Pull first vs pull last', over a fist of 6 straws, one short); rule out: going last feels safer, someone else might pull it first, it isn't safer and it isn't riskier; context: 6 straws, 1 short, first pull 1 in 6; step 1 second: only if the first missed, 5 in 6, then 1 short among 5 = 1 in 5; step 2 5/6 x 1/5 = 1 in 6; step 3 third: 5/6 x 4/5 x 1/4, everything cancels, 1 in 6; re-hook: last, 5 in 6 you never pull at all, doesn't that help?; step 4 it reaches you 1 time in 6, and then the last straw is the short one every time; step 5 lay the straws in a row first, pulling in turns is reading the row, the short one is equally likely in every spot; payoff: first or last, 1 in 6 either way, the order only changes when you find out; CTA subscribe if you'd have waited till last (loops to the hook). Experiment: voice speed 1.15 at 12:00 (8 Dec), hook versus + subscribe CTA (even day).",
   "title": "Drawing straws: is it safer to go first or last?",
   "description": "With 6 straws and one short, going first gives you a 1 in 6 chance. Going second, the first person has to miss (5 in 6) and then you pick the short one from 5 (1 in 5): 5/6 x 1/5 = 1/6 again, and every later turn cancels the same way. Going last, it only reaches you 1 time in 6, but then the straw left is always the short one. Pulling in turns is the same as laying the straws in a random row and reading it left to right: every spot is equally likely to hold the short one.\n\nNumbers checked in code (verify.py: exact fractions for every turn and 600,000 simulated draws, each turn 16.7%). Source: Wikipedia (Drawing straws).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
   "social_caption": "Drawing straws with friends: should you pull first or wait till last? Here's the one-line proof that it doesn't matter.",
-  "tags": ["drawing straws", "short straw", "probability", "fair draw", "go first or last", "chance", "math", "maths", "math puzzle"],
-  "music_moods": ["upbeat"],
+  "tags": [
+    "drawing straws",
+    "short straw",
+    "probability",
+    "fair draw",
+    "go first or last",
+    "chance",
+    "math",
+    "maths",
+    "math puzzle"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
   "speed": 1.15,
   "facts_checked": [
     "Drawing straws: each person draws one straw from a bunch held so the lengths are hidden; whoever draws the short straw is selected (https://en.wikipedia.org/wiki/Drawing_straws, fetched 2026-12-08)",
@@ -18,16 +30,53 @@
     "600,000 simulated draws that stop at the short straw: each turn 16.6-16.7% (verify.py)"
   ],
   "beats": [
-    {"id": "hook", "say": "Drawing straws with 5 friends: do you pull first, or wait till last?", "speed": 1.25},
-    {"id": "ruleout", "say": "Going last feels safer. Someone else might pull the short one for you. It isn't safer, and it isn't riskier."},
-    {"id": "context", "say": "6 straws, one short. Pull first, and your chance is 1 in 6.", "caption": "6 straws, one short. Pull first: 1 in 6."},
-    {"id": "second", "say": "Go second? You only pull if the first person missed. That's 5 in 6. Then it's one short straw among 5 straws."},
-    {"id": "cancel", "say": "5 in 6, times one in 5. That's 1 in 6 again.", "caption": "5/6 × 1/5 = 1/6 again."},
-    {"id": "third", "say": "Third? 5 in 6, then 4 in 5, then one in 4. Everything cancels, and you're back at 1 in 6.", "caption": "Third? 5/6 × 4/5 × 1/4. Everything cancels: 1/6."},
-    {"id": "rehook", "say": "But go last, and 5 times in 6 you never pull at all. Doesn't that help you?"},
-    {"id": "last", "say": "It only reaches you one time in 6. And then the straw that's left is the short one, every single time."},
-    {"id": "row", "say": "Here's the clean way to see it. Lay the straws in a row first. Pulling in turns is just reading that row from the left, and the short one is equally likely in every spot."},
-    {"id": "payoff", "say": "So first or last, it's 1 in 6 either way. The order only changes when you find out."},
-    {"id": "cta", "say": "Subscribe if you'd have waited till last."}
+    {
+      "id": "hook",
+      "say": "Drawing straws: do you pull first, or wait till last?",
+      "speed": 1.25
+    },
+    {
+      "id": "ruleout",
+      "say": "5 friends, one short straw. Going last feels safer: someone else might pull it for you. It isn't safer, and it isn't riskier."
+    },
+    {
+      "id": "context",
+      "say": "6 straws, one short. Pull first, and your chance is 1 in 6.",
+      "caption": "6 straws, one short. Pull first: 1 in 6."
+    },
+    {
+      "id": "second",
+      "say": "Go second? You only pull if the first person missed. That's 5 in 6. Then it's one short straw among 5 straws."
+    },
+    {
+      "id": "cancel",
+      "say": "5 in 6, times one in 5. That's 1 in 6 again.",
+      "caption": "5/6 × 1/5 = 1/6 again."
+    },
+    {
+      "id": "third",
+      "say": "Third? 5 in 6, then 4 in 5, then one in 4. Everything cancels, and you're back at 1 in 6.",
+      "caption": "Third? 5/6 × 4/5 × 1/4. Everything cancels: 1/6."
+    },
+    {
+      "id": "rehook",
+      "say": "But go last, and 5 times in 6 you never pull at all. Doesn't that help you?"
+    },
+    {
+      "id": "last",
+      "say": "It only reaches you one time in 6. And then the straw that's left is the short one, every single time."
+    },
+    {
+      "id": "row",
+      "say": "Here's the clean way to see it. Lay the straws in a row first. Pulling in turns is just reading that row from the left, and the short one is equally likely in every spot."
+    },
+    {
+      "id": "payoff",
+      "say": "So first or last, it's 1 in 6 either way. The order only changes when you find out."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you'd have waited till last."
+    }
   ]
 }

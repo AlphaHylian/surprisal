@@ -94,7 +94,7 @@ const HookBody: React.FC = () => {
 // ---------------------------------------------------------------- last feels safer
 const RuleoutBody: React.FC = () => {
   const at = useAt();
-  const tSafer = at.word("safer", 1, 1.0), tOther = at.word("Someone", 1, 1.8), tIsnt = at.word("isn't", 1, 3.6), tRisk = at.word("riskier", 1, 4.6);
+  const tSafer = at.word("safer", 1, 2.4), tOther = at.word("someone", 1, 3.0), tIsnt = at.word("isn't", 1, 3.6), tRisk = at.word("riskier", 1, 4.6);
   return (
     <>
       <Headline>Last feels safer</Headline>
@@ -130,7 +130,7 @@ const SecondBody: React.FC = () => {
   return (
     <>
       <Headline>Go second</Headline>
-      <At x={CX} y={560}><Appear at={0.05} from="fade"><Hand lift={[tween(t, 0.3, 0.8, 0, 160)]} gone={[tAmong > 0 && t > tAmong - 0.2]} /></Appear></At>
+      <At x={CX} y={640}><Appear at={0.05} from="fade"><Hand lift={[tween(t, 0.3, 0.8, 0, 80)]} gone={[tAmong > 0 && t > tAmong - 0.2]} /></Appear></At>
       <At x={260} y={1000}><Appear at={tMissed - 0.2} from="pop"><div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
         <Frac n="5" d="6" color={C.mint} size={90} /><Text size={40} color={C.muted}>1st misses</Text></div></Appear></At>
       <At x={820} y={1000}><Appear at={tAmong - 0.2} from="pop"><div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
@@ -226,7 +226,7 @@ const RowBody: React.FC = () => {
   return (
     <>
       <Headline>Lay them in a row first</Headline>
-      <At x={CX} y={640}><Appear at={tRow - 0.4} from="up">
+      <At x={CX} y={640}><Appear at={0.05} from="up">
         <div style={{ display: "flex", gap: 34, alignItems: "flex-start" }}>
           {Array.from({ length: 6 }, (_, i) => (
             <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 12, width: 110 }}>
