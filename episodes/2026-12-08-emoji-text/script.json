@@ -4,12 +4,25 @@
   "series": "tech",
   "hook_style": "how-to",
   "hook_type": "claim",
-  "angle": "claim hook: put one emoji in your 160-character text and it goes out as 3 texts (HookText '1 emoji = 3 texts', over a phone bubble with a 160/160 counter and a laughing emoji that splits it into three); rule out: the emoji isn't big, it's just not on the list; context: a text has room for 140 bytes, 1,120 bits; step 1 old phones needed 128 characters, 2^7, 7 bits each; step 2 1,120 / 7 = 160, that's the limit; step 3 the emoji isn't one of the 128, so the whole text switches to 16 bits per character; re-hook: now 1,120 bits fit only 70, and the emoji alone takes 2; step 4 160 + 2 = 162 slots, too long, it splits, each part loses 3 slots to a label saying which part it is: 67 each; payoff: 162 / 67 = 3 texts, delete the emoji and it's one again; CTA checkable comment: with one emoji, how many letters still fit in one text? (68). Experiment: voice speed 1.3 at 20:00 (8 Dec), hook claim + comment CTA (even day).",
+  "angle": "claim hook: put one emoji in your text and it can go out as 3 texts (a full 160-character one) (HookText '1 emoji = 3 texts', over a phone bubble with a 160/160 counter and a laughing emoji that splits it into three); rule out: the emoji isn't big, it's just not on the list; context: a text has room for 140 bytes, 1,120 bits; step 1 old phones needed 128 characters, 2^7, 7 bits each; step 2 1,120 / 7 = 160, that's the limit; step 3 the emoji isn't one of the 128, so the whole text switches to 16 bits per character; re-hook: now 1,120 bits fit only 70, and the emoji alone takes 2; step 4 160 + 2 = 162 slots, too long, it splits, each part loses 3 slots to a label saying which part it is: 67 each; payoff: 162 / 67 = 3 texts, delete the emoji and it's one again; CTA checkable comment: with one emoji, how many letters still fit in one text? (68). Experiment: voice speed 1.3 at 20:00 (8 Dec), hook claim + comment CTA (even day).",
   "title": "Why one emoji turns your text into 3 texts",
   "description": "An SMS has room for 140 bytes, 1,120 bits. The basic GSM alphabet has 128 characters (2^7), so each takes 7 bits and 160 fit: that's the 160 limit. An emoji isn't in that alphabet, so the whole message switches to 16-bit UCS-2/UTF-16: only 70 characters fit, and an emoji takes 2 of them. Long messages are split into parts that each spend 6 bytes on a header saying which part they are, leaving 67 characters. So 160 characters plus one emoji = 162 slots = 3 texts. (This is for plain SMS; chat apps like iMessage or RCS don't use these limits.)\n\nNumbers checked in code (verify.py: the bit arithmetic, real UTF-16 encoding of the emoji, and 100,000 random texts). Sources: Wikipedia (SMS; GSM 03.38), Twilio docs (SMS character limit; emoji support).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
   "social_caption": "One emoji can turn your 160-character text into 3 texts. Here's the bit math your phone does behind the scenes.",
-  "tags": ["sms", "emoji", "text message", "160 characters", "character limit", "gsm", "unicode", "computer science", "tech", "math"],
-  "music_moods": ["upbeat"],
+  "tags": [
+    "sms",
+    "emoji",
+    "text message",
+    "160 characters",
+    "character limit",
+    "gsm",
+    "unicode",
+    "computer science",
+    "tech",
+    "math"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
   "speed": 1.3,
   "facts_checked": [
     "SMS payload is precisely 140 bytes (1,120 bits): 160 7-bit characters, 140 8-bit or 70 16-bit (UCS-2/UTF-16); multipart messages carry a User Data Header, leaving 153 7-bit or 67 16-bit characters per segment; long messages are often billed as multiple SMS (https://en.wikipedia.org/wiki/SMS, fetched 2026-12-08)",
@@ -19,15 +32,50 @@
     "100,000 random 1-160 character texts with one emoji inserted: 57.5% split (verify.py)"
   ],
   "beats": [
-    {"id": "hook", "say": "Put one emoji in your 160 character text, and it goes out as 3 separate texts.", "caption": "Put one emoji in your 160-character text, and it goes out as 3 separate texts.", "speed": 1.4},
-    {"id": "ruleout", "say": "The emoji isn't big. It's one tiny picture. The problem is that it isn't on the list."},
-    {"id": "context", "say": "Every text has room for 140 bytes. That's 1,120 bits, and not one more."},
-    {"id": "alphabet", "say": "Old phones only needed 128 characters: letters, digits and punctuation. 128 is two to the seven, so each character takes 7 bits.", "caption": "Old phones only needed 128 characters: letters, digits and punctuation. 128 is 2⁷, so each character takes 7 bits."},
-    {"id": "limit", "say": "1,120 bits divided by 7 is 160. That's where the 160 character limit comes from.", "caption": "1,120 bits ÷ 7 = 160. That's where the 160-character limit comes from."},
-    {"id": "switch", "say": "Your emoji isn't one of the 128. So your phone switches the whole text to a bigger code, 16 bits for every character."},
-    {"id": "rehook", "say": "Now 1,120 bits fit only 70 characters. And the emoji alone takes up 2 of them."},
-    {"id": "split", "say": "160 letters plus the emoji need 162 slots. Too long, so it splits. And every part gives 3 slots to a label saying which part it is. 67 slots each."},
-    {"id": "payoff", "say": "162 slots, 67 per text. That's 3 texts. Delete the emoji, and it's one text again."},
-    {"id": "cta", "say": "So with one emoji in it, how many letters still fit in a single text message?"}
+    {
+      "id": "hook",
+      "say": "Put one emoji in your text, and it can go out as 3 texts.",
+      "caption": "Put one emoji in your text, and it can go out as 3 texts.",
+      "speed": 1.35
+    },
+    {
+      "id": "ruleout",
+      "say": "A full 160 character text fits in one. The emoji isn't big. It just isn't on the list.",
+      "caption": "A full 160-character text fits in one. The emoji isn't big. It just isn't on the list."
+    },
+    {
+      "id": "context",
+      "say": "Every text has room for 140 bytes. That's 1,120 bits, and not one more."
+    },
+    {
+      "id": "alphabet",
+      "say": "Old phones only needed 128 characters. That's two to the seven, so each character takes 7 bits.",
+      "caption": "Old phones only needed 128 characters. That's 2⁷, so each character takes 7 bits."
+    },
+    {
+      "id": "limit",
+      "say": "1,120 bits divided by 7 is 160. That's where the 160 character limit comes from.",
+      "caption": "1,120 bits ÷ 7 = 160. That's where the 160-character limit comes from."
+    },
+    {
+      "id": "switch",
+      "say": "Your emoji isn't one of the 128. So your phone switches the whole text to a bigger code, 16 bits for every character."
+    },
+    {
+      "id": "rehook",
+      "say": "Now 1,120 bits fit only 70 characters. And the emoji alone takes up 2 of them."
+    },
+    {
+      "id": "split",
+      "say": "160 letters plus the emoji need 162 slots. Too long, so it splits. And every part gives 3 slots to a label saying which part it is, leaving 67 slots in every part."
+    },
+    {
+      "id": "payoff",
+      "say": "162 slots, 67 per text. That's 3 texts. Take the emoji out, and it fits in a single text again."
+    },
+    {
+      "id": "cta",
+      "say": "So with one emoji in it, how many letters still fit in a single text message?"
+    }
   ]
 }

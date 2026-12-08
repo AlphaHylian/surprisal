@@ -12,10 +12,12 @@ const MSG = "See you at 8 by the big tree near the station, I'll bring the ticke
 const Bubble: React.FC<{ w?: number; count: string; countColor?: string; emoji?: boolean; lines?: number; label?: string }> =
   ({ w = 820, count, countColor = C.muted, emoji, lines = 4, label }) => (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 10 }}>
-      <div style={{ width: w, padding: "26px 32px", borderRadius: "40px 40px 8px 40px", background: C.mint, color: C.bg, fontFamily: F.med, fontSize: 40,
-        lineHeight: 1.25, display: "-webkit-box", WebkitLineClamp: lines, WebkitBoxOrient: "vertical", overflow: "hidden", position: "relative" }}>
-        {label && <span style={{ fontFamily: F.bold }}>{label} </span>}
-        {MSG}{emoji && <span style={{ fontFamily: F.emoji }}> {EMO}</span>}
+      <div style={{ width: w, padding: "26px 32px", borderRadius: "40px 40px 8px 40px", background: C.mint, boxSizing: "border-box" }}>
+        <div style={{ color: C.bg, fontFamily: F.med, fontSize: 40, lineHeight: 1.25, maxHeight: lines * 50, overflow: "hidden",
+          display: "-webkit-box", WebkitLineClamp: lines, WebkitBoxOrient: "vertical" }}>
+          {label && <span style={{ fontFamily: F.bold }}>{label} </span>}
+          {emoji && <span style={{ fontFamily: F.emoji }}>{EMO} </span>}{MSG}
+        </div>
       </div>
       <span style={{ fontFamily: F.mono, fontSize: 44, color: countColor }}>{count}</span>
     </div>
@@ -53,12 +55,12 @@ const HookBody: React.FC = () => {
 // ---------------------------------------------------------------- not big, not on the list
 const RuleoutBody: React.FC = () => {
   const at = useAt();
-  const tTiny = at.word("tiny", 1, 1.4), tList = at.word("list", 1, 3.4);
+  const tFull = at.word("fits", 1, 1.4), tTiny = at.word("big", 1, 3.0), tList = at.word("list", 1, 4.4);
   return (
     <>
-      <Headline>It isn't big</Headline>
+      <Headline>160 fit in one</Headline>
       <At x={CX} y={600}><Appear at={0.05} from="pop"><Emoji char={EMO} size={260} /></Appear></At>
-      <At x={CX} y={820}><Appear at={tTiny - 0.3} from="pop"><Text size={54} color={C.muted}>one tiny picture</Text></Appear></At>
+      <At x={CX} y={820}><Appear at={tTiny - 0.3} from="pop"><Text size={54} color={C.muted}>it isn't big</Text></Appear></At>
       <Shake at={tList}><At x={CX} y={1000}><Appear at={tList - 0.3} from="slam"><Chip color={C.coral} size={60}>not on the list</Chip></Appear></At></Shake>
       <Sfx name="pack/access-denied" at={tList} volume={0.25} />
     </>
@@ -145,7 +147,7 @@ const RehookBody: React.FC = () => {
   return (
     <>
       <Headline>1,120 ÷ 16</Headline>
-      <Punch at={t70}><At x={CX} y={540}><Appear at={t70 - 0.6} from="fade"><Counter from={160} to={70} t0={t70 - 0.6} t1={t70} size={180} color={C.coral} /></Appear></At></Punch>
+      <Punch at={t70}><At x={CX} y={540}><Appear at={0.05} from="fade"><Counter from={160} to={70} t0={t70 - 0.6} t1={t70} size={180} color={C.coral} /></Appear></At></Punch>
       <At x={CX} y={760}><Appear at={t70 + 0.1} from="pop"><Text size={50} color={C.muted}>characters per text</Text></Appear></At>
       <At x={CX} y={960}><Appear at={t2 - 0.4} from="pop"><div style={{ display: "flex", alignItems: "center", gap: 24 }}>
         <Emoji char={EMO} size={120} /><Text size={70} color={C.amber}>= 2 slots</Text></div></Appear></At>
@@ -192,7 +194,7 @@ const SplitBody: React.FC = () => {
 const PayoffBody: React.FC = () => {
   const at = useAt();
   const t = useT();
-  const t3 = at.word("3", 1, 2.0), tDelete = at.word("Delete", 1, 3.0), tOne = at.word("one", 1, 4.0);
+  const t3 = at.word("3", 1, 2.0), tDelete = at.word("Take", 1, 3.0), tOne = at.word("single", 1, 4.0);
   const merged = t > tOne - 0.3;
   return (
     <>
