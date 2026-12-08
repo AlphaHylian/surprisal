@@ -30,6 +30,7 @@ through verify.py.
 - Ideas added 2026-11-23: your phone's 'storage full' with 128 GB (system share + binary units, follow-up to drive-gigabytes) (tech) [check]; Black Friday 'was $X' anchor prices and how a % off hides the base (everyday) [check]; why 10% tip then 10% tax isn't the same as 20% (everyday).
 
 ## Used
+- (new, not in Ready) 2026-12-08 12:00 (P5Gbm-gg9VE): short-straw (everyday, versus, CTA subscribe, speed 1.15): drawing straws, 6 straws: every turn 1/6 (5/6 x 1/5, 5/6 x 4/5 x 1/4 cancel), last: reached 1 in 6 then always short; straws in a row = pulling in turns.
 - (new, not in Ready) 2026-12-07 20:00 (PET-mhA5TSM): brake-sixty (everyday, versus, CTA subscribe, speed 1.3): 50 vs 60 km/h: 1.5 s reaction 21 vs 25 m, braking v^2/2(0.7g) 14 vs 20 m, stop 35 vs 45 m; where the 50 car stops the 60 car has braked 10 m and is at 43 km/h (speed falls slowest at the start); 1.0-2.0 s reaction -> 40-46.
 - (new, not in Ready) 2026-12-07 12:00 (T4lbIpyFRrQ): email-third (tech, claim, CTA comment, speed 1.15): 25 MB email limit rejects a 20 MB file: Base64, 64 safe characters = 6 bits, 3 bytes -> 4 characters (+33%), MIME 76-char lines + CRLF (+37%), 20 -> 27 MB, max file ~18 MB; Hi! -> SGkh; CTA 16 characters -> 40 MB.
 - (long-form) 2026-12-06 20:00 (MwdazDc2bY4): blink-long: long-form of blink-photo (1 Dec).
