@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 60.9,
+ "size_mb": 10.0,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9615384615384616,
+ "heard": "Your screen makes 17 million colors from three tiny lights. There's no yellow light in there. No purple, no brown. Just red, green, and blue and one number for each of them. Zoom in on one pixel. Each light gets a brightness from zero to 255. That's eight bits or 256 steps. 256 of red times 256 of green times 256 of blue. 16 ,777 ,216 different mixes. But red and green light together is still just red and green. So where does the yellow come from? From your eye. It only has three kinds of color sensors. Full red plus full green hits them almost exactly the way yellow light does. So your brain says yellow. A color code is just those three numbers in hex where FF means 255. So FF88800 is full red, about half green, no blue. Orange, three lights, 256 steps each, almost 17 million colors. And the yellow on your screen was never really there. So what color is zero, zero, FFFF?",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -14.7,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.5,
+ "build_seconds": 359,
+ "draft": false
+}

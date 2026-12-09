@@ -1,0 +1,75 @@
+{
+  "slug": "rgb-pixel",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: your screen makes almost 17 million colors with just 3 tiny lights (HookText '3 lights = 16,777,216 colors' over one pixel: a red, a green and a blue bar); rule out: no yellow light, no purple, no brown, just red, green and blue and one number each; step 1 each light gets a brightness 0-255, 8 bits, 256 steps; step 2 256 x 256 x 256 = 16,777,216 mixes; re-hook: red and green is still just red and green, so where does yellow come from?; step 3 your eye: 3 kinds of color sensors, full red + full green hits them almost the way yellow light does; step 4 the code: FF = 255, FF 88 00 = full red, about half green, no blue: orange; payoff: 3 lights, 256 steps, 16.7 million... (said 'almost 17 million'), the yellow was never there; CTA checkable comment: what color is 00 FF FF? (cyan). Experiment: voice speed 1.15 at 12:00 (9 Dec), hook claim + comment CTA (odd day).",
+  "title": "Your screen has no yellow light. So how does it show yellow?",
+  "description": "Every pixel on your screen is just three tiny lights: red, green and blue. Each gets a brightness from 0 to 255 (8 bits, 256 steps), so there are 256 x 256 x 256 = 16,777,216 mixes, the '24-bit true color' your screen uses. There's no yellow light: full red plus full green stimulates the three kinds of cone cells in your eye almost the way yellow light does, so you see yellow. A color code like #FF8800 is just those three numbers in hex: FF = 255 red, 88 = 136 green, 00 = no blue.\n\nNumbers checked in code (verify.py: the powers of two, the hex conversions, and 1,000,000 random color codes). Sources: Wikipedia (Color depth; Web colors; Trichromacy).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Your screen has no yellow light, yet it shows yellow and almost 17 million other colors. Here's the 3-number trick behind every pixel.",
+  "tags": [
+    "rgb",
+    "pixel",
+    "hex color",
+    "16.7 million colors",
+    "24-bit color",
+    "color code",
+    "screen",
+    "computer science",
+    "tech",
+    "math"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "24-bit color uses 8 bits each of R, G and B; 2^24 gives 16,777,216 color variations (https://en.wikipedia.org/wiki/Color_depth, fetched 2026-12-09)",
+    "Hex triplet #RRGGBB: one byte per channel, 00 to FF = 0 to 255; #FFFF00 is Yellow, #00FFFF is Aqua/Cyan (https://en.wikipedia.org/wiki/Web_colors, fetched 2026-12-09)",
+    "Human color vision uses three types of cone cells (L, M, S); displays create most visible colors from combinations and levels of three primaries, and a mix of red, green and blue light can produce a similar cone response to a single-wavelength light (https://en.wikipedia.org/wiki/Trichromacy, fetched 2026-12-09)",
+    "2^8 = 256 levels, top 255; 256^3 = 2^24 = 16,777,216 (16.8 million rounded, so the script says '17 million' / 'almost 17 million', not the common 16.7); 3 x 8 = 24 bits; FF = 255, 88 = 136 (53% of 255, 'about half'); FF8800 = (255,136,0); CTA 00FFFF = (0,255,255) cyan (verify.py)",
+    "1,000,000 random 24-bit codes round-trip through hex exactly (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your screen makes 17 million colors from 3 tiny lights.",
+      "speed": 1.35
+    },
+    {
+      "id": "ruleout",
+      "say": "There's no yellow light in there. No purple, no brown. Just red, green and blue, and one number for each of them."
+    },
+    {
+      "id": "levels",
+      "say": "Zoom in on one pixel. Each light gets a brightness from 0 to 255. That's 8 bits, or 256 steps."
+    },
+    {
+      "id": "multiply",
+      "say": "256 of red, times 256 of green, times 256 of blue. 16,777,216 different mixes."
+    },
+    {
+      "id": "rehook",
+      "say": "But red and green light together is still just red and green. So where does the yellow come from?"
+    },
+    {
+      "id": "eye",
+      "say": "From your eye. It only has 3 kinds of color sensors. Full red plus full green hits them almost exactly the way yellow light does. So your brain says yellow."
+    },
+    {
+      "id": "code",
+      "say": "A color code is just those 3 numbers in hex, where eff eff means 255. So eff eff, 8 8, zero zero is full red, about half green, no blue. Orange.",
+      "caption": "A color code is just those 3 numbers in hex, where FF means 255. So FF 88 00 is full red, about half green, no blue. Orange."
+    },
+    {
+      "id": "payoff",
+      "say": "3 lights, 256 steps each, almost 17 million colors. And the yellow on your screen was never really there."
+    },
+    {
+      "id": "cta",
+      "say": "So what color is zero zero, eff eff, eff eff?",
+      "caption": "So what color is 00 FF FF?"
+    }
+  ]
+}
