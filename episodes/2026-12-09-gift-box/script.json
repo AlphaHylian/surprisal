@@ -1,0 +1,75 @@
+{
+  "slug": "gift-box",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: same gift, cube box or flat box, one needs a third less wrapping paper (HookText 'Cube vs flat: 1/3 less paper', over a flat 50x40x4 box and a 20 cm cube with their paper sheets); rule out: both hold 8 liters, same gift so same paper? paper only covers the outside; step 1 flat box: around it 88 cm, over the ends 54: 4,752 cm2; step 2 cube: 80 around, 40 over: 3,200; re-hook: same inside, a third less paper, where did the flat box's paper go?; step 3 top and bottom: 2 faces = 4,000 cm2, the cube's 6 faces only 2,400; step 4 squash a box flatter: inside stays, top and bottom grow; a cube has the least outside of any box holding the same; payoff: 3,200 vs 4,752, the chunky box takes a third less of your roll; CTA subscribe if you'd have grabbed the flat one (loops to the hook). Experiment: voice speed 1.3 at 20:00 (9 Dec), hook versus + subscribe CTA (odd day).",
+  "title": "Cube box or flat box: one needs a third less paper",
+  "description": "A flat 50 x 40 x 4 cm box and a 20 cm cube both hold 8 liters. Wrapping the flat one takes a sheet 88 cm around by 54 cm (4,752 cm2); the cube takes 80 by 40 (3,200 cm2), about a third less. The flat box spends its paper on its top and bottom: those two faces alone are 4,000 cm2, more than the cube's whole outside (2,400 cm2). Of all boxes holding the same amount, the cube has the least surface. (Sheets with no overlap; real wrapping adds a little to both.)\n\nNumbers checked in code (verify.py: the sheet sizes for every way to orient each box, every whole-centimeter 8-liter box, and 100,000 random 8-liter boxes). Source: Wikipedia (Rectangular cuboid) for the area and volume formulas.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Same gift, same 8 liters inside, but a cube box needs a third less wrapping paper than a flat one. Here's where the paper goes.",
+  "tags": [
+    "wrapping paper",
+    "gift wrapping",
+    "christmas",
+    "surface area",
+    "cube",
+    "box",
+    "geometry",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.3,
+  "facts_checked": [
+    "A rectangular cuboid's volume is abc and its surface area 2(ab + ac + bc) (https://en.wikipedia.org/wiki/Rectangular_cuboid, fetched 2026-12-09). That the cube has the least surface for a given volume follows from the AM-GM inequality (ab, bc, ca have a fixed product (abc)^2, so their sum is smallest when equal) and is confirmed by brute force over every whole-cm 8,000 cm3 box in verify.py",
+    "Wrapping sheet model (standard wrap, no overlap): around the box = perimeter of the cross-section, length = box length + the smaller cross-section side; minimum over the 3 orientations (verify.py)",
+    "50 x 40 x 4 = 20^3 = 8,000 cm3 = 8 liters; flat sheet 88 x 54 = 4,752 cm2; cube sheet 80 x 40 = 3,200 cm2; 1 - 3,200/4,752 = 33% ('a third less'); flat top + bottom 2 x 2,000 = 4,000 cm2; flat surface 4,720; cube surface 6 x 400 = 2,400 (verify.py)",
+    "Not claimed: that the cube needs the least paper of all boxes (it doesn't: a 10 x 25 x 32 box needs a 2,940 cm2 sheet); the video only compares these two boxes and says the cube has the least outside (surface), which is true (verify.py)",
+    "100,000 random 8-liter boxes: the cube needs no more paper than 61.5% of them, average saving 11% (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Cube box or flat box: one of them needs a third less wrapping paper.",
+      "speed": 1.35
+    },
+    {
+      "id": "ruleout",
+      "say": "Both boxes hold the same 8 liters inside. Same gift, so the same paper? But paper doesn't care what's inside. It only covers the outside."
+    },
+    {
+      "id": "flat",
+      "say": "Take the flat one, 50 by 40, and 4 centimeters deep. Go around it, that's 88 centimeters. Over the ends, 54. So 4,752 square centimeters of paper.",
+      "caption": "Take the flat one, 50 by 40, and 4 cm deep. Go around it, that's 88 cm. Over the ends, 54. So 4,752 cm² of paper."
+    },
+    {
+      "id": "cube",
+      "say": "Now the cube, 20 on every side. Around it is 80, over the ends is 40. Only 3,200 square centimeters.",
+      "caption": "Now the cube, 20 on every side. Around it is 80, over the ends is 40. Only 3,200 cm²."
+    },
+    {
+      "id": "rehook",
+      "say": "Same 8 liters inside, a third less paper. So where did the flat box's paper go?"
+    },
+    {
+      "id": "faces",
+      "say": "Into its top and bottom. Those 2 faces alone are 4,000 square centimeters. All 6 faces of the cube add up to just 2,400.",
+      "caption": "Into its top and bottom. Those 2 faces alone are 4,000 cm². All 6 faces of the cube add up to just 2,400."
+    },
+    {
+      "id": "squash",
+      "say": "Squash a box flatter, and the inside stays the same while the top and bottom keep growing. No box holds the same with less outside than a cube."
+    },
+    {
+      "id": "payoff",
+      "say": "3,200 against 4,752. Pick the chunky box, and every gift takes a third less of your roll."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you'd have grabbed the flat one."
+    }
+  ]
+}

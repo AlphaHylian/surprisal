@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 54.5,
+ "size_mb": 9.3,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.94,
+ "heard": "The cube box or flat box, one of them needs a third less wrapping paper. Both boxes hold the same 8 liters inside. Same gift, so the same paper, but paper doesn't care what's inside. It only covers the outside. Take the flat one 50 by 40 and 4 centimeters deep. Go around it. That's 88 centimeters. Over the ends 54. So 4 ,752 square centimeters of paper. Now the cube 20 on every side. Around it is 80 over the ends is 40, only 3 ,200 square centimeters. Same 8 liters inside a third less paper. So where did the flat boxes paper go? Into its top and bottom. Those two faces alone are 4 ,000 square centimeters. All six faces of the cube add up to just 2 ,400. Squash a box flatter and the inside stays the same while the top and bottom keep growing. No box holds the same with less outside than a cube. 3 ,200 against 4 ,752. Pick the chunky box and every gift takes a third less of your roll. Subscribe if you'd have grabbed the flat one.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.3,
+ "build_seconds": 192,
+ "draft": false
+}
