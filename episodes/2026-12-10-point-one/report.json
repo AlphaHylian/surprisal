@@ -1,13 +1,11 @@
 {
- "ok": false,
- "problems": [
-  "only 79% of script words were recognised in the voiceover; a word may be mispronounced. Compare 'heard' with the script and rephrase."
- ],
+ "ok": true,
+ "problems": [],
  "warnings": [],
  "duration_s": 60.1,
- "size_mb": 3.5,
- "resolution": "540x960",
- "caption_match_ratio": 0.7942583732057417,
+ "size_mb": 10.0,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.861244019138756,
  "heard": "Your computer can't add 0 .1 and 0 .2. It's not a bug and it's not a cheap chip. Every computer answers 0 .3 than 15 zeros than a 4. Your computer stores numbers in binary. Its only pieces are halves, quarters, eights, and so on. Build 0 .1 from those, an eighth is too big, a sixteenth fits, then a thirty second, and it never comes out even. In binary a tenth repeats forever. Just like a third is 0 .333 forever for you. Your computer keeps 53 binary digits and rounds off the rest. So your 0 .1 is stored a hair too big. A hair is nothing. So where does that four at the end come from? 0 .2 is a hair too big as well. Add them and the sum lands exactly halfway between two numbers it can store. It rounds up. And 0 .3 itself, store a hair too small. So the two don't match and your screen shows the gap that four. Your computer can't write down a tenth, just like you can't write down a third. That's why a lot of money software counts in whole sense. So which one does your computer get exactly right? 0 .5 plus 0 .25 or 0 .1 plus 0 .7.",
  "music": "Late Night Radio",
  "music_gap_db": 8.0,
@@ -15,6 +13,6 @@
  "final_lufs": -14.9,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.5,
- "build_seconds": 1463,
- "draft": true
+ "build_seconds": 207,
+ "draft": false
 }
