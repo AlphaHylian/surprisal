@@ -291,7 +291,7 @@ const PayoffBody: React.FC = () => {
   return (
     <>
       <At x={CX} y={560}><Appear at={0.05} from="fade"><div style={{ transform: `rotate(${wob * -4}deg)` }}><Bar gaps={g} scale={0.8} /></div></Appear></At>
-      <Punch at={t23}><At x={CX} y={920}><Appear at={0.1} from="slam"><Text size={100} color={C.amber} glow>23 snaps, every way</Text></Appear></At></Punch>
+      <Punch at={t23}><At x={CX} y={920}><Appear at={0.1} from="slam"><Text size={84} color={C.amber} glow>23 snaps, every way</Text></Appear></At></Punch>
       <At x={CX} y={1080}><Appear at={tMess - 0.3} from="pop"><Text size={56} color={C.mint}>only the mess changes</Text></Appear></At>
       <Sfx name="pack/correct" at={0.15} volume={0.3} />
     </>
