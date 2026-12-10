@@ -1,0 +1,86 @@
+{
+  "slug": "point-one",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: your computer can't add 0.1 and 0.2 (HookText '0.1 + 0.2 = 0.30000000000000004' with the trailing 4 in amber, over a terminal line); rule out: not a bug, not a cheap chip, every computer answers 0.3, fifteen zeros, a 4; context: it stores numbers in binary, only halves, quarters, eighths; step 1 build 0.1 from them: an eighth is too big, a sixteenth fits, then a thirty-second, and it never comes out even; step 2 it repeats 0011 forever, like a third is 0.333 forever; step 3 it keeps 53 binary digits and rounds the rest: 0.1 is stored a hair too big (0.1000000000000000055...); re-hook: a hair is nothing, so where does the 4 come from?; step 4 0.2 is also a hair too big, twice as much; add them, the sum lands exactly halfway between two storable numbers and rounds up, to the one just above 0.3; step 5 and 0.3 itself is stored a hair below, so they don't match and it prints the gap: the 4; payoff: your computer can't write a tenth, just like you can't write a third; that's why money code counts whole cents; CTA checkable comment: which one does your computer get exactly right, 0.5 + 0.25 or 0.1 + 0.7? (0.5 + 0.25; 0.1 + 0.7 gives 0.7999999999999999). Experiment: voice speed 1.3 at 20:00 (10 Dec), hook claim + comment CTA (even day).",
+  "title": "Why your computer says 0.1 + 0.2 = 0.30000000000000004",
+  "description": "Computers store numbers in binary, built from halves, quarters, eighths and so on, and 0.1 can't be built from those: in binary it's 0.000110011001100... repeating forever, like 1/3 = 0.333... in decimal. A standard double keeps 53 binary digits, so 0.1 is stored as 0.1000000000000000055..., and 0.2 is stored a hair high too. Their sum lands exactly halfway between two storable numbers and rounds up to the one just above 0.3, while 0.3 itself is stored a hair below, so 0.1 + 0.2 == 0.3 is false and the result prints as 0.30000000000000004.\n\nNumbers checked in code (verify.py: exact stored values with Python's Decimal and Fraction, the halfway tie, and 100,000 random tenth-plus-tenth sums, about 1 in 5 miss). Source: Python docs, 'Floating-Point Arithmetic: Issues and Limitations'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Type 0.1 + 0.2 into a computer and it gets it wrong. Here's the binary reason why, and why money code counts in whole cents.",
+  "tags": [
+    "floating point",
+    "0.1 + 0.2",
+    "binary",
+    "programming",
+    "computer science",
+    "IEEE 754",
+    "rounding error",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "chill"
+  ],
+  "speed": 1.3,
+  "facts_checked": [
+    "In base 2, 1/10 is the infinitely repeating fraction 0.0001100110011...; most machines keep 53 bits (IEEE 754 binary64); 0.1 is stored as 3602879701896397 / 2**55 = 0.1000000000000000055511151231257827... (https://docs.python.org/3/tutorial/floatingpoint.html, fetched 2026-12-10)",
+    "repr(0.1 + 0.2) = 0.30000000000000004: a 3, fifteen zeros, a 4; 0.1 + 0.2 == 0.3 is False (verify.py)",
+    "Stored 0.2 is above 0.2 by exactly twice 0.1's error; stored 0.3 is below 0.3 (verify.py, Decimal)",
+    "The exact sum of stored 0.1 and 0.2 lies exactly halfway between stored 0.3 and the next double up; round-half-to-even picks the upper one (verify.py)",
+    "0.5 + 0.25 == 0.75 exactly; 0.1 + 0.7 gives 0.7999999999999999 (verify.py)",
+    "decimal module: 'decimal arithmetic suitable for accounting applications' (same Python docs page)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your computer can't add 0.1 and 0.2.",
+      "speed": 1.3,
+      "caption": "Your computer can't add 0.1 + 0.2"
+    },
+    {
+      "id": "ruleout",
+      "say": "It's not a bug, and it's not a cheap chip. Every computer answers zero point three, then fifteen zeros, then a 4.",
+      "caption": "Not a bug. Every computer: 0.30000000000000004"
+    },
+    {
+      "id": "context",
+      "say": "Your computer stores numbers in binary. Its only pieces are halves, quarters, eighths, and so on."
+    },
+    {
+      "id": "build",
+      "say": "Build 0.1 from those. An eighth is too big. A sixteenth fits. Then a thirty-second. And it never comes out even.",
+      "caption": "Build 0.1: 1/8 too big. 1/16 fits. Then 1/32. Never even."
+    },
+    {
+      "id": "repeat",
+      "say": "In binary, a tenth repeats forever. Just like a third is 0.333, forever, for you.",
+      "caption": "A tenth repeats forever, like ⅓ = 0.333..."
+    },
+    {
+      "id": "round",
+      "say": "Your computer keeps 53 binary digits and rounds off the rest. So your 0.1 is stored a hair too big."
+    },
+    {
+      "id": "rehook",
+      "say": "A hair is nothing. So where does that 4 at the end come from?"
+    },
+    {
+      "id": "add",
+      "say": "0.2 is a hair too big as well. Add them, and the sum lands exactly halfway between two numbers it can store. It rounds up."
+    },
+    {
+      "id": "below",
+      "say": "And 0.3 itself? Stored a hair too small. So the two don't match, and your screen shows the gap: that 4."
+    },
+    {
+      "id": "payoff",
+      "say": "Your computer can't write down a tenth, just like you can't write down a third. That's why a lot of money software counts in whole cents."
+    },
+    {
+      "id": "cta",
+      "say": "So which one does your computer get exactly right: 0.5 plus 0.25, or 0.1 plus 0.7?",
+      "caption": "Exact: 0.5 + 0.25, or 0.1 + 0.7?"
+    }
+  ]
+}

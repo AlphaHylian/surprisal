@@ -28,6 +28,7 @@ through verify.py.
 
 
 - Ideas added 2026-11-23: your phone's 'storage full' with 128 GB (system share + binary units, follow-up to drive-gigabytes) (tech) [check]; Black Friday 'was $X' anchor prices and how a % off hides the base (everyday) [check]; why 10% tip then 10% tax isn't the same as 20% (everyday).
+- Ideas added 2026-12-10: paint vs light, why red + green makes yellow on a screen but brown in paint (additive vs subtractive mixing; a viewer on rgb-pixel was confused by the red/yellow/blue primaries they learned) (tech/everyday) [check]; why 1/7 = 0.142857 repeats with 6 digits and 1/3 with 1 (everyday) ; why your calculator says 10% off then +10% isn't back to the start (everyday, compare with stacked-discount first); how many people before two share a PIN-style 4-digit code (birthday collisions, tech) [check: compare with the birthday example episode].
 
 ## Used
 - (new, not in Ready) 2026-12-08 20:00 (67HtknmKbgU): emoji-text (tech, claim, CTA comment, speed 1.3): one emoji splits a 160-character SMS into 3: 140 bytes = 1,120 bits, GSM 128 chars = 7 bits -> 160; emoji forces UCS-2 16 bits -> 70, emoji = 2 slots; multipart 6-byte header -> 67 per part; 162 / 67 -> 3; CTA letters beside one emoji (68).
