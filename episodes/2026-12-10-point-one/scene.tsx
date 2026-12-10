@@ -29,7 +29,7 @@ const HookBody: React.FC = () => {
   return (
     <>
       <Riser to={at.dur} volume={0.45} />
-      <HookText y={280} size={86}>{"0.1 + 0.2 =\n0.3000000000000000**4**"}</HookText>
+      <HookText y={280} size={76}>{"0.1 + 0.2 =\n0.3000000000000000**4**"}</HookText>
       <At x={CX} y={720}><Appear at={0} from="up"><Terminal lines={[">>> 0.1 + 0.2", BIG]} typeAt={0} cps={2000} size={56} w={900} title="python" /></Appear></At>
       <Shake at={tWrong}><At x={CX} y={1010}><Appear at={tWrong - 0.3} from="slam"><Chip color={C.coral} size={62}>wrong</Chip></Appear></At></Shake>
       <Sfx name="pack/wrong" at={tWrong} volume={0.3} />
@@ -66,7 +66,7 @@ const ContextBody: React.FC = () => {
     <>
       <Headline>Binary: only halves, quarters…</Headline>
       {PIECES.map(([lab, v], i) => (
-        <At key={lab} x={CX} y={480 + i * 130}><Appear at={tHalves - 0.3 + i * 0.35} from="left">
+        <At key={lab} x={CX} y={480 + i * 130}><Appear at={0.1 + i * 0.3} from="left">
           <div style={{ display: "flex", alignItems: "center", gap: 26, width: 900 }}>
             <Text size={54} color={C.amber} style={{ width: 140, textAlign: "right" }}>{lab}</Text>
             <div style={{ width: 720 * v * 2, height: 70, borderRadius: 14, background: C.mint, boxShadow: `0 0 18px ${C.mint}55` }} />
@@ -94,7 +94,7 @@ const BuildBody: React.FC = () => {
   return (
     <>
       <Headline>Build 0.1</Headline>
-      <Camera keys={[[0, { zoom: 1 }], [tNever - 0.4, { zoom: 1 }], [tNever + 0.6, { zoom: 2.6, x: L + px(0.1), y: 700 }]]}>
+      <Camera keys={[[0, { zoom: 1 }], [tNever - 0.4, { zoom: 1 }], [tNever + 0.6, { zoom: 1.7, x: L + px(0.1), y: 720 }]]}>
         {/* track */}
         <div style={{ position: "absolute", left: L, top: 660, width: RULER, height: 80, borderRadius: 16, background: C.panel, border: `3px solid ${C.dim}` }} />
         {/* fill */}
@@ -225,8 +225,8 @@ const BelowBody: React.FC = () => {
     <>
       <Headline>And 0.3 itself?</Headline>
       <NumberLine showSum={1} sumX={1} showTrue={tween(t, 0.2, 0.6, 0, 1)} gap={tween(t, tGap - 0.3, tGap + 0.3, 0, 1)} />
-      <At x={xAt(0)} y={630}><Appear at={tSmall - 0.3} from="pop"><Chip color={C.coral} size={42}>0.3 stored</Chip></Appear></At>
-      <At x={xAt(1) - 40} y={630}><Appear at={tMatch - 0.4} from="pop"><Chip color={C.amber} size={42}>your sum</Chip></Appear></At>
+      <At x={210} y={500}><Appear at={tSmall - 0.3} from="pop"><Chip color={C.coral} size={42}>0.3 stored</Chip></Appear></At>
+      <At x={860} y={500}><Appear at={tMatch - 0.4} from="pop"><Chip color={C.amber} size={42}>your sum</Chip></Appear></At>
       <At x={CX} y={1040}><Appear at={tGap - 0.1} from="up"><LongAnswer size={64} /></Appear></At>
       <Sfx name="pack/wrong" at={tMatch} volume={0.2} />
       <Sfx name="pack/ding" at={tGap + 0.1} volume={0.3} />

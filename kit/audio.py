@@ -284,7 +284,12 @@ def _norm(word):
     w = word.lower().replace("%", " percent ").replace("-", " ").replace("’", "'")
     out = []
     for piece in w.split():
-        piece = re.sub(r"[^\w.']", "", piece).strip(".'")
+        piece = re.sub(r"[^\w.']", "", piece)
+        # whisper sometimes splits "0.1" into "0" ".1": read a leading-dot number as "point one"
+        if re.fullmatch(r"\.\d+", piece.rstrip(".")):
+            out += ["point"] + [num2words(int(d)) for d in piece.rstrip(".")[1:]]
+            continue
+        piece = piece.strip(".'")
         if not piece:
             continue
         if re.fullmatch(r"\d+(\.\d+)?", piece.replace(",", "")):
