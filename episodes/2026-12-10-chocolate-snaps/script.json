@@ -4,7 +4,7 @@
   "series": "everyday",
   "hook_style": "how-to",
   "hook_type": "versus",
-  "angle": "versus hook: chocolate bar, snap rows first or one square at a time? (HookText 'Rows first vs one by one', over a 4x6 chocolate bar with a snap line); rule out: rows first sounds faster, big clean snaps, count them and something odd happens; context: 4 by 6 bar, one snap splits one piece into two, no stacking; step 1 rows first: 3 snaps make 4 strips of 6, 5 snaps each, 3 + 20 = 23; step 2 one by one: peel a row, snap its squares, again: 23; step 3 messiest way, any piece, any line: still 23 (100,000 random breakings, always 23); re-hook: three ways, exactly 23, why can't you beat it?; step 4 count pieces: start at 1, every snap turns one piece into two, +1 exactly; step 5 24 pieces need 23 snaps, whatever the order; reveal: Wimbledon's 128 players need exactly 127 matches, each match knocks out one; payoff 23 every way, only the mess changes; CTA subscribe if you'd have snapped the rows first (loops to the hook). Experiment: voice speed 1.15 at 12:00 (10 Dec), hook versus + subscribe CTA (even day).",
+  "angle": "versus hook: chocolate bar, snap rows first or squares one by one? (HookText 'Rows first vs one by one', over a 4x6 chocolate bar with a snap line); rule out: rows first sounds faster, big clean snaps, count them and something odd happens; context: 4 by 6 bar, one snap splits one piece into two, no stacking; step 1 rows first: 3 snaps make 4 strips of 6, 5 snaps each, 3 + 20 = 23; step 2 one by one: peel a row, snap its squares, again: 23; step 3 messiest way, any piece, any line: still 23 (100,000 random breakings, always 23); re-hook: three ways, exactly 23, why can't you beat it?; step 4 count pieces: start at 1, every snap turns one piece into two, +1 exactly; step 5 24 pieces need 23 snaps, whatever the order; reveal: Wimbledon's 128 players need exactly 127 matches, each match knocks out one; payoff 23 every way, only the mess changes; CTA subscribe if you'd have snapped the rows first (loops to the hook). Experiment: voice speed 1.15 at 12:00 (10 Dec), hook versus + subscribe CTA (even day).",
   "title": "Rows first or one by one? A chocolate bar always takes 23 snaps",
   "description": "A 4 by 6 chocolate bar has 24 squares. Rows first takes 3 snaps for 4 strips, then 5 snaps per strip: 3 + 20 = 23. One square at a time, or any messy order you like, is also 23, because every snap turns exactly one piece into two, so the piece count goes up by exactly 1. From 1 piece to 24 takes 23 snaps (as long as you don't stack pieces). The same reason a 128-player Wimbledon draw always takes exactly 127 matches: each match knocks out one player.\n\nNumbers checked in code (verify.py: every possible breaking order of the bar, min and max both 23, plus 100,000 random breakings, all 23; 64+32+16+8+4+2+1 = 127). Sources: Wikipedia (Single-elimination tournament; 2025 Wimbledon Championships, Men's singles, 128-player draw).\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
   "social_caption": "Breaking a chocolate bar into squares: rows first, or one by one? Count the snaps and you'll find it's always the same number.",
@@ -33,7 +33,7 @@
   "beats": [
     {
       "id": "hook",
-      "say": "Chocolate bar: snap rows first, or one square at a time?",
+      "say": "Chocolate bar: do you snap rows first, or squares one by one?",
       "speed": 1.35
     },
     {

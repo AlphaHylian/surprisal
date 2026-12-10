@@ -78,16 +78,16 @@ const SnapCount: React.FC<{ n: number; color?: string }> = ({ n, color = C.amber
 const HookBody: React.FC = () => {
   const at = useAt();
   const t = useT();
-  const tRows = at.word("rows", 1, 1.0), tOne = at.word("square", 1, 2.0);
+  const tRows = at.word("rows", 1, 1.0), tOne = at.word("squares", 1, 1.6);
   const g = closed();
   g.row[1] = tween(t, tRows, tRows + 0.3, 0, 0.6);
   return (
     <>
       <Riser to={at.dur} volume={0.45} />
-      <HookText y={260} size={104}>{"Rows first\nvs **one at a time**"}</HookText>
+      <HookText y={260} size={104}>{"Rows first\nvs **one by one**"}</HookText>
       <At x={CX} y={800}><Appear at={0} from="up"><Bar gaps={g} hiLine={1} /></Appear></At>
       <At x={260} y={455}><Appear at={tRows - 0.2} from="pop"><Chip color={C.mint} size={50}>rows?</Chip></Appear></At>
-      <At x={780} y={455}><Appear at={tOne - 0.2} from="pop"><Chip color={C.amber} size={50}>one at a time?</Chip></Appear></At>
+      <At x={780} y={455}><Appear at={tOne - 0.2} from="pop"><Chip color={C.amber} size={50}>one by one?</Chip></Appear></At>
       <Sfx name="pack/click-hard" at={tRows + 0.05} volume={0.35} />
     </>
   );
