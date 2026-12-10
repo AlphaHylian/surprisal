@@ -1,0 +1,20 @@
+{
+ "ok": false,
+ "problems": [
+  "the hook beat 'hook' is 3.6s of voice; it must be under 3.2 s (one sentence, 8-14 words: the stakes, not the job title)"
+ ],
+ "warnings": [],
+ "duration_s": 62.6,
+ "size_mb": 3.9,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9742268041237113,
+ "heard": "24 squares of chocolate, snap rows first, or break them off one by one. Rose first sounds faster, big clean snaps. But count them and something odd happens. A 4 by 6 bar. One snap splits one piece into two, no stacking pieces. Rose first, three snaps give you four strips of six. Each strip takes five more snaps. 3 plus 20 is 23. One by one, peel off a row, snap off its squares, and again, 23. The messiest way you can, any piece, any line. I tried it 100 ,000 times. 23 every single time. Three different ways, the exact same 23. So why can't you ever beat it? Count the pieces, you start with one. Every snap turns one piece into two, so the count goes up by exactly one. To end with 24 pieces, you need 23 snaps, not one fewer whatever order you pick. It's why Wimbledon's 128 players always play exactly 127 matches. Every match knocks out one player and 127 have to go. 23 snaps every way, only the mess changes. Subscribe if you'd have snapped the rose first.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.6,
+ "build_seconds": 1493,
+ "draft": true
+}
