@@ -1,18 +1,20 @@
 {
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  "speech starts at 0.13s; the first word must start at 0 (check the first beat is the first thing in construct() and nothing plays before it)"
+ ],
  "warnings": [],
- "duration_s": 61.2,
- "size_mb": 3.8,
- "resolution": "540x960",
- "caption_match_ratio": 0.975609756097561,
- "heard": "12 glasses to clink, two minutes or 22 seconds. Going around the table, one pair at a time is polite and slow. Clinking at random is no better. You keep bumping into people you already clinked. Count first. Each of 12 people clinks 11 others. That's 132, but every clink gets counted twice, so 66. At two seconds each, one at a time takes two minutes 12. But you've got 12 glasses, so six clinks can happen at once. 66 over six, you need at least 11 rounds. Can you pair everyone 11 times without one repeat? Pair at random and it takes about 13 rounds. You'd hit 11 once in 200 dinners. Here's how. Sit six on each side and everyone clinks the person straight across. Now the host stays put and everyone else moves one seat clockwise. Clink across again. Keep going. By round 11, every pair has clinked exactly once. 22 seconds done. It's the circle method, the same trick that schedules round robin tournaments, where every team meets every other once. Subscribe if you'd have gone round the table one by one.",
+ "duration_s": 60.3,
+ "size_mb": 11.0,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9390243902439024,
+ "heard": "12 glasses to clink, 2 minutes or 22 seconds. Going around the table one pair at a time is polite and slow. Clinking at random is no better. You keep bumping into people you already clinked. Count first. Each of 12 people clinks 11 others. That's 132, but every clink gets counted twice, so 66. At 2 seconds each, one at a time takes 2 minutes 12. But you've got 12 glasses, so 6 clinks can happen at once. 66 over 6, you need at least 11 rounds. Can you pair every one 11 times without one repeat? Pair at random and it takes about 13 rounds. You'd hit 11 once in 200 dinners. Here's how. Sit 6 on each side and everyone clinks the person straight across. Now the host stays put and everyone else moves one seat clockwise. Link across again. Keep going. Around 11 every pair is clinked exactly once. 22 seconds done. It's the circle method, the same trick that schedules round robin tournaments, where every team meets every other ones. Subscribe if you'd have gone round the table one by one.",
  "music": "Digital Lemonade",
  "music_gap_db": 8.0,
- "speech_starts_at_s": 0.0,
- "final_lufs": -14.8,
+ "speech_starts_at_s": 0.13,
+ "final_lufs": -14.9,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.5,
- "build_seconds": 249,
- "draft": true
+ "build_seconds": 1283,
+ "draft": false
 }
