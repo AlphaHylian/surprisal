@@ -2,17 +2,17 @@
  "ok": true,
  "problems": [],
  "warnings": [],
- "duration_s": 64.6,
- "size_mb": 4.1,
- "resolution": "540x960",
+ "duration_s": 64.4,
+ "size_mb": 11.8,
+ "resolution": "1080x1920",
  "caption_match_ratio": 0.9294871794871795,
- "heard": "The internet ran out of addresses in 2011. Yet your phone, your laptop, and your TV are all online. Nobody made more. Your router does something sneakier. Every address is 32 bits. That's two to the 32. About 4 .3 billion addresses for 8 .3 billion people. Give every device in your home a private address, like 192 .168 .1 .2. Millions of homes reuse the same ones. Only your router gets one real address, and it stamps that one on everything that leaves. But now every reply comes back to the same address. Which device asks for this video? So your router gives each request a ticket, a port number, and writes it down. 40 ,000 one is your phone. 40 ,000 two your laptop. 65 ,536 tickets per address. That fixes your house. But there still aren't enough real addresses for every router. So your provider does the same trick one level up. Many customers share one real address. The internet never got more addresses. It just got very good at sharing one. The fix IP version 6 has two to the 128 addresses. How many is that per person alive?",
+ "heard": "The internet ran out of addresses in 2011. Yet your phone, your laptop, and your TV are all online. Nobody made more. Your router does something sneakier. Every address is 32 bits. That's 2 to the 32. About 4 .3 billion addresses, for 8 to 3 billion people. Give every device in your home a private address, like 192 .168 .1 .2. Millions of homes reuse the same ones. Only your router gets one real address, and it stamps that one on everything that leaves. But now every reply comes back to the same address. Which device asked for this video? So your router gives each request a ticket, a port number, and writes it down. 40 ,000 -1 is your phone. 40 ,000 -2, your laptop. 65 ,536 tickets per address. That fixes your house. But there still aren't enough real addresses for every router. So your provider does the same trick one level up. Many customers share one real address. The internet never got more addresses. It just got very good at sharing one. The fix, IP version 6, has 2 to the 128 addresses. How many is that per person alive?",
  "music": "Chill Wave",
  "music_gap_db": 8.0,
  "speech_starts_at_s": 0.01,
  "final_lufs": -15.0,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.7,
- "build_seconds": 699,
- "draft": true
+ "build_seconds": 1295,
+ "draft": false
 }
