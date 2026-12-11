@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 61.8,
+ "size_mb": 3.9,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9696969696969697,
+ "heard": "12 glasses to clink, 2 minutes or 22 seconds. Going around the table one pair at a time is polite and slow. Clinking at random is no better. You keep bumping into people you already clinked. Count first. Each of 12 people clinks 11 others. That's 132, but every clink gets counted twice, so 66. At two seconds each, one at a time takes 2 minutes 12. But you've got 12 glasses, so six clinks can happen at once. 66 over 6, you need at least 11 rounds. Can you pair everyone 11 times without one repeat? Pair at random and it takes about 13 rounds. You'd hit 11 once in 200 dinners. Here's how. Sit six on each side and everyone clinks the person straight across. Now the host stays put and everyone else moves one seat clockwise. Clink across again. Keep going. After 11 moves, every pair has clinked exactly once. 11 rounds 22 seconds. It's the circle method, the same trick that schedules round rob and tournaments, where every team meets every other once. Subscribe if you'd have gone round the table one by one.",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.6,
+ "build_seconds": 1144,
+ "draft": true
+}

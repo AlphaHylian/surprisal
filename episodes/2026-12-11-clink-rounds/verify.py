@@ -33,6 +33,7 @@ def table_rounds(n):
 R = table_rounds(n)
 allp = set().union(*R)
 check("circle method rounds", len(R), 11)
+check("moves between rounds (round 1 needs none)", len(R) - 1, 10)
 check("each round: 6 clinks, everyone once", all(len(r) == 6 and len(set().union(*r)) == 12 for r in R), True)
 check("distinct pairs covered", len(allp), 66)
 check("no clink repeated", sum(len(r) for r in R), 66)

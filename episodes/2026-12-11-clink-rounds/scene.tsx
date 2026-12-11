@@ -86,11 +86,11 @@ const RuleoutBody: React.FC = () => {
 // ---------------------------------------------------------------- 66 clinks, 2 min 12
 const CountBody: React.FC = () => {
   const at = useAt();
-  const t11 = at.word("11", 1, 1.6), tTwice = at.word("twice", 1, 4.6), t66 = at.word("66", 1, 5.4), tMin = at.word("minutes", 1, 8.4);
+  const tTwice = at.word("twice", 1, 4.6), t66 = at.word("66", 1, 5.4), tMin = at.word("minutes", 1, 8.4);
   return (
     <>
       <Headline>Count the clinks</Headline>
-      <At x={CX} y={460}><Appear at={t11 - 0.3} from="left"><Text size={96} font={F.mono}>12 × 11 = <span style={{ color: C.ink }}>132</span></Text></Appear></At>
+      <At x={CX} y={460}><Appear at={0.05} from="left"><Text size={96} font={F.mono}>12 × 11 = <span style={{ color: C.ink }}>132</span></Text></Appear></At>
       <At x={CX} y={610}><Appear at={tTwice - 0.3} from="pop"><Text size={54} color={C.coral}>each clink counted twice</Text></Appear></At>
       <Punch at={t66 + 0.2}><At x={CX} y={780}><Appear at={t66 - 0.3} from="slam">
         <div style={{ display: "flex", alignItems: "baseline", gap: 24 }}>
@@ -172,7 +172,7 @@ const RotateBody: React.FC = () => {
   const r = tween(t, tMoves - 0.1, tMoves + 1.0, 0, 1);
   return (
     <>
-      <Headline>Host stays. Everyone else: one seat</Headline>
+      <Headline>Host stays, others move</Headline>
       <Table r={r} lines={tween(t, tAgain - 0.4, tAgain, 0, 1)} />
       <At x={X0} y={TOP_Y - 120}><Appear at={tHost - 0.2} from="down"><Chip color={C.amber} size={40}>host</Chip></Appear></At>
       <At x={CX} y={1100}><Appear at={tMoves} from="pop"><Icon name="RotateCw" size={110} color={C.mint} /></Appear></At>
@@ -186,7 +186,7 @@ const RotateBody: React.FC = () => {
 const DoneBody: React.FC = () => {
   const at = useAt();
   const t = useT();
-  const tOnce = at.word("once", 1, 3.6), t22 = at.word("22", 1, 5.4);
+  const tOnce = at.word("once", 1, 3.0), t22 = at.word("22", 1, 5.4);
   const r = tween(t, 0, tOnce, 1, 10, (x) => x);
   const frac = r - Math.floor(r);
   const lines = frac < 0.5 ? 1 - frac * 2 : (frac - 0.5) * 2;
@@ -213,8 +213,8 @@ const PayoffBody: React.FC = () => {
   const tCircle = at.word("circle", 1, 0.8), tTour = at.word("tournaments", 1, 3.2);
   return (
     <>
-      <At x={CX} y={420}><Appear at={tCircle - 0.3} from="pop"><Text size={84} color={C.amber} font={F.display}>the circle method</Text></Appear></At>
-      <At x={CX} y={700}><Appear at={tTour - 0.4} from="up"><Icon name="Trophy" size={220} color={C.mint} glow /></Appear></At>
+      <At x={CX} y={420}><Appear at={0} from="pop"><Text size={84} color={C.amber} font={F.display}>the circle method</Text></Appear></At>
+      <At x={CX} y={700}><Appear at={0.4} from="up"><Icon name="Trophy" size={220} color={C.mint} glow /></Appear></At>
       <At x={CX} y={960}><Appear at={tTour} from="pop"><Text size={58} color={C.ink}>every team meets every other once</Text></Appear></At>
       <Sfx name="pack/notify-idea" at={tCircle} volume={0.3} />
     </>
