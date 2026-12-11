@@ -1,0 +1,33 @@
+{
+  "slug": "clink-rounds",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: twelve glasses to clink, 2 minutes or 22 seconds? (HookText '12 glasses: 2 min vs 22 sec' over a long dinner table with 6 glasses a side); rule out: going round one by one is polite and slow, clinking at random misses people; context: 12 x 11 = 132, counted twice, 66 clinks, 2 s each = 2 min 12 s; step 1 twelve glasses, 6 clinks at once, floor 66 / 6 = 11 rounds; re-hook: can you pair everyone 11 times with no repeat? at random it takes about 13 rounds, 11 only 1 dinner in 200; step 2 six a side, clink straight across; step 3 the host stays, everyone else moves one seat clockwise, clink across again; step 4 after 11 moves every pair has clinked once: 11 rounds, 22 s; payoff: the circle method that schedules round-robin tournaments; CTA tied subscribe. Experiment: seasonal vs evergreen (this is the seasonal arm), speed 1.15 (the voice-speed verdict of 11 Dec made 1.15 the default for both slots; hook beat stays 1.3 to keep it under 3.2 s).",
+  "title": "How 12 people clink every glass in 22 seconds",
+  "description": "Twelve people clinking with everyone means 12 x 11 / 2 = 66 clinks: at 2 seconds each, one pair at a time takes 2 minutes 12. With 12 glasses, 6 clinks can happen at once, so the minimum is 66 / 6 = 11 rounds, 22 seconds, but pairing at random takes about 13 rounds and hits 11 only about once in 200 dinners. The fix is the circle method: sit 6 a side, clink straight across, then everyone except the host moves one seat clockwise; after 11 moves every pair has clinked exactly once. It's the standard way to schedule a round-robin tournament.\n\nNumbers checked in code (verify.py: the 66 pairs, the circle method for 4 to 20 people, and 100,000 random dinners). Source: Wikipedia, 'Round-robin tournament'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Twelve people, everyone clinks everyone: 2 minutes, or 22 seconds? The seating trick that tournament schedulers use.",
+  "tags": ["clinking glasses", "holiday dinner", "round robin", "circle method", "scheduling", "handshake problem", "combinatorics", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.15,
+  "facts_checked": [
+    "A round robin of n competitors needs n(n-1)/2 games; if n is even, they fit in n-1 rounds; circle method: one competitor is fixed and the others rotate one position in a fixed direction (https://en.wikipedia.org/wiki/Round-robin_tournament, fetched 2026-12-11)",
+    "12 people: 132 / 2 = 66 clinks; 66 x 2 s = 2 min 12 s; 6 at once, 66 / 6 = 11 rounds = 22 s (verify.py)",
+    "Circle method on a 6 + 6 table (host fixed, everyone else one seat along the loop): 11 rounds, all 66 pairs exactly once; also checked for 4 to 20 people (verify.py)",
+    "Random greedy pairing, 100,000 simulated dinners: mean 12.8 rounds, finishes in 11 rounds 0.53% of the time, about 1 in 200 (verify.py)",
+    "2 seconds per clink is the video's stated assumption, not a measured figure"
+  ],
+  "beats": [
+    {"id": "hook", "say": "Twelve glasses to clink: 2 minutes, or 22 seconds?", "speed": 1.3, "caption": "12 glasses: 2 minutes or 22 seconds?"},
+    {"id": "ruleout", "say": "Going round the table one pair at a time is polite, and slow. Clinking at random is no better: you keep bumping into people you already clinked."},
+    {"id": "count", "say": "Count first. Each of 12 people clinks 11 others. That's 132, but every clink gets counted twice, so 66. At 2 seconds each, one at a time takes 2 minutes 12.", "caption": "12 × 11 = 132, counted twice: 66 clinks. One at a time: 2 min 12 s"},
+    {"id": "floor", "say": "But you've got 12 glasses, so 6 clinks can happen at once. 66 over 6: you need at least 11 rounds.", "caption": "6 clinks at once. 66 ÷ 6 = 11 rounds"},
+    {"id": "rehook", "say": "Can you pair everyone 11 times without one repeat? Pair at random, and it takes about 13 rounds. You'd hit 11 once in 200 dinners."},
+    {"id": "across", "say": "Here's how. Sit 6 on each side, and everyone clinks the person straight across."},
+    {"id": "rotate", "say": "Now the host stays put, and everyone else moves one seat clockwise. Clink across again."},
+    {"id": "done", "say": "Keep going. After 11 moves, every pair has clinked exactly once. 11 rounds, 22 seconds."},
+    {"id": "payoff", "say": "It's the circle method, the same trick that schedules round-robin tournaments, where every team meets every other once."},
+    {"id": "cta", "say": "Subscribe if you'd have gone round the table one by one."}
+  ]
+}
