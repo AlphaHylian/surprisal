@@ -4,12 +4,25 @@
   "series": "tech",
   "hook_style": "how-to",
   "hook_type": "claim",
-  "angle": "claim hook: the internet ran out of addresses in 2011 (HookText 'Internet addresses: sold out in 2011' over a globe with a SOLD OUT stamp), yet your phone, laptop and TV are online; rule out: nobody made more, your router does something sneakier; context: an address is 32 bits, two to the 32 = 4.3 billion, for 8.3 billion people; step 1 private addresses (192.168.1.x), millions of homes reuse the same ones; step 2 only the router gets one real address and stamps it on everything that leaves; complication: replies all come back to one address, which device asked?; step 3 the router hands each request a port number like a ticket and writes it down (40,001 = phone, 40,002 = laptop), 65,536 tickets per address; re-hook: that fixes your house, but there still aren't enough for every router; step 4 your provider does the same trick one level up, many customers behind one real address; payoff: the internet never got more addresses, it got good at sharing one; CTA checkable comment: IPv6 has two to the 128 addresses, how many per person? (about 4 x 10^28). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15 (now the default for both slots).",
+  "angle": "claim hook: the internet ran out of addresses in 2011 (HookText 'Internet addresses: sold out in 2011' over a globe with a SOLD OUT stamp), yet your phone, laptop and TV are online; rule out: nobody made more, your router does something sneakier; context: an address is 32 bits, two to the 32 = 4.3 billion, for 8.3 billion people; step 1 private addresses (192.168.1.x), millions of homes reuse the same ones; step 2 only the router gets one real address and stamps it on everything that leaves; complication: replies all come back to one address, which device asked?; step 3 the router hands each request a port number like a ticket and writes it down (40,001 = phone, 40,002 = laptop), 65,536 tickets per address; re-hook: that fixes your house, but there still aren't enough for every router; step 4 your provider does the same trick one level up, many customers share one real address; payoff: the internet never got more addresses, it got good at sharing one; CTA checkable comment: IPv6 has two to the 128 addresses, how many per person? (about 4 x 10^28). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15 (now the default for both slots).",
   "title": "The internet ran out of addresses in 2011. You're still online",
   "description": "An internet address (IPv4) is 32 bits, so there are only 2^32 = 4,294,967,296 of them for 8.3 billion people, and the central pool ran dry on 31 January 2011. Your home survives with network address translation: every device gets a private address like 192.168.1.2 that millions of other homes reuse, only your router holds a real public address, and it tags each outgoing connection with its own port number (16 bits, 65,536 per address) so every reply finds the right device. Providers now do the same trick one level up (carrier-grade NAT), putting many customers behind one address.\n\nNumbers checked in code (verify.py: address counts, RFC 1918 range sizes, and a 100,000-connection simulation of a router's translation table). Sources: Wikipedia, 'IPv4 address exhaustion', 'Network address translation', 'Private network'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
   "social_caption": "The internet ran out of addresses in 2011, yet every device you own is online. Here's how your router shares one address between all of them.",
-  "tags": ["ip address", "IPv4", "IPv4 exhaustion", "NAT", "router", "networking", "IPv6", "computer science", "math", "maths"],
-  "music_moods": ["chill"],
+  "tags": [
+    "ip address",
+    "IPv4",
+    "IPv4 exhaustion",
+    "NAT",
+    "router",
+    "networking",
+    "IPv6",
+    "computer science",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "chill"
+  ],
   "speed": 1.15,
   "facts_checked": [
     "IPv4 provides 2^32 (4,294,967,296) addresses; top-level (IANA) exhaustion occurred on 31 January 2011; carrier-grade NAT lets ISPs give customers private addresses; IPv6 supports about 3.4 x 10^38 addresses (https://en.wikipedia.org/wiki/IPv4_address_exhaustion, fetched 2026-12-11)",
@@ -20,16 +33,54 @@
     "Simulated 100,000 connection events from 10 devices through one address with a port table: 0 replies to the wrong device (verify.py)"
   ],
   "beats": [
-    {"id": "hook", "say": "The internet ran out of addresses in 2011.", "speed": 1.15},
-    {"id": "ruleout", "say": "Yet your phone, your laptop and your TV are all online. Nobody made more addresses. Your router does something sneakier."},
-    {"id": "context", "say": "Every address is 32 bits. That's two to the 32: about 4.3 billion addresses, for 8.3 billion people.", "caption": "32 bits: 2³² ≈ 4.3 billion addresses, 8.3 billion people"},
-    {"id": "private", "say": "First, give every device in your home a private address, like one ninety-two, dot one sixty-eight, dot one, dot two. Millions of other homes reuse the exact same ones.", "caption": "Private address: 192.168.1.2. Millions of homes reuse it."},
-    {"id": "public", "say": "Only your router gets one real address, and it stamps that one on everything that leaves."},
-    {"id": "problem", "say": "But now every reply comes back to the same address. Which device asked for this video?"},
-    {"id": "ports", "say": "So your router gives each request a ticket, a port number, and writes it down. Ticket 40,001 is your phone. 40,002 is your laptop. One address has 65,536 tickets.", "caption": "Port 40001 = phone. 40002 = laptop. 65,536 per address."},
-    {"id": "rehook", "say": "That fixes your house. But there still aren't enough real addresses for every router."},
-    {"id": "provider", "say": "So your provider does the same trick one level up. Your router gets a private address too, and many customers share one real one."},
-    {"id": "payoff", "say": "The internet never got more addresses. It just got very good at sharing one."},
-    {"id": "cta", "say": "The fix, IPv6, has two to the 128 addresses. Split them among everyone alive: how many does each person get?", "caption": "IPv6: 2¹²⁸ addresses. How many per person?"}
+    {
+      "id": "hook",
+      "say": "The internet ran out of addresses in 2011.",
+      "speed": 1.15
+    },
+    {
+      "id": "ruleout",
+      "say": "Yet your phone, your laptop and your TV are all online. Nobody made more. Your router does something sneakier."
+    },
+    {
+      "id": "context",
+      "say": "Every address is 32 bits. That's two to the 32: about 4.3 billion addresses, for 8.3 billion people.",
+      "caption": "32 bits: 2³² ≈ 4.3 billion addresses, 8.3 billion people"
+    },
+    {
+      "id": "private",
+      "say": "Give every device in your home a private address, like one ninety-two, dot one sixty-eight, dot one, dot two. Millions of homes reuse the same ones.",
+      "caption": "Private address: 192.168.1.2. Millions of homes reuse it."
+    },
+    {
+      "id": "public",
+      "say": "Only your router gets one real address, and it stamps that one on everything that leaves."
+    },
+    {
+      "id": "problem",
+      "say": "But now every reply comes back to the same address. Which device asked for this video?"
+    },
+    {
+      "id": "ports",
+      "say": "So your router gives each request a ticket, a port number, and writes it down. 40,001 is your phone. 40,002, your laptop. 65,536 tickets per address.",
+      "caption": "Port 40001 = phone. 40002 = laptop. 65,536 per address."
+    },
+    {
+      "id": "rehook",
+      "say": "That fixes your house. But there still aren't enough real addresses for every router."
+    },
+    {
+      "id": "provider",
+      "say": "So your provider does the same trick one level up: many customers share one real address."
+    },
+    {
+      "id": "payoff",
+      "say": "The internet never got more addresses. It just got very good at sharing one."
+    },
+    {
+      "id": "cta",
+      "say": "The fix, IP version 6, has two to the 128 addresses. How many is that per person alive?",
+      "caption": "IPv6: 2¹²⁸ addresses. How many per person?"
+    }
   ]
 }

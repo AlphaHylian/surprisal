@@ -82,7 +82,7 @@ const ContextBody: React.FC = () => {
       <At x={CX} y={450}><Appear at={0.05} from="fade"><Bits n={32} t0={t32 - 0.4} t1={tTwo} perRow={16} size={44} color={C.mint} /></Appear></At>
       <At x={CX} y={640}><Appear at={tTwo - 0.2} from="pop">
         <div style={{ display: "flex", alignItems: "baseline", gap: 24 }}>
-          <Text size={70} font={F.mono}>2³² =</Text>
+          <Text size={70} font={F.mono}>2<sup style={{ fontSize: 40 }}>32</sup> =</Text>
           <Counter from={0} to={4294967296} t0={tTwo} t1={tBillion + 0.3} size={70} color={C.ink} />
         </div>
       </Appear></At>
@@ -103,10 +103,10 @@ const PrivateBody: React.FC = () => {
   const tMillions = at.word("Millions", 1, 5.5);
   return (
     <>
-      <Headline>Give each device a private address</Headline>
+      <Headline>Private addresses</Headline>
       <Camera keys={[[0, { zoom: 1 }], [tMillions - 0.2, { zoom: 1 }], [tMillions + 0.8, { zoom: 0.62, x: CX, y: 700 }]]}>
-        <At x={CX} y={560}><Appear at={0.05} from="up"><Home /></Appear></At>
-        <At x={CX} y={800}><Appear at={0.6} from="pop"><Text size={64} font={F.mono} color={C.mint}>192.168.1.2</Text></Appear></At>
+        <At x={CX} y={600}><Appear at={0.05} from="up"><Home /></Appear></At>
+        <At x={CX} y={850}><Appear at={0.6} from="pop"><Text size={64} font={F.mono} color={C.mint}>192.168.1.2</Text></Appear></At>
         {[[CX - 460, 1060], [CX + 460, 1060], [CX - 460, 180], [CX + 460, 180], [CX, 1060]].map(([x, y], i) => (
           <At key={i} x={x} y={y}><Appear at={tMillions + i * 0.12} from="pop"><Home scale={0.5} /></Appear></At>
         ))}
@@ -124,11 +124,11 @@ const PublicBody: React.FC = () => {
   const tReal = at.word("real", 1, 1.2), tStamps = at.word("stamps", 1, 2.8), tLeaves = at.word("leaves", 1, 4.0);
   return (
     <>
-      <Headline>Only the router gets a real one</Headline>
-      <At x={CX} y={460}><Appear at={0.05} from="fade"><Home /></Appear></At>
-      <At x={CX} y={790}><Appear at={0.2} from="pop"><Icon name="Router" size={150} color={C.amber} glow /></Appear></At>
-      <At x={CX} y={920}><Appear at={tReal - 0.2} from="pop"><Chip color={C.amber} size={50}>{PUBLIC}</Chip></Appear></At>
-      <Arrow x1={CX} y1={640} x2={CX} y2={700} t0={tStamps - 0.6} t1={tStamps - 0.2} color={C.mint} />
+      <Headline>One real address</Headline>
+      <At x={CX} y={520}><Appear at={0.05} from="fade"><Home /></Appear></At>
+      <At x={CX} y={810}><Appear at={0.2} from="pop"><Icon name="Router" size={150} color={C.amber} glow /></Appear></At>
+      <At x={CX} y={940}><Appear at={tReal - 0.2} from="pop"><Chip color={C.amber} size={50}>{PUBLIC}</Chip></Appear></At>
+      <Arrow x1={CX} y1={700} x2={CX} y2={730} t0={tStamps - 0.6} t1={tStamps - 0.2} color={C.mint} />
       <At x={CX} y={1080}><Appear at={tStamps - 0.1} from="up"><Text size={48} color={C.ink}>every packet out: from {PUBLIC}</Text></Appear></At>
       <Sfx name="stamp" at={tStamps} volume={0.35} />
       <Sfx name="pack/whoosh-fast" at={tLeaves - 0.3} volume={0.2} />
@@ -142,12 +142,12 @@ const ProblemBody: React.FC = () => {
   const tSame = at.word("same", 1, 1.6), tWhich = at.word("Which", 1, 2.8);
   return (
     <>
-      <Headline>Replies all come back to one address</Headline>
-      <At x={CX} y={460}><Appear at={0.05} from="fade"><Home labels={false} /></Appear></At>
+      <Headline>Which device asked?</Headline>
+      <At x={CX} y={520}><Appear at={0.05} from="fade"><Home labels={false} /></Appear></At>
       <At x={CX} y={790}><Icon name="Router" size={150} color={C.amber} /></At>
       <At x={CX} y={1040}><Appear at={0.2} from="up"><Icon name="Globe" size={150} color={C.mint} /></Appear></At>
       <Arrow x1={CX + 60} y1={960} x2={CX + 60} y2={870} t0={tSame - 0.5} t1={tSame} color={C.coral} />
-      <Shake at={tWhich}><At x={CX} y={460}><Appear at={tWhich - 0.2} from="slam"><Text size={220} color={C.coral} glow>?</Text></Appear></At></Shake>
+      <Shake at={tWhich}><At x={CX + 260} y={800}><Appear at={tWhich - 0.2} from="slam"><Text size={200} color={C.coral} glow>?</Text></Appear></At></Shake>
       <Sfx name="pack/hmm" at={tWhich} volume={0.3} />
     </>
   );
@@ -206,7 +206,7 @@ const RehookBody: React.FC = () => {
 // ---------------------------------------------------------------- provider does it one level up
 const ProviderBody: React.FC = () => {
   const at = useAt();
-  const tUp = at.word("up", 1, 2.0), tPrivate = at.word("private", 1, 3.8), tShare = at.word("share", 1, 6.0);
+  const tUp = at.word("up", 1, 2.0), tPrivate = 1.2, tShare = at.word("share", 1, 6.0);
   return (
     <>
       <Headline>Same trick, one level up</Headline>
@@ -241,7 +241,7 @@ const PayoffBody: React.FC = () => {
       <At x={CX} y={420}><Appear at={0.05} from="pop"><Stamp size={70} color={C.coral} rotate={-6}>no new addresses</Stamp></Appear></At>
       {icons.map((n, i) => {
         const a = (i / icons.length) * Math.PI * 2 - Math.PI / 2;
-        return <At key={n} x={CX + Math.cos(a) * 330} y={790 + Math.sin(a) * 230}><Appear at={tSharing - 0.6 + i * 0.08} from="pop"><Icon name={n} size={100} color={C.ink} /></Appear></At>;
+        return <At key={n} x={CX + Math.cos(a) * 330} y={790 + Math.sin(a) * 230}><Appear at={0.2 + i * 0.12} from="pop"><Icon name={n} size={100} color={C.ink} /></Appear></At>;
       })}
       <Punch at={tSharing}><At x={CX} y={790}><Appear at={tSharing - 0.3} from="slam"><Chip color={C.amber} size={56}>1 address</Chip></Appear></At></Punch>
       <Sfx name="pack/ding-short" at={tSharing} volume={0.3} />
@@ -256,7 +256,8 @@ const CtaBody: React.FC = () => {
   return (
     <>
       <Headline>The fix: IPv6</Headline>
-      <At x={CX} y={560}><Appear at={t128 - 0.3} from="pop"><Text size={130} font={F.mono} color={C.mint}>2¹²⁸</Text></Appear></At>
+      <At x={CX} y={400}><Appear at={0} from="pop"><Chip color={C.mint} size={48}>IP version 6</Chip></Appear></At>
+      <At x={CX} y={560}><Appear at={t128 - 0.3} from="pop"><Text size={130} font={F.mono} color={C.mint}>2<sup style={{ fontSize: 66 }}>128</sup></Text></Appear></At>
       <At x={CX} y={730}><Appear at={t128 + 0.6} from="up"><Text size={64} font={F.mono}>÷ 8.3 billion people</Text></Appear></At>
       <Punch at={tEach + 0.3}><At x={CX} y={960}><Appear at={tEach - 0.3} from="pop"><Text size={150} color={C.amber} glow>= ?</Text></Appear></At></Punch>
       <Sfx name="pack/hmm" at={tEach} volume={0.25} />
