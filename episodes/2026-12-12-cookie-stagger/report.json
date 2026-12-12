@@ -1,20 +1,18 @@
 {
- "ok": false,
- "problems": [
-  "speech starts at 0.12s; the first word must start at 0 (check the first beat is the first thing in construct() and nothing plays before it)"
- ],
+ "ok": true,
+ "problems": [],
  "warnings": [],
  "duration_s": 57.2,
- "size_mb": 3.6,
- "resolution": "540x960",
- "caption_match_ratio": 0.9593023255813954,
- "heard": "Cookies and straight rows are staggered. One gets you six more. Same dough, same cutter. The gaps between round cookies look tiny. They aren't. Your dough is a 40 -centimeter square. Your cutter is six across. Straight rows six across six down. Thirty -six cookies. Each one sits in its own square, and the four corners of that square are scrap. There's no room for a seventh across. So where do six more come from? Not the edges. The rows. Shift every second row over by half a cookie. Now each cookie drops into the dip between two below it. So the rows sit closer, 5 .2 centimeters apart instead of six. That's 13 % less height per row. In 40 centimeters, that's seven rows instead of six. Seven rows of 642 cookies. Same dough. Your scrap drops from 21 % to 9%. Try any size of dough. Staggered wins 19 times out of 20. No layout pack circles tighter. It took until 1942 to prove it. Subscribe if you've always cut in straight rows.",
+ "size_mb": 9.9,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9473684210526315,
+ "heard": "Rose or staggered. One gets you six more cookies. Same dough, same cutter. The gaps between round cookies look tiny. They aren't. Your dough is a 40 centimeter square. Your cutter is six across. Straight rose, six across, six down. Thirty -six cookies. Each one sits in its own square, and the four corners of that square are scrap. There's no room for a seventh across. So where do six more come from? Not the edges. The rose. Shift every second row over by half a cookie. Now each cookie drops into the dip between two below it. So the rose sit closer, 5 .2 centimeters apart instead of six. That's 13 % less height per row. In 40 centimeters, that's seven rows instead of six. Seven rows of six makes 42 cookies. Same dough. Your scrap drops from 21 % to 9%. Try any size of dough. Staggered wins 19 times out of 20. No layout pack circles tighter. It took until 1942 to prove it. Subscribe if you've always cut in straight rose.",
  "music": "Somewhere Sunny",
  "music_gap_db": 8.0,
- "speech_starts_at_s": 0.12,
+ "speech_starts_at_s": 0.01,
  "final_lufs": -14.9,
  "voice_engine": "omnivoice",
  "contact_sheet_every_s": 2.4,
- "build_seconds": 1230,
- "draft": true
+ "build_seconds": 320,
+ "draft": false
 }

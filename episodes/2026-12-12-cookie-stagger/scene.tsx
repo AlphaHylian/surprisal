@@ -81,7 +81,7 @@ const RuleoutBody: React.FC = () => {
   return (
     <>
       <Headline>Same dough, same cutter</Headline>
-      <Camera keys={[[0, { zoom: 1 }], [tGaps, { zoom: 1 }], [tGaps + 0.8, { zoom: 1.45, x: 540, y: 740 }]]}>
+      <Camera keys={[[0, { zoom: 1 }], [tGaps, { zoom: 1 }], [tGaps + 0.8, { zoom: 1.3, x: 540, y: 740 }]]}>
         <Dough cx={CX} cy={740} px={16} scrap={tGaps > 0 ? 0 : 0} />
       </Camera>
       <Shake at={tArent}><At x={CX} y={1110}><Appear at={tArent - 0.2} from="slam"><Chip color={C.coral} size={54}>not tiny</Chip></Appear></At></Shake>
@@ -118,7 +118,7 @@ const RowsBody: React.FC = () => {
   return (
     <>
       <Headline>Straight rows</Headline>
-      <Camera keys={[[0, { zoom: 1 }], [tSquare - 0.2, { zoom: 1 }], [tSquare + 0.6, { zoom: 1.35, x: 460, y: 640 }], [tScrap + 1.2, { zoom: 1.35, x: 460, y: 640 }], [at.dur, { zoom: 1.2, x: 500, y: 680 }]]}>
+      <Camera keys={[[0, { zoom: 1 }], [tSquare - 0.2, { zoom: 1 }], [tSquare + 0.6, { zoom: 1.2, x: 480, y: 600 }], [tScrap + 1.2, { zoom: 1.2, x: 480, y: 600 }], [at.dur, { zoom: 1.15, x: 500, y: 620 }]]}>
         <Dough cx={CX} cy={720} px={16} n={n} grid={tween(useT(), tSquare - 0.3, tSquare + 0.2, 0, 1)} scrap={tween(useT(), tScrap - 0.2, tScrap + 0.3, 0, 1)} />
       </Camera>
       <Punch at={t36}><At x={CX} y={1110}><Appear at={t36 - 0.3} from="pop"><Chip color={C.ink} text={C.bg} size={60}>6 × 6 = 36</Chip></Appear></At></Punch>
@@ -156,7 +156,7 @@ const ShiftBody: React.FC = () => {
   return (
     <>
       <Headline>Shift every 2nd row</Headline>
-      <Camera keys={[[0, { zoom: 1 }], [tDrops - 0.3, { zoom: 1 }], [tDrops + 0.6, { zoom: 1.3, x: 480, y: 640 }], [at.dur, { zoom: 1.33, x: 480, y: 640 }]]}>
+      <Camera keys={[[0, { zoom: 1 }], [tDrops - 0.3, { zoom: 1 }], [tDrops + 0.6, { zoom: 1.18, x: 480, y: 600 }], [at.dur, { zoom: 1.2, x: 480, y: 600 }]]}>
         <Dough cx={CX} cy={720} px={16} shift={shift} squeeze={squeeze} />
       </Camera>
       <At x={CX} y={1110}><Appear at={tShift + 0.3} from="pop"><Chip color={C.mint} size={50}>half a cookie over</Chip></Appear></At>
@@ -187,9 +187,9 @@ const CloserBody: React.FC = () => {
       <Dough cx={790} cy={yTop + 240} px={px} shift={1} squeeze={1} />
       <Measure x={290 - 240 + 3 * px} y1={yTop + 3 * px} y2={yTop + 9 * px} label="" color={C.coral} t0={tSix - 0.3} />
       <Measure x={790 - 240 + 3 * px} y1={yTop + 3 * px} y2={yTop + (3 + 6 * Math.sqrt(3) / 2) * px} label="" color={C.mint} t0={t52 - 0.3} />
-      <At x={290} y={790}><Appear at={tSix - 0.3} from="up"><Text size={64} font={F.bold} color={C.coral}>6 cm</Text></Appear></At>
-      <At x={790} y={790}><Appear at={t52 - 0.3} from="up"><Text size={64} font={F.bold} color={C.mint}>5.2 cm</Text></Appear></At>
-      <Punch at={t13}><At x={CX} y={1060}><Appear at={t13 - 0.3} from="slam"><Chip color={C.amber} size={60}>13% closer</Chip></Appear></At></Punch>
+      <At x={290} y={960}><Appear at={tSix - 0.3} from="up"><Text size={64} font={F.bold} color={C.coral}>6 cm</Text></Appear></At>
+      <At x={790} y={960}><Appear at={t52 - 0.3} from="up"><Text size={64} font={F.bold} color={C.mint}>5.2 cm</Text></Appear></At>
+      <Punch at={t13}><At x={CX} y={1090}><Appear at={t13 - 0.3} from="slam"><Chip color={C.amber} size={60}>13% closer</Chip></Appear></At></Punch>
       <Sfx name="pack/ding-short" at={t52} volume={0.3} />
       <Sfx name="pack/ding" at={t13} volume={0.3} />
     </>

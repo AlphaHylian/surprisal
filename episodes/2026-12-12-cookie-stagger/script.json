@@ -32,7 +32,7 @@
   "beats": [
     {
       "id": "hook",
-      "say": "Your cookies: straight rows, or staggered? One gets you 6 more.",
+      "say": "Rows, or staggered? One gets you 6 more cookies.",
       "speed": 1.3
     },
     {
