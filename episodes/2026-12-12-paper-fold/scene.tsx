@@ -21,11 +21,11 @@ const Folds: React.FC<{ n: number; t0: number; t1: number; from?: number }> = ({
 );
 
 /** A step: fold count at top, thickness below, a landmark icon in the middle. */
-const Step: React.FC<{ n: number; from: number; value: React.ReactNode; icon: string; iconColor?: string; tN: number; tV: number }> = ({ n, from, value, icon, iconColor = C.mint, tN, tV }) => (
+const Step: React.FC<{ n: number; from: number; value: React.ReactNode; icon: string; iconColor?: string; tN: number; tV: number; vAt?: number }> = ({ n, from, value, icon, iconColor = C.mint, tN, tV, vAt }) => (
   <>
     <At x={CX} y={380}><Appear at={0} from="pop"><Folds n={n} from={from} t0={0} t1={Math.max(0.3, tN)} /></Appear></At>
     <Punch at={tV}><At x={CX} y={700}><Appear at={Math.max(0.05, tV - 0.6)} from="drop"><Icon name={icon} size={260} color={iconColor} glow /></Appear></At></Punch>
-    <At x={CX} y={1010}><Appear at={Math.max(0.05, tV - 0.2)} from="up">{value}</Appear></At>
+    <At x={CX} y={1010}><Appear at={vAt ?? Math.max(0.05, tV - 0.2)} from="up">{value}</Appear></At>
   </>
 );
 
@@ -114,6 +114,7 @@ const TwentyBody: React.FC = () => {
     <>
       <At x={CX} y={380}><Appear at={0} from="pop"><Folds n={20} from={10} t0={t20 - 0.4} t1={t20 + 0.2} /></Appear></At>
       <At x={CX} y={560}><Appear at={0.2} out={t20 - 0.3} from="up"><Text size={72} font={F.mono} color={C.ink}>10 cm</Text></Appear></At>
+      <At x={CX} y={760}><Appear at={0.3} out={t105 - 0.6} from="pop"><Icon name="Ruler" size={260} color={C.ink} /></Appear></At>
       <Punch at={t105}><At x={CX} y={760}><Appear at={t105 - 0.5} from="drop"><Icon name="Building2" size={300} color={C.mint} glow /></Appear></At></Punch>
       <At x={CX} y={1050}><Appear at={t105 - 0.2} from="up"><Text size={100} font={F.mono} color={C.amber} glow>105 m</Text></Appear></At>
       <Sfx name="pack/whoosh-short" at={t20 - 0.3} volume={0.3} />
@@ -143,7 +144,7 @@ const MoonBody: React.FC = () => {
   const t440 = at.word("440,000", 1, 1.2), tMoon = at.word("Moon", 1, 3.0);
   return (
     <>
-      <Step n={42} from={30} tN={0.6} tV={tMoon} icon="Moon" iconColor={C.amber}
+      <Step n={42} from={30} tN={0.6} tV={tMoon} vAt={0.15} icon="Moon" iconColor={C.amber}
         value={<Counter from={107} to={440000} t0={0.3} t1={t440 + 0.4} size={96} color={C.amber} suffix=" km" />} />
       <Sfx name="pack/counting-digital" at={0.3} volume={0.18} dur={Math.max(0.4, t440)} />
       <Sfx name="pack/boom-short" at={tMoon} volume={0.3} />
@@ -203,7 +204,7 @@ const GallivanBody: React.FC = () => {
     <>
       <At x={CX} y={330}><Appear at={0.05} from="pop"><Text size={64} color={C.ink} font={F.bold}>Britney Gallivan, 2002</Text></Appear></At>
       <At x={CX} y={460}><Appear at={0.4} from="up"><Text size={44} color={C.muted} font={F.mono}>L = πt/6 · (2ⁿ+4)(2ⁿ−1)</Text></Appear></At>
-      <Punch at={t12}><At x={CX} y={700}><Appear at={t12 - 0.3} from="drop"><Icon name="Scroll" size={260} color={C.mint} glow /></Appear></At></Punch>
+      <Punch at={t12}><At x={CX} y={700}><Appear at={0.5} from="drop"><Icon name="Scroll" size={260} color={C.mint} glow /></Appear></At></Punch>
       <At x={CX} y={920}><Appear at={t12 - 0.1} from="pop"><Chip color={C.mint} size={60}>12 folds</Chip></Appear></At>
       <Punch at={t1200}><At x={CX} y={1080}><Appear at={t1200 - 0.4} from="slam"><Text size={88} font={F.mono} color={C.amber} glow>1,200 m strip</Text></Appear></At></Punch>
       <Sfx name="pack/notify-idea" at={0.3} volume={0.25} />
@@ -220,7 +221,7 @@ const PayoffBody: React.FC = () => {
     <>
       <At x={CX} y={330}><Appear at={0.05} from="pop"><Text size={64} color={C.ink} font={F.bold}>42 folds of your sheet</Text></Appear></At>
       <Camera keys={[[0, { zoom: 1.2 }], [at.dur, { zoom: 0.9 }]]}>
-        <At x={CX} y={680}><Appear at={tMilky - 0.6} from="pop"><Icon name="Orbit" size={320} color={C.mint} glow /></Appear></At>
+        <At x={CX} y={680}><Appear at={0.2} from="pop"><Icon name="Orbit" size={320} color={C.mint} glow /></Appear></At>
       </Camera>
       <Punch at={tYears}><At x={CX} y={980}><Appear at={tYears - 0.5} from="slam"><Text size={78} font={F.mono} color={C.amber} glow>100,000+ light-years</Text></Appear></At></Punch>
       <At x={CX} y={1100}><Appear at={tMilky} from="up"><Chip color={C.mint} size={48}>wider than the Milky Way</Chip></Appear></At>
@@ -236,7 +237,7 @@ const CtaBody: React.FC = () => {
   const tSun = at.word("Sun", 1, 1.4);
   return (
     <>
-      <At x={CX} y={650}><Appear at={tSun - 0.4} from="pop"><Icon name="Sun" size={300} color={C.amber} glow /></Appear></At>
+      <At x={CX} y={650}><Appear at={0} from="pop"><Icon name="Sun" size={300} color={C.amber} glow /></Appear></At>
       <At x={CX} y={980}><Appear at={tSun} from="up"><Text size={80} font={F.bold} color={C.ink}>? folds</Text></Appear></At>
     </>
   );

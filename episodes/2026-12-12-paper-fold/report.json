@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 54.8,
+ "size_mb": 9.8,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9488636363636364,
+ "heard": "Fold a sheet of paper 42 times and it reaches the moon. No giant paper, no trick. Every fold just doubles how thick it is. Your sheet is a tenth of a millimeter thick. Fold it seven times, 128 layers. About a centimeter like a notebook. 10 folds, 10 centimeters. 20 folds, 105 meters. 30 folds, 107 kilometers. You've passed the edge of space. 42 folds, 440 ,000 kilometers. Pass the moon. So why does your sheet jam after seven or eight folds? Every fold wraps the outer layers around the inner ones and that bend eats paper. More layers, more paper. In 2002, Brittany Gallivan worked out exactly how much, then folded paper, 12 times. It took a strip 1 ,200 meters long. Her formula for 42 folds of your sheet, a strip over 100 ,000 light years long, wider than the Milky Way. So how many folds to reach the sun? Comment your number.",
+ "music": "Late Night Radio",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.3,
+ "build_seconds": 172,
+ "draft": false
+}
