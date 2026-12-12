@@ -1,0 +1,46 @@
+{
+  "slug": "paper-fold",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: fold a sheet of paper 42 times and it reaches the Moon (HookText '42 folds = the Moon' over a sheet of paper and the Moon); rule out: no giant paper, no trick, each fold doubles the thickness; context: 0.1 mm sheet; step 1 7 folds 128 layers, about a centimetre; step 2 10 folds 10 cm, 20 folds 105 m; step 3 30 folds 107 km, past the edge of space; step 4 42 folds 440,000 km, past the Moon; re-hook: so why does your sheet stop at 7 or 8?; step 5 each fold wraps outer layers round the inner ones, the bend eats paper, more layers more paper; step 6 Britney Gallivan 2002 worked out how much and folded paper 12 times, 1,200 m strip; payoff: her formula for 42 folds of your sheet, a strip over 100,000 light-years, wider than the Milky Way; CTA checkable comment: how many folds to reach the Sun? (51). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15, hook beat 1.3.",
+  "title": "Fold paper 42 times and it reaches the Moon",
+  "description": "Each fold doubles the thickness: a 0.1 mm sheet is 12.8 mm after 7 folds, 105 m after 20, 107 km after 30 (past the 100 km edge of space), and 440,000 km after 42, past the Moon at 384,399 km. The catch is the bend: each fold wraps the outer layers around the inner ones and uses up length. In 2002 Britney Gallivan derived the length you need, L = (pi t / 6)(2^n + 4)(2^n - 1), and folded a 1,200 m strip 12 times. For 42 folds of a 0.1 mm sheet, the formula asks for a strip about 107,000 light-years long, wider than the Milky Way's disk.\n\nNumbers checked in code (verify.py: every doubling, the Moon and Sun crossings, and Gallivan's formula). Sources: Wikipedia, 'Britney Gallivan', 'Lunar distance', 'Karman line', 'Milky Way'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Fold a sheet of paper 42 times and it reaches the Moon. So why can't you get past 7?",
+  "tags": [
+    "paper folding",
+    "fold paper 42 times",
+    "britney gallivan",
+    "exponential growth",
+    "doubling",
+    "moon",
+    "math",
+    "maths"
+  ],
+  "music_moods": ["chill"],
+  "speed": 1.15,
+  "facts_checked": [
+    "Britney Gallivan folded a 4,000 ft (1,200 m) strip of toilet paper 12 times in one direction in January 2002, with her length formula L = (pi t / 6)(2^n + 4)(2^n - 1), debunking the myth that paper can't be folded in half more than 8 times (https://en.wikipedia.org/wiki/Britney_Gallivan, fetched 2026-12-12)",
+    "Mean Earth-Moon distance 384,399 km (https://en.wikipedia.org/wiki/Lunar_distance, fetched 2026-12-12)",
+    "Karman line, the conventional edge of space, at 100 km (https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line, fetched 2026-12-12)",
+    "Milky Way disk diameter 87,400 +/- 3,600 light-years (https://en.wikipedia.org/wiki/Milky_Way, fetched 2026-12-12)",
+    "0.1 mm x 2^n: 7 folds 128 layers 12.8 mm, 10 folds 10.2 cm, 20 folds 105 m, 30 folds 107 km, 41 folds 219,902 km, 42 folds 439,805 km; Sun (1 au) first reached at 51 folds (verify.py)",
+    "Gallivan's formula for 42 folds with t = 0.1 mm: 1.01e21 m = about 107,000 light-years (verify.py)",
+    "0.1 mm per sheet is the video's stated assumption for printer paper"
+  ],
+  "beats": [
+    {"id": "hook", "say": "Fold a sheet of paper 42 times, and it reaches the Moon.", "speed": 1.3},
+    {"id": "ruleout", "say": "No giant paper, no trick. Every fold just doubles how thick it is."},
+    {"id": "context", "say": "Your sheet is a tenth of a millimeter thick.", "caption": "Your sheet: 0.1 mm thick"},
+    {"id": "seven", "say": "Fold it 7 times: 128 layers. About a centimeter, like a notebook."},
+    {"id": "twenty", "say": "10 folds: 10 centimeters. 20 folds: 105 meters."},
+    {"id": "thirty", "say": "30 folds: 107 kilometers. You've passed the edge of space."},
+    {"id": "moon", "say": "42 folds: 440,000 kilometers. Past the Moon."},
+    {"id": "rehook", "say": "So why does your sheet jam after 7 or 8 folds?"},
+    {"id": "bend", "say": "Every fold wraps the outer layers around the inner ones, and that bend eats paper. More layers, more paper."},
+    {"id": "gallivan", "say": "In 2002, Britney Gallivan worked out exactly how much, then folded paper 12 times. It took a strip 1,200 meters long."},
+    {"id": "payoff", "say": "Her formula for 42 folds of your sheet: a strip over 100,000 light-years long. Wider than the Milky Way."},
+    {"id": "cta", "say": "So how many folds to reach the Sun? Comment your number."}
+  ]
+}
