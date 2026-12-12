@@ -18,7 +18,9 @@
     "math",
     "maths"
   ],
-  "music_moods": ["upbeat"],
+  "music_moods": [
+    "upbeat"
+  ],
   "speed": 1.15,
   "facts_checked": [
     "Hexagonal packing of equal circles has density pi/(2 sqrt 3) = 0.9069, the densest possible in the plane; Lagrange proved it for lattice packings in 1773, the first rigorous proof for all packings is attributed to Laszlo Fejes Toth in 1942 (https://en.wikipedia.org/wiki/Circle_packing, fetched 2026-12-12)",
@@ -28,16 +30,52 @@
     "The 40 cm square of dough and the 6 cm cutter are the video's example, not measured figures"
   ],
   "beats": [
-    {"id": "hook", "say": "Cookies in straight rows, or staggered? One gets you 6 more.", "speed": 1.3},
-    {"id": "ruleout", "say": "Same dough, same cutter. The gaps between round cookies look tiny. They aren't."},
-    {"id": "context", "say": "Your dough is a 40 centimeter square. Your cutter is 6 across.", "caption": "Dough: 40 cm square. Cutter: 6 cm"},
-    {"id": "rows", "say": "Straight rows: 6 across, 6 down. 36 cookies. Each one sits in its own square, and the four corners of that square are scrap."},
-    {"id": "rehook", "say": "There's no room for a seventh across. So where do 6 more come from? Not the edges. The rows."},
-    {"id": "shift", "say": "Shift every second row over by half a cookie. Now each cookie drops into the dip between two below it."},
-    {"id": "closer", "say": "So the rows sit closer: 5.2 centimeters apart instead of 6. That's 13% less height per row.", "caption": "5.2 cm apart instead of 6: 13% closer"},
-    {"id": "seven", "say": "In 40 centimeters, that's 7 rows instead of 6. 7 rows of 6: 42 cookies. Same dough."},
-    {"id": "scrap", "say": "Your scrap drops from 21% to 9%. Try any size of dough: staggered wins 19 times out of 20."},
-    {"id": "payoff", "say": "No layout packs circles tighter. It took until 1942 to prove it."},
-    {"id": "cta", "say": "Subscribe if you've always cut in straight rows."}
+    {
+      "id": "hook",
+      "say": "Your cookies: straight rows, or staggered? One gets you 6 more.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Same dough, same cutter. The gaps between round cookies look tiny. They aren't."
+    },
+    {
+      "id": "context",
+      "say": "Your dough is a 40 centimeter square. Your cutter is 6 across.",
+      "caption": "Dough: 40 cm square. Cutter: 6 cm"
+    },
+    {
+      "id": "rows",
+      "say": "Straight rows: 6 across, 6 down. 36 cookies. Each one sits in its own square, and the four corners of that square are scrap."
+    },
+    {
+      "id": "rehook",
+      "say": "There's no room for a seventh across. So where do 6 more come from? Not the edges. The rows."
+    },
+    {
+      "id": "shift",
+      "say": "Shift every second row over by half a cookie. Now each cookie drops into the dip between two below it."
+    },
+    {
+      "id": "closer",
+      "say": "So the rows sit closer: 5.2 centimeters apart instead of 6. That's 13% less height per row.",
+      "caption": "5.2 cm apart instead of 6: 13% closer"
+    },
+    {
+      "id": "seven",
+      "say": "In 40 centimeters, that's 7 rows instead of 6. 7 rows of 6 makes 42 cookies. Same dough."
+    },
+    {
+      "id": "scrap",
+      "say": "Your scrap drops from 21% to 9%. Try any size of dough: staggered wins 19 times out of 20."
+    },
+    {
+      "id": "payoff",
+      "say": "No layout packs circles tighter. It took until 1942 to prove it."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you've always cut in straight rows."
+    }
   ]
 }
