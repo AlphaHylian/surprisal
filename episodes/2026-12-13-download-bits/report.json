@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 57.6,
+ "size_mb": 9.9,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9731182795698925,
+ "heard": "Your 100 -megabit internet takes 84 seconds per gigabyte. Your connection isn't slow and nobody's cheating you. Two things are hiding in the units. Your plan is sold in megabits. Your download bar counts megabytes. A byte is eight bits. So 100 megabits a second is just 12 .5 megabytes. Your game is 1 ,000 megabytes, divide by 12 .5, and that's 80 seconds. But even a perfect connection takes 84. Where did the other four seconds go? Your game doesn't travel loose. It's cut into packets and every packet carries labels. Where it's going, where it's from, which piece it is. Out of every 1 ,538 bytes on the wire, only 1 ,460 are your game. That's 95%. So you really get 11 .9 megabytes a second. 1 ,000 divided by that is 84 seconds. Divide by eight, then lose 5%. That's what 100 megabits buys you. So your plan says 500 megabits. How long for a 50 gigabyte game? Comment your answer.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.4,
+ "build_seconds": 311,
+ "draft": false
+}

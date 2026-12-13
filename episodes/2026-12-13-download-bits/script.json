@@ -1,0 +1,81 @@
+{
+  "slug": "download-bits",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: your 100 megabit internet takes 84 seconds per gigabyte (first take '...for 1 gigabyte, not 10' ran 3.8 s; HookText keeps 'not 10') (HookText '100 Mbps: 1 GB in 84 s, not 10' over a download bar); rule out: not slow, nobody cheating, two things hide in the units; context: plan sold in megabits, download bar counts megabytes; step 1 a byte is 8 bits, 100 megabits a second = 12.5 megabytes; step 2 1,000 MB / 12.5 = 80 s; re-hook: even a perfect connection takes 84, where do 4 seconds go?; step 3 the game is cut into packets, each carries labels (where to, where from, which piece); step 4 every 1,538 bytes on the wire carry 1,460 of your game, 95%; step 5 12.5 x 95% = 11.9 MB/s, 1,000 / 11.9 = 84 s; payoff: divide by 8, then lose 5%; CTA checkable comment: 500 megabits, 50 GB game, how long? (about 14 minutes). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15, hook beat 1.3.",
+  "title": "Why 100 megabit internet takes 84 seconds for 1 GB",
+  "description": "Internet plans are sold in megabits per second, downloads are counted in megabytes, and a byte is 8 bits: 100 megabits a second is 12.5 megabytes, so 1 GB (1,000 MB) needs 80 seconds even on a perfect line. Then the labels: each 1,500-byte Ethernet packet spends 40 bytes on IP and TCP headers and the wire adds 38 more (preamble, header, checksum, gap), so only 1,460 of every 1,538 bytes are your file, about 95%. That's 11.9 MB/s and about 84 seconds, at best.\n\nNumbers checked in code (verify.py: every conversion, plus a packet-by-packet count of 1 GB in 684,932 frames). Sources: Wikipedia, 'Ethernet frame', 'Data-rate units', 'Maximum segment size'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Your 100 megabit internet takes 84 seconds for 1 gigabyte, not 10. Here's where the time goes.",
+  "tags": [
+    "internet speed",
+    "megabits vs megabytes",
+    "download speed",
+    "mbps",
+    "bits and bytes",
+    "ethernet",
+    "networking",
+    "computer science",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "Ethernet frame: 7-octet preamble + 1-octet SFD, 14-octet header, max 1,500-octet payload, 4-octet FCS, minimum 12-octet interpacket gap = 1,538 octets per full frame (https://en.wikipedia.org/wiki/Ethernet_frame, fetched 2026-12-13)",
+    "1 MB/s = 8 Mbit/s; advertised connection speeds are in bits per second (https://en.wikipedia.org/wiki/Data-rate_units, fetched 2026-12-13)",
+    "MSS = MTU - TCP header - IP header; 1,500 - 20 - 20 = 1,460 without TCP options (https://en.wikipedia.org/wiki/Maximum_segment_size, fetched 2026-12-13)",
+    "100 / 8 = 12.5 MB/s; 1,000 / 12.5 = 80 s; 1,460 / 1,538 = 94.9%; 11.9 MB/s; 84.3 s (packet-by-packet: 684,932 frames, 84.27 s); with TCP timestamps 85.0 s, so 84 is the best case (verify.py)",
+    "CTA: 500 Mbit/s, 50 GB: 843 s, about 14 minutes (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your 100 megabit internet takes 84 seconds per gigabyte.",
+      "speed": 1.4
+    },
+    {
+      "id": "ruleout",
+      "say": "Your connection isn't slow, and nobody's cheating you. Two things are hiding in the units."
+    },
+    {
+      "id": "context",
+      "say": "Your plan is sold in megabits. Your download bar counts megabytes."
+    },
+    {
+      "id": "bits",
+      "say": "A byte is 8 bits. So 100 megabits a second is just 12.5 megabytes."
+    },
+    {
+      "id": "eighty",
+      "say": "Your game is 1,000 megabytes. Divide by 12.5, and that's 80 seconds."
+    },
+    {
+      "id": "rehook",
+      "say": "But even a perfect connection takes 84. Where do the other 4 seconds go?"
+    },
+    {
+      "id": "packets",
+      "say": "Your game doesn't travel loose. It's cut into packets, and every packet carries labels: where it's going, where it's from, which piece it is."
+    },
+    {
+      "id": "share",
+      "say": "Out of every 1,538 bytes on the wire, only 1,460 are your game. That's 95%."
+    },
+    {
+      "id": "result",
+      "say": "So you really get 11.9 megabytes a second. 1,000 divided by that is 84 seconds."
+    },
+    {
+      "id": "payoff",
+      "say": "Divide by 8, then lose 5%. That's what 100 megabits buys you."
+    },
+    {
+      "id": "cta",
+      "say": "So your plan says 500 megabits. How long for a 50 gigabyte game? Comment your answer."
+    }
+  ]
+}
