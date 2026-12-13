@@ -183,3 +183,5 @@ date,call,ok
 2026-12-12,upload paper-fold (nIJNp-m7Fkk; publishAt 18:00Z ok),yes
 2026-12-13,per-video totals (filtered 28 ids from 29 Nov),yes
 2026-12-13,upload download-bits (T4t0GGtuGos; publishAt 10:00Z ok),yes
+2026-12-13,upload email-long (failed: invalid description, '>' characters),no
+2026-12-13,upload email-long (-jvFe5Q4ce4; publishAt 18:00Z ok; retry after removing '>' from description),yes

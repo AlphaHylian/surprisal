@@ -1,0 +1,289 @@
+{
+ "slug": "email-long",
+ "format": "long",
+ "series": "tech",
+ "hook_style": "how-to",
+ "hook_type": "claim",
+ "angle": "long-form of the email-third Short (7 Dec; best engaged views x average view % among the past 7 days' Shorts: 701 x 72.0% = 505 at day 5, next rgb-pixel 732 x 55.0% = 402 at day 3, chocolate-snaps 649 x 57.4% = 373 at day 2). Chapters: 20 into 25 (bounce or cloud link, the limit counts the message as it travels, Microsoft: 64 MB limit lets ~48 through) / a pipe built for text (1982 rules, 7 bits, 128 symbols, commands, a lone dot ends the message, garbled 8-bit, uuencode broke, PEM 1987, MIME 1996) / six bits at a time (62 + plus and slash = 64 = 2^6, 3 bytes = 24 bits = 4 x 6, Hi! -> 18 6 36 33 -> SGkh, decoding) + subscribe / the extra third (4 for 3, 26.7 MB, sofa in a crate, padding SGk= SA==, 76-char lines + CRLF, x4/3 x78/76 = +37%, real 20 MB file -> 27.4 MB and back exactly, 100,000 sizes, max 18.3 MB, headers share the 25) / why not more characters? (128 -> 14%, only 95 printable, 2^32 = 4.3 billion vs 85^5 4.4 billion, ASCII 85 25% in PDF/PostScript, the Short's 16-character CTA answer: 40 MB, quoted-printable: free for text, more than doubles a photo, zipping a video doesn't help) / where else it hides (data: URLs 30 KB -> 40 KB, base64url - and _, login tokens, 8BITMIME 1994) / your real limit (divide by 1.37, 25 -> 18, send a link, set limits a third higher; CTA: ASCII 85, no line breaks, biggest file in 25 MB? answer 20 MB, the number from the hook).",
+ "title": "Why a 20 MB file won't fit a 25 MB email limit",
+ "description": "Email's rules date from 1982 and only promise to carry 7-bit text, so every attachment is disguised as text first with Base64: 64 safe characters (A-Z, a-z, 0-9, + and /), 6 bits each, so every 3 bytes of your file become 4 characters (+33%). MIME also caps lines at 76 characters and each line break adds 2, so attachments travel about 37% bigger (4/3 x 78/76): a 20 MB file leaves as 27.4 MB, and the biggest file that fits a 25 MB limit is about 18.3 MB. Also in this video: padding with =, why not 128 characters (only 95 printable), ASCII 85 in every PDF (4 bytes become 5 characters, since 85^5 beats 2^32), quoted-printable, why zipping a video doesn't help, and where else Base64 hides (data: URLs, base64url, login tokens).\n\nNumbers checked in code (verify.py: the Hi! to SGkh example, padding, a real 20,000,000-byte file encoded to 27,368,424 bytes and decoded back, 100,000 random file sizes, the 18.3 MB ceiling, ASCII 85, quoted-printable on random bytes, zip on random bytes). Sources: Wikipedia ('Base64', 'Ascii85', 'Simple Mail Transfer Protocol', '8-bit clean', 'Uuencoding'), Microsoft Learn 'Message size and recipient limits in Exchange Server', Gmail Help 'Attachment size limit'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics",
+ "tags": [
+  "base64",
+  "email attachment",
+  "attachment size limit",
+  "gmail 25mb",
+  "mime",
+  "ascii85",
+  "file size",
+  "computer science",
+  "math",
+  "maths"
+ ],
+ "music_moods": [
+  "calm"
+ ],
+ "facts_checked": [
+  "Base64: A-Z, a-z, 0-9 for the first 62 values, usually + and /; size +33%, MIME max line length 76, MIME data about 137% of the original; = padding; base64url replaces + with - and / with _; data: URIs in HTML/CSS; SMTP originally 7-bit ASCII only; first standardized use Privacy-Enhanced Mail, RFC 989 (1987); MIME RFC 2045 (November 1996) (https://en.wikipedia.org/wiki/Base64, fetched 2026-12-13)",
+  "Ascii85: five characters for four bytes, about 25% overhead vs 33% for Base64; five radix-85 digits reach 4,437,053,124, enough for all 4,294,967,296 4-byte sequences; used in PostScript and PDF; Paul E. Rutter's btoa (https://en.wikipedia.org/wiki/Ascii85, fetched 2026-12-13)",
+  "SMTP: RFC 821 August 1982; original SMTP supported only 7-bit ASCII; 8BITMIME standardized 1994 as RFC 1652; message data ends with a line holding a single period (dot-stuffing); MIME encoding still needed for most non-text data (https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, fetched 2026-12-13)",
+  "8-bit messages had high chances to be garbled on 7-bit links; binary can't pass 7-bit channels directly (https://en.wikipedia.org/wiki/8-bit_clean, fetched 2026-12-13)",
+  "uuencoded data was sometimes corrupted passing through computers using non-ASCII character sets such as EBCDIC; largely replaced by MIME (https://en.wikipedia.org/wiki/Uuencoding, fetched 2026-12-13)",
+  "Microsoft: Base64 increases message size by about 33%, so set the limit about 33% larger; a 64 MB limit gives a realistic maximum of about 48 MB (https://learn.microsoft.com/en-us/exchange/mail-flow/message-size-limits, fetched 2026-12-13)",
+  "Gmail personal accounts: 25 MB attachment limit; bigger attachments are removed and added as a Google Drive link (https://support.google.com/mail/answer/6584, fetched 2026-12-13)",
+  "Hi! = 72 105 33 -> 18 6 36 33 -> SGkh; Hi -> SGk=; H -> SA==; x4/3 = 26.7 MB; x4/3 x 78/76 = +37%; 20,000,000 random bytes -> 27,368,424 MIME bytes, decodes exactly; 100,000 random sizes mean x1.3685; largest file in 25 MB = 18,269,229 bytes (18.3 MB) (verify.py)",
+  "7 bits: 8 chars per 7 bytes = +14%; 95 printable ASCII; 2^32 = 4.3 billion, 85^5 = 4,437,053,125 > 2^32 > 84^5; ASCII 85 +25%; hex 2 chars a byte, 20 -> 40 MB; quoted-printable on random bytes x2.30, on English text < 5%; zlib on 20 MB of random bytes -> 20,006,111 bytes; 30 KB -> 40 KB as Base64; CTA: 25 x 4/5 = 20 MB (verify.py)"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Your 20 megabyte file won't fit through a 25 megabyte email limit.",
+   "chapter": "20 into 25"
+  },
+  {
+   "id": "promise",
+   "say": "By the end of this, you'll know exactly how much bigger your file gets on the way out, why email does it, the biggest file that really fits, and the one number that would have saved you."
+  },
+  {
+   "id": "a1",
+   "say": "You attach a 20 megabyte video. The limit says 25. Five megabytes to spare."
+  },
+  {
+   "id": "a2",
+   "say": "And then it bounces. Or your mail app quietly swaps the attachment for a cloud link."
+  },
+  {
+   "id": "a3",
+   "say": "Nothing is wrong with your file, and the limit isn't lying. It's measuring something else."
+  },
+  {
+   "id": "a4",
+   "say": "The limit counts your message the way it travels, not the way it sits on your disk. And on the way, your file changes shape."
+  },
+  {
+   "id": "a5",
+   "say": "Microsoft's own guide for mail servers says it plainly. Set your limit about a third higher than the size you want. A 64 megabyte limit really lets through about 48."
+  },
+  {
+   "id": "b1",
+   "say": "Email is older than almost anything else you use online. The rules it still runs on were written in 1982.",
+   "chapter": "A pipe built for text"
+  },
+  {
+   "id": "b2",
+   "say": "Back then, a message was text. Plain English letters, digits, and punctuation, typed on a keyboard."
+  },
+  {
+   "id": "b3",
+   "say": "So the rules only promised to carry 7-bit characters. That's 128 possible symbols, and some of those aren't even printable. They're commands, like \"new line\" or \"end of text.\""
+  },
+  {
+   "id": "b4",
+   "say": "Your video isn't text. It's a long run of bytes, and each byte can be any of 256 values."
+  },
+  {
+   "id": "b5",
+   "say": "Send those raw, and some bytes look like commands. A line holding nothing but a single dot means \"this message is over.\" If your file happens to contain that, the server stops reading."
+  },
+  {
+   "id": "b6",
+   "say": "And many links in the chain only handled 7 bits at all. Anything outside plain text had a high chance of being garbled on the way. Your video would arrive as noise."
+  },
+  {
+   "id": "b7",
+   "say": "So before your file can travel, it has to be disguised as harmless text. And that disguise has a price."
+  },
+  {
+   "id": "b8",
+   "say": "The first fix was a program from the Unix world called U U encode. It used punctuation marks freely, and some of those got scrambled by computers that stored letters differently. Files arrived broken."
+  },
+  {
+   "id": "b9",
+   "say": "So when secure email was standardized in 1987, it used a tighter alphabet. And in 1996, the mail format called MIME made that alphabet the standard way to attach a file. That's still what your mail app does today."
+  },
+  {
+   "id": "c1",
+   "say": "Pick characters that survive every mail server on Earth. Capital letters, small letters, and digits. That's 62.",
+   "chapter": "Six bits at a time"
+  },
+  {
+   "id": "c2",
+   "say": "Add plus and slash, and you have 64. That's the whole alphabet of a system called Base 64."
+  },
+  {
+   "id": "c3",
+   "say": "Why stop at 64? Because 64 is two to the six. Each character can stand for exactly 6 bits, no more, no less."
+  },
+  {
+   "id": "c4",
+   "say": "But your file comes in bytes, and a byte is 8 bits. 8 doesn't split into sixes."
+  },
+  {
+   "id": "c5",
+   "say": "So take 3 bytes at a time. That's 24 bits. And 24 bits cut cleanly into 4 pieces of 6."
+  },
+  {
+   "id": "c6",
+   "say": "Here's a tiny file: H, i, exclamation mark. Three bytes, so 24 bits, every one of them a zero or a one."
+  },
+  {
+   "id": "c7",
+   "say": "Cut that into sixes. The first six bits are 18. Then 6, then 36, then 33."
+  },
+  {
+   "id": "c8",
+   "say": "Look each one up in the alphabet. 18 is capital S. 6 is G. 36 is small k. 33 is small h."
+  },
+  {
+   "id": "c9",
+   "say": "So \"Hi!\" goes out as S G k h. Any server can carry that, and the other side reverses it bit for bit. Nothing is lost."
+  },
+  {
+   "id": "c10",
+   "say": "Decoding is the same steps backwards. S is 18 again, six bits. Glue the four pieces of 6 back together, cut them into bytes of 8, and out comes H, i, exclamation mark."
+  },
+  {
+   "id": "sub",
+   "say": "If you like seeing the math inside the things you use every day, subscribe. There are two of these every day."
+  },
+  {
+   "id": "d1",
+   "say": "Now count. 3 bytes went in. 4 characters came out, and each character costs a full byte.",
+   "chapter": "The extra third, and then some"
+  },
+  {
+   "id": "d2",
+   "say": "That's 4 bytes for every 3. Your file grows by a third before it leaves. 20 megabytes becomes about 26.7."
+  },
+  {
+   "id": "d2b",
+   "say": "Think of it as shipping a sofa in a crate. Same sofa, but the crate counts toward the weight limit."
+  },
+  {
+   "id": "d3",
+   "say": "And what if your file isn't a multiple of 3? The last group gets padded with equals signs."
+  },
+  {
+   "id": "d4",
+   "say": "Just \"Hi\" becomes S G k, equals. Just \"H\" becomes S A, equals, equals. At the very end, a single byte can cost you 4."
+  },
+  {
+   "id": "d5",
+   "say": "That's tiny for a big file. The next tax isn't."
+  },
+  {
+   "id": "d6",
+   "say": "Email still likes short lines. The mail format says no line may run past 76 characters."
+  },
+  {
+   "id": "d7",
+   "say": "So every 76 characters, the encoder adds a line break. And on email, a line break is 2 characters: return, then new line."
+  },
+  {
+   "id": "d8",
+   "say": "That's 78 characters on the wire for every 76 of data. Multiply it all together: four thirds, times 78 over 76. Your file comes out 37% bigger."
+  },
+  {
+   "id": "d9",
+   "say": "We checked it on a real file: 20 megabytes of random bytes. Encoded with line breaks, it came out at 27.4 megabytes, and decoded back exactly. A hundred thousand random file sizes all landed on the same 37%."
+  },
+  {
+   "id": "d10",
+   "say": "So your 20 megabytes leave as 27.4. Over the limit. Turn it around: divide 25 by 1.37, and the biggest file that really fits is about 18.3 megabytes."
+  },
+  {
+   "id": "d11",
+   "say": "And the headers, the subject line, your signature and any second attachment come out of that same 25. So in practice, 18 is the ceiling, not the target."
+  },
+  {
+   "id": "e1",
+   "say": "Here's the question everybody asks next. If 64 characters cost a third, why not use more of them?",
+   "chapter": "Why not more characters?"
+  },
+  {
+   "id": "e2",
+   "say": "With 128 characters, each one could carry 7 bits. Then 7 bytes would fit in 8 characters, only 14% bigger."
+  },
+  {
+   "id": "e3",
+   "say": "The trouble is there aren't 128 safe characters. Printable ones, counting the space, there are only 95. And some of those got mangled by older computers that used a different character set."
+  },
+  {
+   "id": "e4",
+   "say": "But you don't need a power of two. You just need enough combinations. Take 4 bytes at a time: that's about 4.3 billion possibilities."
+  },
+  {
+   "id": "e5",
+   "say": "5 characters from an alphabet of 85 give you over 4.4 billion combinations. Just enough. 84 characters wouldn't be."
+  },
+  {
+   "id": "e6",
+   "say": "That trick is called ASCII 85. 4 bytes become 5 characters, 25% bigger instead of 33. It's hidden inside every PDF and PostScript file."
+  },
+  {
+   "id": "e7",
+   "say": "Go the other way, and it gets worse. Remember our Short asked what happens with only 16 characters? Each one carries 4 bits, so every byte becomes 2 characters. Your 20 megabytes would go out as 40."
+  },
+  {
+   "id": "e8",
+   "say": "And there's a scheme for files that are mostly text already, called quoted-printable. Normal letters pass through, and any odd byte becomes an equals sign and two hex digits."
+  },
+  {
+   "id": "e9",
+   "say": "For an email with a few accents, that's almost free. For a photo, most bytes become 3 characters. It more than doubles the size. That's why your attachments get Base 64."
+  },
+  {
+   "id": "m1",
+   "say": "One more thing people try: zip the file first. For a document, that can help a lot. For a video or a photo, almost nothing happens."
+  },
+  {
+   "id": "m2",
+   "say": "They're already compressed, so to a zip program they look like random bytes. We zipped 20 megabytes of random bytes, and the zip came out slightly bigger than the original. The third still gets added on top."
+  },
+  {
+   "id": "f1",
+   "say": "Once you know Base 64, you'll see it everywhere.",
+   "chapter": "Where else it hides"
+  },
+  {
+   "id": "f2",
+   "say": "Web pages can carry small images inside their own code, as long strings starting with \"data:\" and the word base 64. A 30 kilobyte icon costs about 40 inside the page."
+  },
+  {
+   "id": "f3",
+   "say": "Web addresses have their own problem. Plus and slash already mean something in a link. So there's a variant that swaps them for a minus and an underscore."
+  },
+  {
+   "id": "f4",
+   "say": "Those long login tokens websites hand your browser? Three chunks of Base 64, separated by dots."
+  },
+  {
+   "id": "f5",
+   "say": "Email itself got an upgrade in 1994 that lets servers pass 8-bit text. But line lengths and odd bytes still cause trouble, so most attachments are still sent as Base 64."
+  },
+  {
+   "id": "f6",
+   "say": "So the third is still there. Every attachment you've ever sent paid it."
+  },
+  {
+   "id": "g1",
+   "say": "So here's your plan. Take the limit. Divide by 1.37. That's your real limit.",
+   "chapter": "Your real limit"
+  },
+  {
+   "id": "g2",
+   "say": "25 megabytes means about 18. Anything bigger, send a link instead, and the file never has to be disguised at all."
+  },
+  {
+   "id": "g2b",
+   "say": "And if you're the one running a mail server, do what Microsoft says: set the limit a third higher than the file you want to let through."
+  },
+  {
+   "id": "g3",
+   "say": "20 megabytes. Four thirds bigger, then 78 over 76, and it leaves as 27.4. Five megabytes to spare became two over."
+  },
+  {
+   "id": "g4",
+   "say": "Here's one to try. If email used ASCII 85 instead, 4 bytes to 5 characters, and you ignore line breaks, what's the biggest file that fits through 25 megabytes? Put your answer in the comments. You've heard that number before."
+  }
+ ]
+}
