@@ -1,0 +1,82 @@
+{
+  "slug": "printer-red",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: zero red ink, but your printer prints red (HookText 'No red ink. Prints red.' over four cartridges C M Y K and a printed red apple); rule out: no red, green or blue ink, just cyan, magenta, yellow, black; context: a screen adds light, paper can't make light, only take some away; step 1 white paper bounces back red, green and blue; step 2 each ink is a filter that eats one: cyan eats red, magenta green, yellow blue; re-hook: how do you get red with nothing red in the box?; step 3 magenta removes green, yellow on top removes blue, only red bounces back; step 4 cyan + yellow leaves green; step 5 all three should eat everything, real inks leave a muddy dark, so a fourth ink: black; payoff: your printer never adds red, it takes everything else away; CTA checkable comment: out of yellow, which of red, green, blue can it still print? (blue). Follow-up to rgb-pixel (most-viewed recent Short), whose comment 'I was so confused at the start (because of the primary colors)' asked for this. Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15, hook beat 1.3.",
+  "title": "Your printer has no red ink. So how does it print red?",
+  "description": "A screen makes color by adding red, green and blue light. Paper can't make light, so a printer works backwards: white paper reflects all three, and each ink is a filter that absorbs one. Cyan absorbs red, magenta absorbs green, yellow absorbs blue. Print magenta and yellow on top of each other, and green and blue are both gone: only red comes back. Cyan and yellow leave green, cyan and magenta leave blue. All three together should absorb everything, but real inks leave a muddy dark, which is why printers add black ink (the K in CMYK).\n\nChecked in code (verify.py: the ideal three-band model, a smooth 400-700 nm spectrum with realistic ink and eye curves, and 100,000 random ink shapes, where magenta plus yellow reads as red 99% of the time). Sources: Wikipedia, 'Subtractive color' and 'CMYK color model'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Your printer has cyan, magenta, yellow and black, and still prints red. It never adds red: it takes everything else away.",
+  "tags": [
+    "printer ink",
+    "cmyk",
+    "how printers work",
+    "subtractive color",
+    "color mixing",
+    "rgb",
+    "primary colors",
+    "science",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "chill"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "Cyan is the complement of red and acts as a filter that absorbs red; magenta is the complement of green, yellow of blue (https://en.wikipedia.org/wiki/Subtractive_color, fetched 2026-12-14)",
+    "CMYK is subtractive: inks reduce the light reflected from white paper; pairs of C, M, Y produce red, green and blue; 100% C+M+Y gives a dark but imperfect black, and black ink (K) is added for that, for sharper text, and to save ink (https://en.wikipedia.org/wiki/CMYK_color_model, fetched 2026-12-14)",
+    "Red + green light looks yellow (additive) (https://en.wikipedia.org/wiki/Color_mixing; verify.py)",
+    "Ideal 3-band model: M+Y = red, C+Y = green, C+M = blue, C+M+Y = black; out of yellow only blue is left (verify.py)",
+    "Smooth-spectrum model (Gaussian inks and eye sensors, 400-700 nm): M+Y strongest in red (0.58 vs 0.20/0.15), C+Y in green, C+M in blue; C+M+Y leaves 11-15% (dark, not black) (verify.py)",
+    "100,000 random ink shapes: magenta + yellow reads mostly red in 99.2% (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Zero red ink, but your printer prints red.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "No red, no green, no blue. Just cyan, magenta, yellow and black. And it still prints a red apple."
+    },
+    {
+      "id": "context",
+      "say": "Your screen makes color by adding light. Paper can't make light. It can only take some away."
+    },
+    {
+      "id": "paper",
+      "say": "White paper bounces back all of it: red, green and blue."
+    },
+    {
+      "id": "inks",
+      "say": "Each ink is a filter that eats one. Cyan eats red. Magenta eats green. Yellow eats blue."
+    },
+    {
+      "id": "rehook",
+      "say": "So how do you get red, with nothing red in the box?"
+    },
+    {
+      "id": "red",
+      "say": "Print magenta, and the green is gone. Yellow on top, and the blue is gone too. The only thing left to bounce back is red."
+    },
+    {
+      "id": "green",
+      "say": "Cyan and yellow work the same way. Red and blue get eaten, and green is left."
+    },
+    {
+      "id": "black",
+      "say": "All three together should eat everything. Real inks leave a muddy dark, so printers add black ink too."
+    },
+    {
+      "id": "payoff",
+      "say": "Your printer never adds red. It takes away everything else."
+    },
+    {
+      "id": "cta",
+      "say": "So, your printer runs out of yellow. Red, green or blue: which one can it still print?"
+    }
+  ]
+}

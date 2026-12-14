@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 48.3,
+ "size_mb": 8.2,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 1.0,
+ "heard": "Zero red ink, but your printer prints red. No red, no green, no blue. Just cyan, magenta, yellow, and black. And it still prints a red apple. Your screen makes color by adding light. Paper can't make light. It can only take some away. White paper bounces back all of it. Red, green, and blue. Each ink is a filter that eats one. Cyan eats red. Magenta eats green. Yellow eats blue. So how do you get red with nothing red in the box? Print magenta and the green is gone. Yellow on top and the blue is gone too. The only thing left to bounce back is red. Cyan and yellow work the same way. Red and blue get eaten and green is left. All three together should eat everything. Real inks leave a muddy dark, so printers add black ink too. Your printer never adds red. It takes away everything else. So your printer runs out of yellow. Red, green, or blue, which one can it still print?",
+ "music": "Chill Wave",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.0,
+ "build_seconds": 206,
+ "draft": false
+}
