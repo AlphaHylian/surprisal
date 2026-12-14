@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 55.8,
+ "size_mb": 11.1,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9545454545454546,
+ "heard": "A 5 -foot tree or 7th, the big one needs twice the light. The shop's rule says 100 lights per foot, 500 -700, only 40 % more. Your tree disagrees. Lights don't climb the trunk. They cover the outside of your tree evenly spaced. That outside is a cone, unroll it, and it's a fan. On a 5 -foot tree, 1 meter across, the fan is about 2 .5 square meters. 500 lights give each one a patch, 7 centimeters square. So when the tree grows, how fast does the fan grow? 7 feet is 1 .4 times as tall, same shape, so it's also 1 .4 times as wide. The fan grows both ways. 1 .4 times 1 .4 is 1 .96, almost double. To keep those 7 -centimeter patches, you need 980 lights, not 700. The rule leaves your big tree 29 % short. Lights follow the surface, and surface grows with the square. Double the tree, four times the lights. Subscribe if you've been buying lights by the foot.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.3,
+ "build_seconds": 1030,
+ "draft": false
+}

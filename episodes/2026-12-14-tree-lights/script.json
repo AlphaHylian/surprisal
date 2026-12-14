@@ -1,0 +1,84 @@
+{
+  "slug": "tree-lights",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: a 5-foot tree or a 7-foot one, the big one needs twice the lights (HookText '5 ft vs 7 ft: 2x the lights' over two trees); rule out: the shop rule says 100 lights per foot, 500 then 700, only 40% more; context: lights cover the outside of the tree, evenly spaced; step 1 that outside is a cone, unroll it and it's a fan; step 2 the 5-foot tree's fan is about 2.5 square meters, 500 lights = a patch about 7 cm square each; re-hook: how fast does the fan grow when the tree grows?; step 3 7 ft is 1.4 times as tall, same shape so 1.4 times as wide; step 4 the fan grows both ways, 1.4 x 1.4 = 1.96, almost double; step 5 980 lights to keep the 7 cm patches, not 700, the rule leaves it 29% short; payoff: lights follow the surface, surface grows with the square, double the tree four times the lights; CTA tied subscribe. Experiment: seasonal vs evergreen (this is the seasonal arm: Christmas tree), speed 1.15, hook beat 1.3.",
+  "title": "Why your 7-foot tree needs twice the lights",
+  "description": "The usual rule is 100 mini lights per foot of tree: 500 for a 5-foot tree, 700 for a 7-foot one, 40% more. But lights cover the outside of the tree, and that outside is a cone. A 7-foot tree of the same shape is 1.4 times as tall and 1.4 times as wide, so its surface is 1.4 x 1.4 = 1.96 times as big. To keep the same spacing (on a 5-foot tree 1 m across, 500 lights each get a patch about 7 cm square) it needs about 980 lights, not 700: the per-foot rule leaves it 29% short. Double the height and you need four times the lights.\n\nNumbers checked in code (verify.py: cone surfaces, a 200,000-point simulation of the unrolled cones, and spiral strings of lights at the same spacing on both trees). The rule of thumb: 1000Bulbs, 'How many Christmas lights for Christmas trees'. Real trees vary in shape; the video assumes the bigger tree is the same shape, just scaled up.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "The per-foot rule for Christmas lights falls apart on a tall tree. A 7-foot tree needs almost twice the lights of a 5-foot one, not 40% more.",
+  "tags": [
+    "christmas tree lights",
+    "christmas tree",
+    "how many lights",
+    "christmas decorating",
+    "surface area",
+    "geometry",
+    "square law",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "Rule of thumb: '100 mini lights per vertical foot' for a conservative look (200 for brighter, 50 for LEDs) (https://blog.1000bulbs.com/how-many-christmas-lights-for-christmas-trees/, fetched 2026-12-14); other guides give 67 to 150 per foot, all linear in height",
+    "Rule: 5 ft -> 500, 7 ft -> 700, 40% more (verify.py)",
+    "Cone surface pi r s: 5 ft (152 cm) tall, 100 cm across -> 2.52 m2; 500 lights -> 50 cm2 each, about 7 cm square (verify.py; the tree size is the video's example)",
+    "Same shape scaled by 7/5 = 1.4: surface x 1.96; 980 lights for the same spacing; 700 is 29% short; double height -> x4 (verify.py)",
+    "Monte Carlo of the unrolled cones (200,000 points each): ratio 1.97; spiral strings at a 7 cm gap: 36.1 m vs 70.6 m, ratio 1.96 (verify.py)",
+    "5 ft = 1.5 m, 7 ft = 2.1 m (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "A 5-foot tree, or 7 feet? The big one needs twice the lights.",
+      "speed": 1.4
+    },
+    {
+      "id": "ruleout",
+      "say": "The shop's rule says 100 lights per foot. 500, then 700. Only 40% more. Your tree disagrees.",
+      "caption": "Rule: 100 lights per foot. 500 vs 700"
+    },
+    {
+      "id": "context",
+      "say": "Lights don't climb the trunk. They cover the outside of your tree, evenly spaced."
+    },
+    {
+      "id": "cone",
+      "say": "That outside is a cone. Unroll it, and it's a fan."
+    },
+    {
+      "id": "patch",
+      "say": "On a 5-foot tree, 1 meter across, the fan is about 2.5 square meters. 500 lights give each one a patch 7 centimeters square.",
+      "caption": "2.5 m² ÷ 500 = a 7 cm square each"
+    },
+    {
+      "id": "rehook",
+      "say": "So when the tree grows, how fast does the fan grow?"
+    },
+    {
+      "id": "taller",
+      "say": "7 feet is 1.4 times as tall. Same shape, so it's also 1.4 times as wide."
+    },
+    {
+      "id": "square",
+      "say": "The fan grows both ways. 1.4 times 1.4 is 1.96. Almost double.",
+      "caption": "1.4 × 1.4 = 1.96"
+    },
+    {
+      "id": "need",
+      "say": "To keep those 7 centimeter patches, you need 980 lights, not 700. The rule leaves your big tree 29% short."
+    },
+    {
+      "id": "payoff",
+      "say": "Lights follow the surface, and surface grows with the square. Double the tree, four times the lights."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you've been buying lights by the foot."
+    }
+  ]
+}

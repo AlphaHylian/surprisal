@@ -185,3 +185,5 @@ date,call,ok
 2026-12-13,upload download-bits (T4t0GGtuGos; publishAt 10:00Z ok),yes
 2026-12-13,upload email-long (failed: invalid description, '>' characters),no
 2026-12-13,upload email-long (-jvFe5Q4ce4; publishAt 18:00Z ok; retry after removing '>' from description),yes
+2026-12-14,comments,yes
+2026-12-14,upload tree-lights (IILiF2BPTWw; publishAt 10:00Z ok),yes
