@@ -191,3 +191,4 @@ date,call,ok
 2026-12-15,per-video totals (filtered 28 ids from 1 Dec),yes
 2026-12-15,upload drop-rate (Gi9NhJlinqg; publishAt 10:00Z ok),yes
 2026-12-15,upload cracker-ring (failed: 429 Too Many Requests),no
+2026-12-15,upload cracker-ring retry (failed: 429 Too Many Requests),no
