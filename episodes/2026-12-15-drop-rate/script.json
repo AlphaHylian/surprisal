@@ -1,0 +1,34 @@
+{
+  "slug": "drop-rate",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: a 1% drop, 100 tries, and over a third of players get nothing (HookText '1% drop, 100 tries: 37% get nothing' over a 10x10 grid of players, 63 mint, 37 coral); rule out: 1 in 100 sounds like a promise (100 tries, one drop), it isn't, every try starts from scratch; context: flip it around, count the chance you miss; step 1 one try, you miss 99 in 100; step 2 two tries, miss both, 99% of 99% = 98% still empty; step 3 multiply 99% by itself 100 times: 37%, more than a third of players; re-hook: how many tries until you can stop worrying?; step 4 half the players by try 69, 9 in 10 sure at 230, 1 in 100 still grinding at 459; step 5 the average still comes out at 100 because 1 in 20 are stuck past 300; payoff: 1% doesn't mean 100 tries, it means a 63% chance at 100, the game never remembers your bad luck; CTA checkable comment: 1-in-20 drop, how many tries to be 9 in 10 sure? (45). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15, hook beat 1.3.",
+  "title": "A 1% drop rate doesn't mean 100 tries",
+  "description": "A 1-in-100 drop sounds like a promise: 100 tries, one drop. It isn't, because every try starts from scratch. The chance you miss 100 times in a row is 0.99 multiplied by itself 100 times, which is 37%, so more than a third of players still have nothing after 100 tries. Half of players have it by try 69, you need 230 tries to be 90% sure, and 1 player in 100 is still empty-handed at try 459. The average is still exactly 100, because about 1 in 20 players are stuck past 300.\n\nChecked in code (verify.py: exact geometric-distribution numbers plus 200,000 simulated players). Source: Wikipedia, 'Geometric distribution'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "A 1% drop rate, 100 tries, and over a third of players still have nothing. Here's how to work out your real odds.",
+  "tags": ["drop rate", "loot drop", "1 percent chance", "gaming odds", "probability", "geometric distribution", "rng", "math", "maths", "statistics"],
+  "music_moods": ["upbeat"],
+  "speed": 1.15,
+  "facts_checked": [
+    "Independent tries with success chance p follow the geometric distribution: P(no success in n tries) = (1-p)^n, mean number of tries 1/p (https://en.wikipedia.org/wiki/Geometric_distribution, fetched 2026-12-15)",
+    "p = 1/100: miss one try 99%, two tries 98%, 100 tries 36.6% (so 63% have it) (verify.py)",
+    "Half the players by try 69, 90% by 230, 99% by 459; mean 100; past 300 tries: 4.9%, about 1 in 20 (verify.py)",
+    "200,000 simulated players: 36.5% empty after 100, median 69, 90th percentile 230, mean 99.9 (verify.py)",
+    "CTA: 1-in-20 drop, 90% sure needs 45 tries (1 - 0.95^45 = 90.1%; 44 gives 89.5%) (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "Your 1% drop: 100 tries, and over a third of players get nothing.", "speed": 1.3},
+    {"id": "ruleout", "say": "One in 100 sounds like a promise. Try 100 times, get it once. It's not a promise. Every try starts from scratch."},
+    {"id": "context", "say": "So here's how to find your real odds. Flip it around, and count the chance you miss."},
+    {"id": "one", "say": "One try: you miss 99 times in 100."},
+    {"id": "two", "say": "Two tries: you have to miss both. 99% of 99% leaves 98% still empty-handed."},
+    {"id": "hundred", "say": "Keep going. Multiply 99% by itself 100 times, and you land on 37%. More than a third of players, still with nothing."},
+    {"id": "rehook", "say": "So how many tries until you can stop worrying?"},
+    {"id": "marks", "say": "Half of all players have it by try 69. To be nine in 10 sure, you need 230. And one player in 100 is still grinding at 459."},
+    {"id": "average", "say": "The average still comes out at 100, because one player in 20 is stuck past 300."},
+    {"id": "payoff", "say": "A 1% drop doesn't mean 100 tries. It means a 63% chance at 100. The game never remembers your bad luck."},
+    {"id": "cta", "say": "So, a one in 20 drop. How many tries to be nine in 10 sure you get it?"}
+  ]
+}

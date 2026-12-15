@@ -1,0 +1,82 @@
+{
+  "slug": "cracker-ring",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: six people, six crackers, pull in a ring or in pairs? pairs give everyone a prize 4 times as often (HookText 'Ring vs pairs: 4x the prizes for all' over a table of six with crackers in a ring); rule out: feels like it can't matter, six crackers, six prizes either way; context: each cracker has one winner, a coin flip; for everyone to get one, all six must win exactly one; step 1 ring: you pull with both neighbours, each cracker goes left or right, 2 to the 6 = 64 ways; step 2 only 2 give one each (every left hand wins, or every right hand), 1 in 32; re-hook: so in a ring someone goes without 31 times in 32, can seating fix it?; step 3 pairs: three pairs, two crackers each, a pair is fine when it splits one-one, half the time; step 4 a half x a half x a half = 1 in 8, four times the ring; step 5 and no other way of pulling six crackers beats 1 in 8 (all 38,760 checked); payoff: same crackers, same table, pairs give bad luck fewer ways to go wrong; CTA tied subscribe: if you've been the one without a hat. Experiment: seasonal vs evergreen (this is the seasonal arm: Christmas crackers), speed 1.15, hook beat 1.4.",
+  "title": "Pull Christmas crackers in pairs, not in a ring",
+  "description": "Six people, six crackers. Each cracker has one winner, so for everyone to end up with a prize, all six have to win exactly one. In a ring, where you pull with both neighbours, the six crackers can land 2 to the 6 = 64 ways, and only 2 of them give everyone one prize: 1 chance in 32. Sit in three pairs instead, each pair pulling two crackers, and each pair just needs a one-one split (a half), so everyone gets a prize 1 time in 8: four times as often. No other way of pulling six crackers does better.\n\nChecked in code (verify.py: every outcome counted, all 38,760 ways to pull six crackers among six people compared, 200,000 simulated dinners). Source: Wikipedia, 'Christmas cracker'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Six people, six crackers: in a ring, someone goes without 31 times in 32. Pull in pairs and everyone gets a prize four times as often.",
+  "tags": [
+    "christmas crackers",
+    "christmas dinner",
+    "christmas",
+    "probability",
+    "coin flip",
+    "counting",
+    "math",
+    "maths",
+    "puzzle"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "A cracker is pulled apart by two people and splits unevenly, leaving one person with the central chamber and prize; in one version the person with the larger end keeps the contents (https://en.wikipedia.org/wiki/Christmas_cracker, fetched 2026-12-15)",
+    "Model assumption: each cracker is a 50/50 coin flip between its two pullers (said as 'a coin flip')",
+    "Ring of 6: 64 outcomes, 2 give everyone exactly one prize: 1/32; someone goes without 31/32 (97%) (verify.py)",
+    "Three pairs, two crackers each: each pair 1/2, all three 1/8 = 4 x the ring (verify.py)",
+    "Best of all 38,760 multisets of 6 pulls among 6 people: 1/8 (verify.py)",
+    "Expected people without a prize: 1.5 in both layouts (verify.py; not said)",
+    "Simulation, 200,000 dinners: ring 3.15%, pairs 12.55% (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Crackers in a ring, or in pairs? Pairs are 4 times fairer.",
+      "speed": 1.4
+    },
+    {
+      "id": "ruleout",
+      "say": "Feels like it can't matter. Six people, six crackers, six prizes either way."
+    },
+    {
+      "id": "context",
+      "say": "But each cracker has one winner, and it's a coin flip. For all six of you to get one, every person has to win exactly one."
+    },
+    {
+      "id": "ring",
+      "say": "In a ring, you pull with both neighbours. Each cracker can go left or right. That's two to the sixth: 64 ways the table can land."
+    },
+    {
+      "id": "ringtwo",
+      "say": "Only 2 of them give one prize each: every left hand wins, or every right hand wins. 2 in 64. One in 32."
+    },
+    {
+      "id": "rehook",
+      "say": "So in a ring, somebody goes without 31 times in 32. Can seating fix that?"
+    },
+    {
+      "id": "pairs",
+      "say": "Sit in three pairs, and each pair pulls two crackers. A pair is fine when it splits one each. That's half the time."
+    },
+    {
+      "id": "pairstwo",
+      "say": "All three pairs: a half, times a half, times a half. One in 8. Four times the ring."
+    },
+    {
+      "id": "best",
+      "say": "And no other way of pulling six crackers does better. We checked every one."
+    },
+    {
+      "id": "payoff",
+      "say": "Same crackers, same table. Pairs just give bad luck fewer ways to go wrong."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you've ever been the one without a hat."
+    }
+  ]
+}
