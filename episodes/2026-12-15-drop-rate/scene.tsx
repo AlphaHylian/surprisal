@@ -59,8 +59,7 @@ const ContextBody: React.FC = () => {
   return (
     <>
       <Headline>Count the misses</Headline>
-      <At x={CX} y={620}><Appear at={0.1} from="pop"><Text size={120} color={C.mint}>hit: 1%</Text></Appear></At>
-      <At x={CX} y={620}><Appear at={tFlip - 0.1} from="fade"><div style={{ width: 600, height: 170, background: C.bg }} /></Appear></At>
+      <At x={CX} y={620}><Appear at={0.1} out={tFlip - 0.1} from="pop"><Text size={120} color={C.mint}>hit: 1%</Text></Appear></At>
       <At x={CX} y={620}><Appear at={tFlip} from="drop"><Text size={120} color={C.coral}>miss: 99%</Text></Appear></At>
       <At x={CX} y={900}><Appear at={0.3} from="up"><Icon name="Repeat" size={150} color={C.ink} /></Appear></At>
       <Sfx name="pack/swoosh-clean" at={tFlip} volume={0.35} />
