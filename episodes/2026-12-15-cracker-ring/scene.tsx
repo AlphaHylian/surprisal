@@ -12,7 +12,7 @@ const RED = "#E5484D", GOLD = "#F2C14E";
 const ringSeats = (cx = CX, cy = 700, r = 290): P[] =>
   Array.from({ length: 6 }, (_, i) => [cx + r * Math.sin((i * Math.PI) / 3), cy - r * Math.cos((i * Math.PI) / 3)]);
 const RING_EDGES: [number, number][] = Array.from({ length: 6 }, (_, i) => [i, (i + 1) % 6]);
-const pairSeats = (y = 700): P[] => [[120, y], [330, y], [435, y], [645, y], [750, y], [960, y]];
+const pairSeats = (y = 450): P[] => [[290, y], [790, y], [290, y + 240], [790, y + 240], [290, y + 480], [790, y + 480]];
 const PAIR_EDGES: [number, number][] = [[0, 1], [0, 1], [2, 3], [2, 3], [4, 5], [4, 5]];
 
 /** People and crackers. `win[i]` = which end of cracker i wins (0 = first person, 1 = second, undefined = not pulled yet).
@@ -68,7 +68,7 @@ const Table: React.FC<{ seats: P[]; edges: [number, number][]; win?: (0 | 1 | un
 // ---------------------------------------------------------------- hook
 const HookBody: React.FC = () => {
   const at = useAt();
-  const t4 = at.word("4", 1, 2.0);
+  const t4 = at.word("4", 1, 1.9);
   return (
     <>
       <Riser to={t4} volume={0.45} />
@@ -87,8 +87,8 @@ const RuleoutBody: React.FC = () => {
   return (
     <>
       <Headline>Can it even matter?</Headline>
-      {([["6 people", tP, 560, "🧑"], ["6 crackers", tC, 760, "🎉"], ["6 prizes", tPr, 960, "👑"]] as [string, number, number, string][]).map(([s, tt, y, e]) => (
-        <At key={s} x={CX} y={y}><Appear at={tt - 0.2} from="left">
+      {([["6 people", Math.min(0.1, tP), 560, "🧑"], ["6 crackers", Math.min(0.6, tC), 760, "🎉"], ["6 prizes", Math.min(1.1, tPr), 960, "👑"]] as [string, number, number, string][]).map(([s, tt, y, e]) => (
+        <At key={s} x={CX} y={y}><Appear at={tt} from="left">
           <div style={{ display: "flex", alignItems: "center", gap: 30 }}><Emoji char={e} size={110} /><Text size={80}>{s}</Text></div>
         </Appear></At>
       ))}
@@ -182,9 +182,9 @@ const PairsBody: React.FC = () => {
   return (
     <>
       <Headline>Three pairs, two crackers each</Headline>
-      <Appear at={0.1} from="fade"><Table seats={pairSeats()} edges={PAIR_EDGES} win={win} show={tween(t, tEach - 0.6, tEach + 0.2, 0, 1)} table={false} face={90} /></Appear>
-      <At x={225} y={880}><Appear at={tEach - 0.2} from="pop"><Text size={50} color={C.mint}>1 each ✓</Text></Appear></At>
-      <At x={CX} y={1080}><Appear at={tHalf - 0.3} from="up"><Chip color={C.mint} size={60}>half the time</Chip></Appear></At>
+      <Appear at={0.1} from="fade"><Table seats={pairSeats()} edges={PAIR_EDGES} win={win} show={tween(t, tEach - 0.6, tEach + 0.2, 0, 1)} table={false} face={100} /></Appear>
+      <At x={CX} y={565}><Appear at={tEach - 0.2} from="pop"><Text size={46} color={C.mint}>1 each ✓</Text></Appear></At>
+      <At x={CX} y={1110}><Appear at={tHalf - 0.3} from="up"><Chip color={C.mint} size={56}>half the time</Chip></Appear></At>
       <Sfx name="pack/whoosh-fast" at={tTwo - 0.2} volume={0.25} />
     </>
   );
@@ -198,9 +198,9 @@ const PairsTwoBody: React.FC = () => {
   return (
     <>
       <Headline>½ × ½ × ½</Headline>
-      <Table seats={pairSeats(620)} edges={PAIR_EDGES} win={[0, 1, 1, 0, 0, 1]} show={show} table={false} face={90} />
-      <At x={CX} y={880}><Appear at={t8 - 0.3} from="slam"><Chip color={C.amber} size={72}>1 in 8</Chip></Appear></At>
-      <At x={CX} y={1070}><Appear at={tFour - 0.3} from="up"><Text size={60} color={C.ink}>ring: 1 in 32 → <span style={{ color: C.amber }}>4x</span></Text></Appear></At>
+      <Table seats={pairSeats(420)} edges={PAIR_EDGES} win={[0, 1, 1, 0, 0, 1]} show={show} table={false} face={96} />
+      <At x={CX} y={1020}><Appear at={t8 - 0.3} from="slam"><Chip color={C.amber} size={64}>1 in 8</Chip></Appear></At>
+      <At x={CX} y={1120}><Appear at={tFour - 0.3} from="up"><Text size={54} color={C.ink}>ring: 1 in 32 → <span style={{ color: C.amber }}>4x</span></Text></Appear></At>
       <Sfx name="pack/correct" at={t8} volume={0.3} />
     </>
   );
@@ -244,7 +244,7 @@ const CtaBody: React.FC = () => {
   const tHat = at.word("hat", 1, 2.0);
   return (
     <>
-      <At x={CX} y={680}><Shake at={tHat}><Emoji char="😞" size={260} /></Shake></At>
+      <Shake at={tHat}><At x={CX} y={680}><Emoji char="😞" size={260} /></At></Shake>
       <At x={CX} y={980}><Appear at={tHat - 0.3} from="up"><Text size={56} color={C.muted}>no hat this year</Text></Appear></At>
     </>
   );

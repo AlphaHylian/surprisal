@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 55.7,
+ "size_mb": 3.5,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9547738693467337,
+ "heard": "Cracker is in a ring or one is four times fairer. Feels like it can't matter. Six people, six crackers, six prizes either way. But each cracker has one winner and it's a coin flip. For all six of you to get one, every person has to win exactly one. In a ring you pull with both neighbors. Each cracker can go left or right. That's two to the six, 64 ways the table can land. Only two of them give one prize each. Every left hand wins or every right hand wins. Two and 64, one and 32. So in a ring somebody goes without 31 times and 32. Can seating fix that? Sit in three pairs and each pair pulls two crackers. A pair is fine when it splits one each. That's half the time. All three pairs, a half times a half times a half. One in eight, four times the ring. And no other way of pulling six crackers does better. We check them all. Same crackers, same table. Pairs just give bad luck fewer ways to go wrong. Subscribe if you've ever been the one without a hat.",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.3,
+ "build_seconds": 237,
+ "draft": true
+}
