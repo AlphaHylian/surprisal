@@ -160,7 +160,7 @@ const RingTwoBody: React.FC = () => {
 // ---------------------------------------------------------------- re-hook
 const RehookBody: React.FC = () => {
   const at = useAt();
-  const t31 = at.word("31", 1, 1.6), tSeat = at.word("seating", 1, 3.4);
+  const t31 = at.word("31", 1, 1.6), tSeat = at.word("seating", 1, 3.6);
   const win: (0 | 1)[] = [0, 0, 1, 0, 1, 1];
   return (
     <>
