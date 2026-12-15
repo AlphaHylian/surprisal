@@ -25,7 +25,7 @@ const Players: React.FC<{ tries: number; cell?: number; dim?: boolean }> = ({ tr
 // ---------------------------------------------------------------- hook
 const HookBody: React.FC = () => {
   const at = useAt();
-  const tNothing = at.word("nothing", 1, 2.2);
+  const tNothing = at.word("nothing", 1, 2.4);
   return (
     <>
       <Riser to={tNothing} volume={0.45} />
@@ -40,13 +40,13 @@ const HookBody: React.FC = () => {
 // ---------------------------------------------------------------- rule out
 const RuleoutBody: React.FC = () => {
   const at = useAt();
-  const tPromise = at.word("promise", 1, 1.2), tNot = at.word("not", 1, 3.6), tScratch = at.word("scratch", 1, 5.6);
+  const tPromise = at.word("drop", 1, 1.8), tNot = at.word("isnt", 1, 2.6), tScratch = at.word("scratch", 1, 4.4);
   return (
     <>
       <Headline>1 in 100 = 1 in 100 tries?</Headline>
-      <At x={CX} y={560}><Appear at={tPromise - 0.4} from="pop"><Chip color={C.mint} size={60}>100 tries → 1 drop</Chip></Appear></At>
+      <At x={CX} y={560}><Appear at={0.1} from="pop"><Chip color={C.mint} size={60}>100 tries → 1 drop</Chip></Appear></At>
       <At x={CX} y={560}><Appear at={tNot - 0.1} from="slam"><div style={{ width: 640, height: 10, background: C.coral, transform: "rotate(-8deg)", borderRadius: 5 }} /></Appear></At>
-      <At x={CX} y={860}><Appear at={tScratch - 1.2} from="up"><Icon name="RotateCcw" size={190} color={C.amber} glow /></Appear></At>
+      <At x={CX} y={860}><Appear at={tNot + 0.2} from="up"><Icon name="RotateCcw" size={190} color={C.amber} glow /></Appear></At>
       <At x={CX} y={1080}><Appear at={tScratch - 0.6} from="up"><Text size={54} color={C.ink}>every try starts fresh</Text></Appear></At>
     </>
   );
@@ -55,14 +55,14 @@ const RuleoutBody: React.FC = () => {
 // ---------------------------------------------------------------- count the misses
 const ContextBody: React.FC = () => {
   const at = useAt();
-  const tFlip = at.word("Flip", 1, 2.4), tMiss = at.word("miss", 1, 4.4);
+  const tFlip = at.word("miss", 1, 1.0), tMiss = at.word("instead", 1, 1.6);
   return (
     <>
       <Headline>Count the misses</Headline>
       <At x={CX} y={620}><Appear at={0.1} from="pop"><Text size={120} color={C.mint}>hit: 1%</Text></Appear></At>
       <At x={CX} y={620}><Appear at={tFlip - 0.1} from="fade"><div style={{ width: 600, height: 170, background: C.bg }} /></Appear></At>
       <At x={CX} y={620}><Appear at={tFlip} from="drop"><Text size={120} color={C.coral}>miss: 99%</Text></Appear></At>
-      <At x={CX} y={900}><Appear at={tMiss - 0.3} from="up"><Icon name="Repeat" size={150} color={C.ink} /></Appear></At>
+      <At x={CX} y={900}><Appear at={0.3} from="up"><Icon name="Repeat" size={150} color={C.ink} /></Appear></At>
       <Sfx name="pack/swoosh-clean" at={tFlip} volume={0.35} />
     </>
   );
@@ -93,8 +93,8 @@ const TwoBody: React.FC = () => {
   return (
     <>
       <Headline>Try 2</Headline>
-      <At x={CX} y={520}><Appear at={tBoth - 0.3} from="pop"><Text size={64} color={C.ink}>miss <span style={{ color: C.coral }}>and</span> miss</Text></Appear></At>
-      <At x={CX} y={720}><Appear at={tOf - 0.8} from="left"><Text size={90} color={C.ink} font={F.mono}>99% × 99%</Text></Appear></At>
+      <At x={CX} y={520}><Appear at={0.1} from="pop"><Text size={64} color={C.ink}>miss <span style={{ color: C.coral }}>and</span> miss</Text></Appear></At>
+      <At x={CX} y={720}><Appear at={Math.min(tOf - 0.8, tBoth)} from="left"><Text size={90} color={C.ink} font={F.mono}>99% × 99%</Text></Appear></At>
       <At x={CX} y={930}><Appear at={t98 - 0.4} from="up"><Counter from={99} to={98} t0={t98 - 0.3} t1={t98 + 0.3} suffix="%" size={170} color={C.coral} /></Appear></At>
       <At x={CX} y={1090}><Appear at={t98} from="fade"><Text size={46} color={C.muted}>still empty-handed</Text></Appear></At>
     </>
@@ -109,7 +109,7 @@ const HundredBody: React.FC = () => {
   const tries = Math.round(tween(t, tMul, t37, 2, 100));
   return (
     <>
-      <Headline>Try {tries}</Headline>
+      {t < tThird - 0.3 ? <Headline>Try {tries}</Headline> : <Headline color={C.coral} at={tThird - 0.3}>Over 1 in 3 still empty</Headline>}
       <Camera keys={[[0, { zoom: 1 }], [t37, { zoom: 1 }], [t37 + 0.6, { zoom: 1.06, x: 540, y: 700 }], [at.dur, { zoom: 1.08, x: 540, y: 700 }]]}>
         <At x={CX} y={660}><Players tries={tries} cell={52} /></At>
       </Camera>
@@ -119,7 +119,6 @@ const HundredBody: React.FC = () => {
           <Counter from={98} to={37} t0={tMul} t1={t37} suffix="%" size={110} color={t > t37 - 0.1 ? C.amber : C.coral} />
         </div>
       </At>
-      <At x={CX} y={400}><Appear at={tThird - 0.4} from="slam"><Chip color={C.coral} text={C.ink} size={52}>more than 1 in 3</Chip></Appear></At>
       <Sfx name="pack/ding" at={t37} volume={0.3} />
     </>
   );
@@ -149,7 +148,7 @@ const MarksBody: React.FC = () => {
   return (
     <>
       <Headline>How many tries?</Headline>
-      <At x={CX} y={560}><Players tries={tries} cell={44} /></At>
+      <At x={CX} y={600}><Players tries={tries} cell={44} /></At>
       {rows.map(([a, b, tt, col], i) => (
         <At key={a} x={CX} y={900 + i * 95}><Appear at={tt - 0.3} from="left">
           <div style={{ display: "flex", gap: 30, alignItems: "baseline" }}>
@@ -197,7 +196,7 @@ const AverageBody: React.FC = () => {
 // ---------------------------------------------------------------- payoff
 const PayoffBody: React.FC = () => {
   const at = useAt();
-  const t63 = at.word("63%", 1, 2.6), tRemember = at.word("remembers", 1, 4.6);
+  const t63 = at.word("63%", 1, 2.6), tRemember = at.word("remembers", 1, 5.0);
   return (
     <>
       <Headline color={C.amber}>1% ≠ 100 tries</Headline>
