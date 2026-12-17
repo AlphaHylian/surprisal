@@ -1,0 +1,89 @@
+{
+  "slug": "reply-storm",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: one reply-all to 1,000 people can turn into a million emails (HookText '1,000 people: 1,000,000 emails' over a grid of inboxes); rule out: nobody spams, nobody sends more than one; context: a reply-all lands in every inbox on the list; step 1 your email = 1,000 copies; step 2 'please remove me' = another 1,000; step 3 ten people reply all to say stop = 10,000 more; re-hook: how big can one thread get?; step 4 every inbox is someone who might reply, everyone once = 1,000 x 1,000 = a million; step 5 double the list, 4x the storm; real case: NHS 2016, 840,000 staff, about 186 million emails from only about 220 reply-alls; fix: Microsoft cuts off reply all after 10 replies to 5,000+ people in an hour; payoff: nobody sent a million emails, everyone sent one to everyone; CTA checkable comment: 10,000 people, half reply once, how many emails? (50 million). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15.",
+  "title": "How one reply-all turns into a million emails",
+  "description": "A reply-all to a list lands in every inbox on it, so a 1,000-person thread costs 1,000 copies per reply. If everyone replies once, that's 1,000 x 1,000 = a million emails: the storm grows with the square of the list, so double the list and it gets four times bigger. In 2016 a test email to at least 840,000 NHS staff set off an estimated 186 million emails, which takes only about 220 reply-alls. Microsoft's Exchange Online now blocks reply-all on a thread once 10 reply-alls go to more than 5,000 people within an hour.\n\nChecked in code (verify.py: copy counts, the NHS and Bedlam DL3 numbers, and a simulated storm). Sources: Wikipedia, 'Email storm'; Microsoft Exchange Team blog, 'Reply All Storm Protection in Exchange Online'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "One reply-all to 1,000 people can turn into a million emails. Here's the math of how an email storm feeds itself.",
+  "tags": [
+    "reply all",
+    "email storm",
+    "reply all storm",
+    "email",
+    "office",
+    "outlook",
+    "math",
+    "maths",
+    "computer science",
+    "exponential growth"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "An email storm is a flood of reply-all messages to a large list; NHS, 14 Nov 2016: at least 840,000 of 1.2 million staff got a test email, an estimated 186 million emails were generated; Microsoft 'Bedlam DL3' 1997: about 13,000 addresses, an estimated 15 million emails (https://en.wikipedia.org/wiki/Email_storm, fetched 2026-12-17)",
+    "Exchange Online Reply-All Storm Protection: triggers at 10 reply-alls to over 5,000 recipients within 60 minutes, then blocks further reply-alls on the thread for 4 hours (https://techcommunity.microsoft.com/blog/exchange/reply-all-storm-protection-in-exchange-online/1369811, via search 2026-12-17)",
+    "1,000 recipients: one message = 1,000 copies, 10 reply-alls = 10,000, everyone once = 1,000,000; 2x list = 4x, 10x list = 100x (verify.py)",
+    "NHS: (186,000,000 - 840,000) / 840,000 = about 220 reply-alls, about 1 recipient in 4,000 (verify.py)",
+    "CTA: 10,000 people, 5,000 reply once: 5,000 x 10,000 = 50 million copies (plus the first 10,000) (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "One reply-all to 1,000 people can turn into a million emails.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Nobody spams. Nobody sends more than one. That's the trap."
+    },
+    {
+      "id": "context",
+      "say": "A reply-all lands in every inbox on the list."
+    },
+    {
+      "id": "one",
+      "say": "Your email goes to 1,000 people. That's 1,000 copies."
+    },
+    {
+      "id": "remove",
+      "say": "Someone hits reply all: please remove me. Another 1,000."
+    },
+    {
+      "id": "stop",
+      "say": "Ten people reply all to say stop replying all. 10,000 more."
+    },
+    {
+      "id": "rehook",
+      "say": "So how big can one thread get?"
+    },
+    {
+      "id": "square",
+      "say": "Every reply hits 1,000 inboxes, and every inbox is someone who might reply. If each person replies once, that's 1,000 times 1,000. A million emails."
+    },
+    {
+      "id": "grow",
+      "say": "Double the list, and the storm gets four times bigger."
+    },
+    {
+      "id": "nhs",
+      "say": "In 2016, a test email went to 840,000 health service staff. About 186 million emails followed. That takes only about 220 replies."
+    },
+    {
+      "id": "fix",
+      "say": "So Microsoft's work email now blocks reply all once 10 replies hit a list of 5,000 people within an hour."
+    },
+    {
+      "id": "payoff",
+      "say": "Nobody sent a million emails. Everyone sent one, to everyone."
+    },
+    {
+      "id": "cta",
+      "say": "So: 10,000 people, and half of them reply once. How many emails?"
+    }
+  ]
+}

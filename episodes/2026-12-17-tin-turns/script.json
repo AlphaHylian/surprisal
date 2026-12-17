@@ -1,0 +1,82 @@
+{
+  "slug": "tin-turns",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: share a tin of Christmas chocolates by taking turns or A, B, B, A? one always hands the first kid the win (HookText 'Take turns vs ABBA' over a tin of 8 chocolates); rule out: taking turns feels like the fairest thing there is; context: two kids, 8 chocolates, both agree which are best, best 8 points, worst 1; step 1 take turns: A 8+6+4+2 = 20, B 7+5+3+1 = 16, A wins every round; step 2 let B pick twice: ABBA ABBA = 18 each; re-hook: not if you really want the best one, make it 64, 49...; step 3 ABBA ABBA with squared values: 106 vs 98; step 4 flip the second half: ABBA BAAB = 102 each; step 5 rule: copy the order and swap the letters (A, AB, ABBA, ABBABAAB, the Thue-Morse sequence), each copy cancels one more layer; real: tennis tiebreak serves, penalty shootout trials; payoff: taking turns isn't fair, taking turns at taking turns is much closer; CTA tied subscribe. Experiment: seasonal vs evergreen (this is the seasonal arm: a tin of Christmas chocolates), speed 1.15.",
+  "title": "Taking turns isn't fair. Here's the order that is",
+  "description": "Two kids share a tin of 8 chocolates and agree which are best. Take turns and the first picker wins every round: with the best worth 8 points down to 1, that's 20 to 16. Letting the second kid pick twice (A, B, B, A, A, B, B, A) ties it at 18 each, but if the best chocolate counts for much more (64, 49, 36...), A is ahead again, 106 to 98. Flip the second half (A, B, B, A, B, A, A, B) and it ties at 102 each. The rule, copy the order and swap the letters, is the Thue-Morse sequence; tennis tiebreaks serve in this A, B, B, A pattern, and football has trialled it for penalty shootouts. Across 200,000 random tins, taking turns gives the first picker an average edge of 21% of the tin; the copy-and-swap order cuts it under 8%.\n\nChecked in code (verify.py: every split, plus 200,000 random tins). Source: Wikipedia, 'Thue-Morse sequence'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Taking turns from a tin of chocolates hands the first picker the win every time. Here's the picking order that cancels it out.",
+  "tags": [
+    "fair sharing",
+    "taking turns",
+    "christmas chocolates",
+    "thue morse sequence",
+    "fair division",
+    "abba",
+    "math",
+    "maths",
+    "game theory",
+    "christmas"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "The Thue-Morse sequence is called the fair share sequence: balanced alternation (Brams and Taylor) for splitting items; an ABBA serving pattern improves the fairness of tennis tie-breaks; Palacios-Huerta found the first kicker wins more under ABAB than ABBA, and ABBA is in trials for penalty shootouts; Thue-Morse splits solve the Prouhet-Tarry-Escott problem (equal power sums) (https://en.wikipedia.org/wiki/Thue%E2%80%93Morse_sequence, fetched 2026-12-17)",
+    "8 chocolates worth 8..1: take turns A 8+6+4+2 = 20, B 16; ABBAABBA 18-18; worth 64..1 (squares): ABBAABBA 106-98, take turns 120-84, ABBABAAB 102-102 (verify.py)",
+    "Copy and swap: A, AB, ABBA, ABBABAAB; 16 chocolates with cubed values also tie (verify.py)",
+    "200,000 random tins (exponential values, same ranking): take turns, first picker ahead in 100% of tins, average edge 21.0% of the tin; ABBAABBA 9.1%; ABBABAAB 7.7% (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Take turns, or A, B, B, A? One always hands the first kid the win.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Taking turns feels like the fairest thing there is. It isn't."
+    },
+    {
+      "id": "context",
+      "say": "Two kids, one tin, eight chocolates. They agree which are best: the best is worth 8 points, the worst 1."
+    },
+    {
+      "id": "turns",
+      "say": "Take turns. Kid A gets 8, 6, 4 and 2. That's 20. Kid B gets 7, 5, 3 and 1. Just 16. Going first wins every single round."
+    },
+    {
+      "id": "abba",
+      "say": "So let B pick twice in a row. A, B, B, A, then again. Now it's 18 each."
+    },
+    {
+      "id": "rehook",
+      "say": "Fixed? Not if you really want the best one. Make it worth 64, the next 49, and so on."
+    },
+    {
+      "id": "abbasq",
+      "say": "Now A gets 106 and B gets 98. A is ahead again."
+    },
+    {
+      "id": "mirror",
+      "say": "So flip the second half too. A, B, B, A, then B, A, A, B. 102 each. Tied."
+    },
+    {
+      "id": "rule",
+      "say": "The rule: copy the order, and swap the letters. Every copy cancels one more layer of first-pick advantage."
+    },
+    {
+      "id": "real",
+      "say": "Tennis tiebreaks serve in this order, and football has trialled it for penalty shootouts."
+    },
+    {
+      "id": "payoff",
+      "say": "Taking turns isn't fair. Taking turns at taking turns is much closer."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you were always the one picking second."
+    }
+  ],
+  "music": "wallpaper.mp3"
+}
