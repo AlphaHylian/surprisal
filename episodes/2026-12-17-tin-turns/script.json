@@ -43,7 +43,7 @@
     },
     {
       "id": "turns",
-      "say": "Take turns. Kid A gets 8, 6, 4 and 2. That's 20. Kid B gets 7, 5, 3 and 1. Just 16. Going first wins every single round."
+      "say": "Take turns. A gets 8, 6, 4 and 2. That's 20. B gets 7, 5, 3 and 1. Just 16. Going first wins every single round."
     },
     {
       "id": "abba",
@@ -59,7 +59,7 @@
     },
     {
       "id": "mirror",
-      "say": "So flip the second half too. A, B, B, A, then B, A, A, B. 102 each. Tied."
+      "say": "So flip the second half too, and let B start it. 102 each. Tied."
     },
     {
       "id": "rule",

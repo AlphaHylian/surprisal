@@ -43,7 +43,7 @@ const Board: React.FC<{ order: string; vals: number[]; times: number[]; y?: numb
 };
 
 /** A and B totals. */
-const Totals: React.FC<{ a: number; b: number; at: number; y?: number; tie?: boolean }> = ({ a, b, at, y = 900, tie }) => (
+const Totals: React.FC<{ a: number; b: number; at: number; atB?: number; y?: number; tie?: boolean }> = ({ a, b, at, atB, y = 900, tie }) => (
   <>
     <At x={300} y={y}><Appear at={at} from="up">
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
@@ -51,10 +51,10 @@ const Totals: React.FC<{ a: number; b: number; at: number; y?: number; tie?: boo
         <Counter from={0} to={a} t0={at} t1={at + 0.5} size={130} color={tie ? C.amber : a > b ? C.coral : C.mint} />
       </div>
     </Appear></At>
-    <At x={780} y={y}><Appear at={at} from="up">
+    <At x={780} y={y}><Appear at={atB ?? at} from="up">
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
         <Text size={50} color={C.ink}>Kid B</Text>
-        <Counter from={0} to={b} t0={at} t1={at + 0.5} size={130} color={tie ? C.amber : C.ink} />
+        <Counter from={0} to={b} t0={atB ?? at} t1={(atB ?? at) + 0.5} size={130} color={tie ? C.amber : C.ink} />
       </div>
     </Appear></At>
   </>
@@ -131,7 +131,7 @@ const TurnsBody: React.FC = () => {
       {pairs && [0, 1, 2, 3].map((i) => (
         <At key={i} x={CX - 3 * 118 + i * 236} y={790}><Appear at={tRound - 1.4 + i * 0.15} from="pop"><Chip color={C.coral} text={C.ink} size={40}>A +1</Chip></Appear></At>
       ))}
-      <Totals a={20} b={16} at={Math.min(t20, t16) - 0.2} y={1000} />
+      <Totals a={20} b={16} at={t20 - 0.3} atB={t16 - 0.3} y={1000} />
       {[0, 1, 2, 3].map((i) => <Sfx key={i} name="pack/click-soft" at={tRound - 1.4 + i * 0.15} volume={0.2} />)}
     </>
   );
@@ -189,7 +189,7 @@ const AbbaSqBody: React.FC = () => {
 const MirrorBody: React.FC = () => {
   const at = useAt();
   const t = useT();
-  const tFlip = at.word("flip", 1, 0.6), tB = at.word("B", 3, 3.4), t102 = at.word("102", 1, 5.0), tTied = at.word("Tied", 1, 6.0);
+  const tFlip = at.word("flip", 1, 0.6), tB = at.word("start", 1, 2.0), t102 = at.word("102", 1, 5.0), tTied = at.word("Tied", 1, 6.0);
   const order = t < tB - 0.3 ? "ABBAABBA" : "ABBABAAB";
   return (
     <>
