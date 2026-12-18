@@ -1,0 +1,17 @@
+{
+ "one half-width ball holds 1/8 of the snow": 0.125,
+ "8 half-width balls = same snow": 1.0,
+ "one small ball has 1/4 of the skin": 0.25,
+ "8 small balls have 2x the skin": 2.0,
+ "3-ball snowman: 8 half-size ones = same snow": 1.0,
+ "3-ball snowman: 8 half-size ones = 2x skin": 2.0,
+ "60 cm ball lasts (days)": 30.0,
+ "30 cm balls last (days)": 15.0,
+ "big lasts 2x as long": 2.0,
+ "big ball width on day 15 (cm)": 30.0,
+ "ODE sim: big ball lifetime (days)": 30.0,
+ "ODE sim: small balls lifetime (days)": 15.0,
+ "ODE sim: day-1 snow lost, small/big ~2": 1.93,
+ "voxel sim: big lasts ~2x": 1.9,
+ "ok": true
+}

@@ -1,0 +1,14 @@
+{
+ "shortfall in swings per second": 0.004,
+ "clock loses per day (s)": 6.9,
+ "'7 seconds a day' (rounded)": 7,
+ "days from mid-January to 6 March": 50,
+ "lost over 50 days (s)": 346,
+ "= minutes (almost 6)": 5.76,
+ "matches Swissgrid -346 s": 346,
+ "gain per day at 50.01 (s)": 17.28,
+ "days to win back 346 s": 20.0,
+ "CTA: 49.99 for a day loses (s)": 17.28,
+ "simulated loss after 50 days (s), noisy grid": 345,
+ "ok": true
+}

@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 55.8,
+ "size_mb": 9.9,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9742268041237113,
+ "heard": "one big snowman or eight small one, one last twice as long. Same snow in both, same yard, same sun. Nobody packs harder. Snow only melts where it touches the air, the outside. The inside just waits its turn. So take your big snowball and cut it into eight balls. Each half is wide. Half is wide holds an eighth of the snow. So eight of them use exactly the same snow. But each little ball has a quarter of the skin. Eight quarters, twice the skin of your big one. Twice the skin means twice the snow melting every hour, and it gets worse. They also run out sooner. Melting peels the same thickness off every ball. Say one centimeter a day. Your big one is 60 wide, it lasts 30 days. The little ones are 30 wide, gone in 15. And the day they vanish, your big one is still the size a little one started at. Same reason crushed ice melts in minutes while one big cube keeps your drink cold. Same snow, half the skin. The big one lasts twice as long. Subscribe and build one big one this year.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.3,
+ "build_seconds": 285,
+ "draft": false
+}

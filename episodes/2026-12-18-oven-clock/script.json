@@ -1,0 +1,85 @@
+{
+  "slug": "oven-clock",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook: millions of oven clocks in Europe lost 6 minutes in 2018 (HookText '2018: oven clocks lost 6 minutes' over an oven clock reading 6 minutes behind a phone); rule out: nobody touched them, the clocks were fine, the electricity was slow; context: your oven clock has no quartz, it counts the power; step 1 the power swings 50 times a second, count 50, add a second; step 2 the 50 comes from every power station spinning in step, use more than they make and they slow; step 3 from mid-January 2018 one corner of the grid (Kosovo and Serbia) used more than it made, the grid sagged to 49.996; re-hook: 4 thousandths, how is that 6 minutes?; step 4 each clock second now takes longer: 7 seconds a day; step 5 50 days: 346 seconds, almost 6 minutes; fix: the grid runs a hair fast at 50.01, 20 days to win it back; payoff: nobody broke your clock, a shortage got counted 50 times a second; CTA checkable comment: 49.99 for one day, how many seconds lost? (about 17). Experiment: seasonal vs evergreen (this is the evergreen arm), speed 1.15.",
+  "title": "Why Europe's oven clocks lost 6 minutes in 2018",
+  "description": "Many oven, microwave and heating-timer clocks have no quartz crystal: they count the mains, adding a second every 50 swings. From mid-January to early March 2018 the continental European grid averaged about 49.996 Hz instead of 50, because the Kosovo/Serbia control area used more power than it produced. That makes such a clock lose about 7 seconds a day, and over 50 days 346 seconds, almost 6 minutes. Grid operators then ran the grid slightly fast (50.01 Hz, which wins back about 17 seconds a day) and announced the clocks back on time in April 2018.\n\nChecked in code (verify.py, including a simulated clock on a noisy grid). Sources: ENTSO-E press release, 6 March 2018; Swissgrid, 'Frequency'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "In 2018, millions of oven clocks in Europe fell 6 minutes behind and nobody touched them. Here's how a tiny dip in the power grid did it.",
+  "tags": [
+    "oven clock",
+    "power grid",
+    "mains frequency",
+    "50 hz",
+    "europe",
+    "electricity",
+    "clocks",
+    "math",
+    "maths",
+    "engineering"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "ENTSO-E, 6 Mar 2018: since mid-January the continental European grid averaged around 49.996 Hz, originating in the Serbia/Kosovo area; 113 GWh missing; clocks steered by grid frequency (e.g. oven clocks, heating-programme clocks) about six minutes behind (https://www.entsoe.eu/news/2018/03/06/press-release-continuing-frequency-deviation-in-the-continental-european-power-system-originating-in-serbia-kosovo-political-solution-urgently-needed-in-addition-to-technical/, fetched 2026-12-18)",
+    "Clocks back on time: ENTSO-E announcement reported 3 Apr 2018 (https://phys.org/news/2018-04-european-grid-lag-clocks.amp, fetched 2026-12-18)",
+    "Swissgrid time correction: grid target 50.010 Hz when grid time lags UTC, 49.990 Hz when ahead (https://www.swissgrid.ch/en/home/operation/regulation/frequency.html, via search 2026-12-18); Swissgrid showed -346 s in March 2018 (https://hackaday.com/2018/03/09/europe-loses-six-minutes-due-to-sagging-frequency-and-international-politics/)",
+    "'Millions of clocks': NPR, 7 Mar 2018 'slowing millions of European clocks' (https://www.npr.org/sections/thetwo-way/2018/03/07/591528390/)",
+    "50 - 49.996 = 0.004; loss 6.9 s/day (about 7); 15 Jan to 6 Mar = 50 days: 346 s = 5.76 min; at 50.01 Hz gain 17.28 s/day, 346 s in 20 days; CTA 49.99 Hz for a day loses 17.28 s (verify.py; noisy-grid clock simulation 345 s)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Millions of oven clocks lost 6 minutes in 2018.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Nobody touched them. The clocks were fine. The power was slow."
+    },
+    {
+      "id": "context",
+      "say": "Your oven clock has no quartz crystal inside. It keeps time by counting your power."
+    },
+    {
+      "id": "swing",
+      "say": "The power in your wall swings back and forth 50 times a second. Count 50 swings, add one second."
+    },
+    {
+      "id": "spin",
+      "say": "That 50 comes from every power station in Europe spinning in step. Use more power than they make, and they all slow down a hair."
+    },
+    {
+      "id": "short",
+      "say": "In January 2018, one corner of the grid used more power than it made. The whole grid sagged to 49.996."
+    },
+    {
+      "id": "rehook",
+      "say": "That's 4 thousandths of a swing. So how does that turn into 6 minutes?"
+    },
+    {
+      "id": "count",
+      "say": "Your clock still waits for 50 swings. Each one now takes a tiny bit longer, so it falls 7 seconds behind every day."
+    },
+    {
+      "id": "add",
+      "say": "7 seconds a day, for about 50 days: 346 seconds. Almost 6 minutes."
+    },
+    {
+      "id": "fix",
+      "say": "So the grid ran a hair fast, at 50.01, and won the 6 minutes back in 20 days."
+    },
+    {
+      "id": "payoff",
+      "say": "Nobody broke your clock. A shortage in one corner of Europe got counted, 50 times a second."
+    },
+    {
+      "id": "cta",
+      "say": "If the grid ran at 49.99 for a whole day, how many seconds would you lose?"
+    }
+  ]
+}
