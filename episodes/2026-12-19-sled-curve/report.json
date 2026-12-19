@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 52.7,
+ "size_mb": 9.4,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9789473684210527,
+ "heard": "A straight slide run or a curved one. The longer curved one wins. Straight is the shortest way down, but shortest isn't fastest. Say your hill drops five meters over 10. Make it smooth ice so only the slope matters. Go straight and the slope is gentle the whole way. You crawl at the top and reach the bottom in 2 .26 seconds. Now make the top steeper. You drop fast right away and carry that speed for the rest of the run. But how steep and where? Too steep and you waste time going down instead of a cross. The perfect shape is the curve a pebble and a bike tire draws as the wheel rolls. Start almost straight down, then sweep out. It even dips below the finish and climbs back up. It's a meter longer and it gets there in 1 .8 seconds. A fifth faster. Johan Bernoulli set this puzzle in 1696. Newton solved it overnight. The fastest way down isn't the shortest. It's the one that gets you fast first. Subscribe if you'd have built it straight.",
+ "music": "Somewhere Sunny",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.2,
+ "build_seconds": 190,
+ "draft": false
+}

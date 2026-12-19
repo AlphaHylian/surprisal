@@ -72,7 +72,7 @@ const HookBody: React.FC = () => {
       <Hill top={520} raceS={Math.max(0, race)} raceC={Math.max(0, race)} />
       <At x={330} y={1040}><Timer t={race} tmax={T_STRAIGHT} color={C.coral} size={64} /></At>
       <At x={720} y={1040}><Timer t={race} tmax={T_CURVE} color={C.amber} size={64} /></At>
-      <Punch at={0.3 + T_CURVE}><At x={720} y={1120}><Appear at={0.3 + T_CURVE} from="pop"><Chip size={44}>wins</Chip></Appear></At></Punch>
+      <Punch at={0.3 + T_CURVE}><At x={720} y={1100}><Appear at={0.3 + T_CURVE} from="pop"><Chip size={44}>wins</Chip></Appear></At></Punch>
       <Sfx name="pack/whoosh-fast" at={0.3} volume={0.3} />
       <Sfx name="pack/ding" at={0.3 + T_CURVE} volume={0.3} />
     </>
@@ -100,7 +100,7 @@ const ContextBody: React.FC = () => {
   return (
     <>
       <Headline>Your hill</Headline>
-      <Hill top={480} curve={0} straight={0.0001} />
+      <Hill top={480} curve={0} straight={1} />
       <At x={110} y={660}><Appear at={t5 - 0.2} from="left"><Text size={56} color={C.ink}>5 m</Text></Appear></At>
       <At x={520} y={900}><Appear at={t10 - 0.2} from="up"><Text size={56} color={C.ink}>10 m</Text></Appear></At>
       <At x={CX} y={1080}><Appear at={tIce - 0.3} from="pop">
@@ -124,7 +124,7 @@ const StraightBody: React.FC = () => {
       <Headline>Straight: gentle all the way</Headline>
       <Hill top={480} curve={0} straight={tween(t, 0, tGentle, 0.2, 1)} raceS={Math.max(0, t - go)} />
       <At x={CX} y={1030}><Appear at={go - 0.1} from="fade"><Timer t={t - go} tmax={T_STRAIGHT} color={C.coral} size={110} /></Appear></At>
-      <Punch at={t226}><At x={CX} y={1130}><Appear at={t226 - 0.2} from="up"><Text size={48} color={C.muted}>slow start</Text></Appear></At></Punch>
+      <Punch at={t226}><At x={CX} y={1110}><Appear at={t226 - 0.2} from="up"><Text size={48} color={C.muted}>slow start</Text></Appear></At></Punch>
       <Sfx name="pack/whoosh-tiny" at={go} volume={0.3} />
       <Sfx name="pack/ding-short" at={go + T_STRAIGHT} volume={0.25} />
     </>
@@ -207,9 +207,9 @@ const RaceBody: React.FC = () => {
     <>
       <Headline>{t < tMeter + 0.6 ? "1 meter longer…" : "…and faster"}</Headline>
       <Hill top={480} raceS={Math.max(0, t - go)} raceC={Math.max(0, t - go)} />
-      <At x={330} y={1010}><Timer t={t - go} tmax={T_STRAIGHT} color={C.coral} size={76} /></At>
-      <At x={750} y={1010}><Timer t={t - go} tmax={T_CURVE} color={C.amber} size={76} /></At>
-      <Punch at={tFifth}><At x={CX} y={1120}><Appear at={tFifth - 0.2} from="slam"><Chip size={60}>20% faster</Chip></Appear></At></Punch>
+      <At x={330} y={960}><Timer t={t - go} tmax={T_STRAIGHT} color={C.coral} size={76} /></At>
+      <At x={750} y={960}><Timer t={t - go} tmax={T_CURVE} color={C.amber} size={76} /></At>
+      <Punch at={tFifth}><At x={CX} y={1070}><Appear at={tFifth - 0.2} from="slam"><Chip size={60}>20% faster</Chip></Appear></At></Punch>
       <Sfx name="pack/whoosh-fast" at={go} volume={0.3} />
       <Sfx name="pack/ding" at={t18} volume={0.3} />
     </>
