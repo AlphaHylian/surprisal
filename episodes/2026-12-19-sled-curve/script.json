@@ -1,0 +1,32 @@
+{
+  "slug": "sled-curve",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook: a straight sled run or a curved one down the same hill, the longer curved one wins (HookText 'Straight vs curved: the curve wins' over both runs on one hill, 2.26 s vs 1.8 s); rule out: straight is the shortest way down, but shortest isn't fastest; context: hill drops 5 m over 10 m, smooth ice, only the slope matters; step 1 straight: gentle the whole way, slow start, 2.26 s; step 2 steeper top: fast early, carry the speed; re-hook: how steep and where? too steep wastes time going down instead of across; step 3 the best shape is the curve a pebble in a bike tyre draws (cycloid); step 4 near-vertical start, sweeps out, even dips 17 cm below the finish and climbs back; step 5 a metre longer, 1.8 s, a fifth faster (live race with real timing); proof: Johann Bernoulli's 1696 puzzle, Newton solved it overnight; payoff: the fastest way down gets you fast first; CTA tied subscribe. Experiment: seasonal vs evergreen (this is the seasonal arm: sledding / winter holidays), speed 1.15.",
+  "title": "Why a curved sled run beats a straight one",
+  "description": "On a hill that drops 5 m over 10 m, with no friction, a straight run takes 2.26 s. The fastest possible shape is a cycloid, the curve a point on a rolling wheel draws: it starts almost straight down, picks up speed early, even dips 17 cm below the finish, and gets there in 1.8 s, a fifth faster, despite being about a metre longer. Johann Bernoulli posed this 'brachistochrone' puzzle in 1696; Newton solved it overnight. (Real snow adds friction, which changes the numbers, not the idea: speed early beats a short path.)\n\nChecked in code (verify.py: formula, a simulated slide along both paths, Galileo's circle arc at 1.86 s, and a 150,000-step random search that never beats the cycloid). Source: Wikipedia, 'Brachistochrone curve'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Build a sled run straight or curved? The longer curved one wins by a fifth. Here's the 1696 puzzle that proves it.",
+  "tags": ["sled run", "sledding", "brachistochrone", "cycloid", "fastest path", "bernoulli", "newton", "physics", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.15,
+  "facts_checked": [
+    "Johann Bernoulli posed the brachistochrone problem in Acta Eruditorum, June 1696; the solution is a cycloid (the path of a point on a rolling circle); the curve can use up to a full rotation, so it can drop below the endpoint; Galileo (1638) argued for a circle arc; Newton received it 29 Jan 1697 and 'stayed up all night to solve it' (https://en.wikipedia.org/wiki/Brachistochrone_curve, fetched 2026-12-19)",
+    "5 m drop over 10 m, no friction, g = 9.81: straight 11.2 m in 2.26 s; cycloid (wheel radius 2.59 m, rolled 201 degrees) 12.2 m in 1.8 s, 20% faster, about 1 m longer, lowest point 17 cm below the finish; circle arc 1.86 s; random search over 30-knot paths never beats 1.80 s (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "A straight sled run or a curved one? The longer, curved one wins.", "speed": 1.3},
+    {"id": "ruleout", "say": "Straight is the shortest way down. But shortest isn't fastest."},
+    {"id": "context", "say": "Say your hill drops 5 meters over 10. Make it smooth ice, so only the slope matters."},
+    {"id": "straight", "say": "Go straight, and the slope is gentle the whole way. You crawl at the top, and reach the bottom in 2.26 seconds."},
+    {"id": "steep", "say": "Now make the top steeper. You drop fast right away, and carry that speed for the rest of the run."},
+    {"id": "rehook", "say": "But how steep, and where? Too steep, and you waste time going down instead of across."},
+    {"id": "cycloid", "say": "The perfect shape is the curve a pebble in a bike tire draws as the wheel rolls."},
+    {"id": "dip", "say": "Start almost straight down, then sweep out. It even dips below the finish, and climbs back up."},
+    {"id": "race", "say": "It's a meter longer, and it gets there in 1.8 seconds. A fifth faster."},
+    {"id": "proof", "say": "Johann Bernoulli set this puzzle in 1696. Newton solved it overnight."},
+    {"id": "payoff", "say": "The fastest way down isn't the shortest. It's the one that gets you fast, first."},
+    {"id": "cta", "say": "Subscribe if you'd have built it straight."}
+  ]
+}

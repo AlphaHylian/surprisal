@@ -1,0 +1,16 @@
+{
+ "straight run length (m)": 11.2,
+ "straight time (s)": 2.26,
+ "cycloid time, formula (s)": 1.8,
+ "cycloid time, simulated slide (s)": 1.8,
+ "curve length (m)": 12.2,
+ "curve is about 1 m longer": 1,
+ "faster by (fraction, 'a fifth')": 0.2,
+ "rolled past half a turn, so it dips below the finish": true,
+ "lowest point below finish (cm)": 17,
+ "wheel radius (m)": 2.59,
+ "circle arc time (s), between the two": 1.86,
+ "best random-search shape (s), never beats the cycloid": 1.81,
+ "random search did not beat the formula": true,
+ "ok": true
+}
