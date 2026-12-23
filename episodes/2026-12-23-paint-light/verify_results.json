@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "screen red+green -> (R,G,B)": true,
+ "589 nm yellow lies on the 670+546 nm red+green mixing line (< 0.01)": true,
+ "red paint: red light kept 9 in 10": 0.9,
+ "red paint: green light kept 1 in 10": 0.1,
+ "mix: red light survives 0.9 x 0.1 ~ 1 in 10": 0.09,
+ "mix: green light survives 0.1 x 0.9 ~ 1 in 10": 0.09,
+ "mix sends back about a tenth of the light (Y 0.06-0.12)": true,
+ "light addition brighter than either paint": true,
+ "mix is dark (L* < 45)": true,
+ "mix hue is a muddy brown/olive (hue 40-120 deg)": true,
+ "simulated: share of photons back from the mix (~1 in 10)": 0.06,
+ "simulated: red photons back (~1 in 10)": 0.09,
+ "CTA answer: cyan + yellow ink = green (hue 90-150)": true
+}

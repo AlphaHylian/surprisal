@@ -1,0 +1,82 @@
+{
+  "slug": "zipper-merge",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook, NORMAL-length arm (~2.8 s): merge early, or drive to the very end and zip in? the end wins (HookText 'Merge early vs zip late' over two lanes, one closing, a long single-file queue vs a short double one); rule out: merging early feels polite, and it's why your jam is so long; context: two lanes, one closes ahead, 200 cars, each stopped car takes about 7.5 m of road; step 1 everyone merges early: one lane, 200 x 7.5 = 1.5 km, the other lane sits empty; step 2 zip at the end: both lanes fill, 100 each, 750 m, half; re-hook: but does anyone get home sooner?; step 3 the merge point lets through about 30 cars a minute either way, 200 clear in under 7 minutes, same wait; step 4 the win is the length: 1.5 km of queue backs up past the exit behind you and blocks drivers not even going your way; Minnesota measured backups up to 40% shorter; step 5 and the cheat disappears: with early merging one driver in the empty lane can skip all 200, with a zipper one from each lane in turn, nobody gains; payoff: zipping late doesn't get you there sooner, it halves the jam and leaves nothing to cheat; CTA tied subscribe. Holiday driving week. Experiment: hook length (normal arm), speed 1.15.",
+  "title": "Merge early or zip in late? Here's the math",
+  "description": "When a lane closes, merging early squeezes every car into one lane: 200 cars at about 7.5 m each is a 1.5 km queue, next to an empty lane. Zipper merging (both lanes to the end, then one car from each in turn) puts 100 cars in each lane: 750 m, half the length. The merge point still lets through the same number of cars a minute, so the wait is about the same, but the shorter queue doesn't spill back over the exit behind it, and nobody can skip ahead in the empty lane. Minnesota's transport department says zipper merging cuts backups by as much as 40%.\n\nChecked in code (verify.py: the queue arithmetic and a 100,000-car simulation of both merges, same average wait, half the queue length). The 7.5 m per car and 30 cars a minute are typical round numbers. Sources: Minnesota DOT 'Zipper merge' (dot.state.mn.us/zippermerge), Wikipedia 'Late merge'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Merge early or zip in at the very end? The late mergers are right, and the queue gets half as long.",
+  "tags": [
+    "zipper merge",
+    "late merge",
+    "traffic jam",
+    "lane closure",
+    "driving",
+    "queue",
+    "traffic math",
+    "math",
+    "maths"
+  ],
+  "music_moods": [
+    "upbeat"
+  ],
+  "speed": 1.15,
+  "facts_checked": [
+    "Zipper merge: 'Reduces the overall length of traffic backup by as much as 40 percent', 'Creates a sense of fairness and equity that all lanes are moving at the same rate' (https://www.dot.state.mn.us/zippermerge/, fetched 2026-12-23)",
+    "Late merge: both lanes used until the taper, then alternate; FHWA reports nearly 20% higher capacity than a conventional merge (https://en.wikipedia.org/wiki/Late_merge, fetched 2026-12-23) - not used in the script",
+    "200 cars x 7.5 m = 1,500 m in one lane, 750 m in two; at 30 cars a minute 200 cars clear in 6.7 min either way; 100,000-car simulation (500 jams of 200): average wait 2.5 min both ways, longest lane 149 vs 75 cars (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Merge early, or zip in at the very end? The end wins.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Merging early feels polite. It's also why your jam is so long."
+    },
+    {
+      "id": "context",
+      "say": "Two lanes, and one closes ahead. 200 cars. Each stopped car takes about 7.5 meters of road."
+    },
+    {
+      "id": "early",
+      "say": "Everyone merges early: one lane, 200 cars long. That's a queue of a kilometer and a half, next to an empty lane."
+    },
+    {
+      "id": "zip",
+      "say": "Now use both lanes to the end, and take turns. 100 cars each. 750 meters. Half the queue."
+    },
+    {
+      "id": "rehook",
+      "say": "But does anyone get home sooner?"
+    },
+    {
+      "id": "same",
+      "say": "No. The merge point lets through about 30 cars a minute either way. All 200 clear in under 7 minutes. Same wait."
+    },
+    {
+      "id": "length",
+      "say": "The win is the length. A queue twice as long backs up past the exit behind you, and blocks drivers who aren't even going your way."
+    },
+    {
+      "id": "measured",
+      "say": "Minnesota's road department says backups get up to 40% shorter."
+    },
+    {
+      "id": "cheat",
+      "say": "And the cheat disappears. Merge early, and one driver in the empty lane can skip all 200 cars. Zip, and it's one from each lane, in turn. Nobody gains a place."
+    },
+    {
+      "id": "payoff",
+      "say": "Zipping late doesn't get you home sooner. It halves the jam, and leaves nothing to cheat."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if you've ever been glared at for merging late."
+    }
+  ]
+}

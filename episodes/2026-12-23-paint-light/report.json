@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 60.6,
+ "size_mb": 10.2,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9809523809523809,
+ "heard": "On your screen, red plus green makes yellow. Try that with paint, and you get mud. Same two colors opposite answer, and neither one is wrong. Your screen and your paint box do opposite math. One adds light. The other takes it away. Zoom into a pixel. It's three tiny lights, red, green, and blue. For yellow, red, and green, go full, and blue goes off. Your eye has three kinds of color sensors. Yellow light tickles the red and green ones about equally. Red plus green light does the exact same thing, so your eye can't tell them apart. So why does paint turn to mud? Paint makes no light. It eats it. Say red paint sends back nine and 10 of the red light, and only one in 10 of everything else. Green paint does the opposite. Mix them, and each color has to survive both paints. Red light, nine and 10, then one and 10. About one in 10 makes it out. Green light, the same. A tenth of every color is dark muddy brown. Screen's add light, so mixing gets brighter. Paint multiplies what's left, so mixing gets darker. That's why printers use cyan, magenta, and yellow. So what does cyan ink plus yellow ink make?",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.5,
+ "build_seconds": 335,
+ "draft": false
+}

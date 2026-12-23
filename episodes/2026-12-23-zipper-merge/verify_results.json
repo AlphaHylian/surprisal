@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "early merge: one lane of 200 cars (m)": 1500.0,
+ "zipper: two lanes of 100 (m)": 750.0,
+ "zipper queue is half as long": 0.5,
+ "200 cars clear the merge in under 7 minutes": 6.7,
+ "same average wait (within 3%)": true,
+ "zipper's longest lane about half (0.45-0.55)": true,
+ "late cutter can skip up to the whole 200-car queue (cars)": 200,
+ "zipper: one from each lane, in turn (cars per lane per round)": 1,
+ "MnDOT measured up to 40% shorter (stated)": 40
+}

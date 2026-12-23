@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 64.4,
+ "size_mb": 10.0,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.9859154929577465,
+ "heard": "Merge earlier or zip in at the very end. The end wins. Merging early feels polite. It's also why your jam is so long. Two lanes and one closes ahead. 200 cars. Each stopped car takes about 7 .5 meters of road. Everyone merges early, one lane, 200 cars long. That's a queue of a kilometer and a half next to an empty lane. Now use both lanes to the end and take turns. 100 cars each. 750 meters, half the queue. But does anyone get home sooner? No. The merge point lets through about 30 cars a minute either way. All 200 clear and under 7 minutes. Same weight. The win is the length. A queue twice as long backs up past the exit behind you and blocks drivers who aren't even going your way. Minnesota's Road Department says backups get up to 40 percent shorter and the cheat disappears. Merge early and one driver in the empty lane can skip all 200 cars. Zip and it's one from each lane in turn. Nobody gains a place. Zipping late doesn't get you home sooner. It halves the jam and leaves nothing to cheat. Subscribe if you've ever been glared at for merging late.",
+ "music": "Tech Talk",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.8,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.7,
+ "build_seconds": 190,
+ "draft": false
+}

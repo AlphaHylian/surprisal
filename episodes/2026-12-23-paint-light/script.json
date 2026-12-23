@@ -1,0 +1,33 @@
+{
+  "slug": "paint-light",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook, SHORT arm (under ~2.2 s): on your screen, red plus green makes yellow (HookText 'red + green = yellow' with a red and a green light overlapping into yellow); rule out: in paint the same two make mud, and neither is wrong; context: screen and paint box do opposite maths, one adds light, one takes it away; step 1 zoom into a pixel: three tiny lights, yellow = red and green full, blue off; step 2 your eye has 3 colour sensors, yellow light tickles the red and green ones about equally, so does red + green light, the eye can't tell (Rayleigh match 670 + 546 nm = 589 nm); re-hook: so why does paint go brown?; step 3 paint makes no light, it eats it: red paint sends back 9 in 10 of red light, 1 in 10 of the rest; step 4 green paint the opposite; mixed, each colour must survive both: 9 in 10 x 1 in 10 = about 1 in 10, red and green alike; step 5 a tenth of everything = dark mud; payoff: screens add light, paint multiplies what's left; that's why printers use cyan, magenta, yellow; CTA checkable comment: cyan ink plus yellow ink makes what? (green). Requested by a viewer on rgb-pixel (10 Dec). Experiment: hook length (short arm), speed 1.15.",
+  "title": "Why red + green makes yellow on screens but mud in paint",
+  "description": "A screen makes colour by adding light: a yellow pixel is its red and green lights on, blue off, and your eye can't tell that mix from pure yellow light because both excite its red and green cones the same way (the 'Rayleigh match': 670 nm red + 546 nm green matches 589 nm yellow). Paint works the other way: it makes no light, it absorbs it. If red paint returns 9 in 10 of red light and 1 in 10 of everything else, and green paint does the opposite, a mix has to let each colour survive both: 0.9 x 0.1, about a tenth of every colour, so it comes out dark and muddy. That's why printers mix cyan, magenta and yellow instead.\n\nChecked in code (verify.py: CIE 1931 colour matching (Wyman-Sloan-Shirley fit), a simple multiply-the-reflectances paint model, and a 200,000-photon simulation). Real pigments vary; the 9-in-10 / 1-in-10 paints are a simplified example. Sources: Wikipedia, 'Additive color', 'Subtractive color', 'Anomaloscope'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Red plus green makes yellow on your screen, but mud in your paint box. Here's the maths behind both.",
+  "tags": ["color mixing", "paint vs light", "additive color", "subtractive color", "rgb", "cmyk", "how screens work", "science", "math", "maths"],
+  "music_moods": ["upbeat"],
+  "speed": 1.15,
+  "facts_checked": [
+    "Additive mixing (screens, RGB light) adds light; subtractive mixing (paints, inks, filters) absorbs: each layer multiplies the light by its transmissivity; cyan absorbs red, magenta absorbs green, yellow absorbs blue; real paint mixing needs Kubelka-Munk models (https://en.wikipedia.org/wiki/Subtractive_color, https://en.wikipedia.org/wiki/Additive_color, fetched 2026-12-23)",
+    "Rayleigh match: a mix of 670 nm red and 546 nm green light can be adjusted to look identical to 589 nm yellow, the test an anomaloscope uses (https://en.wikipedia.org/wiki/Anomaloscope, fetched 2026-12-23); verify.py: 589 nm lies 0.002 from the 670-546 nm mixing line in CIE xy (Wyman-Sloan-Shirley 2013 fit of the CIE 1931 functions)",
+    "Model paints (red: 0.9 of light above 600 nm, 0.1 elsewhere; green: 0.9 in 495-570 nm, 0.1 elsewhere): mixed by multiplying, red light 0.09, green light 0.09, overall luminance 0.071 of white (red paint 0.25, green 0.52), Lab L* 32 = dark muddy olive-brown; 200,000 simulated photons: 6% come back, 9% of red ones; cyan x yellow ink = green (hue 108) (verify.py)"
+  ],
+  "beats": [
+    {"id": "hook", "say": "On your screen, red plus green makes yellow.", "speed": 1.3},
+    {"id": "ruleout", "say": "Try that with paint, and you get mud. Same two colors, opposite answer. And neither one is wrong."},
+    {"id": "context", "say": "Your screen and your paint box do opposite math. One adds light. The other takes it away."},
+    {"id": "pixel", "say": "Zoom into a pixel. It's three tiny lights: red, green and blue. For yellow, red and green go full, and blue goes off."},
+    {"id": "eye", "say": "Your eye has three kinds of color sensors. Yellow light tickles the red and green ones about equally. Red plus green light does the exact same thing, so your eye can't tell them apart."},
+    {"id": "rehook", "say": "So why does paint turn to mud?"},
+    {"id": "eats", "say": "Paint makes no light. It eats it. Say red paint sends back 9 in 10 of the red light, and only 1 in 10 of everything else."},
+    {"id": "green", "say": "Green paint does the opposite. Mix them, and each color has to survive both paints."},
+    {"id": "times", "say": "Red light: 9 in 10, then 1 in 10. About 1 in 10 makes it out. Green light, the same."},
+    {"id": "mud", "say": "A tenth of every color is dark, muddy brown."},
+    {"id": "payoff", "say": "Screens add light, so mixing gets brighter. Paint multiplies what's left, so mixing gets darker. That's why printers use cyan, magenta and yellow."},
+    {"id": "cta", "say": "So what does cyan ink plus yellow ink make?"}
+  ]
+}
