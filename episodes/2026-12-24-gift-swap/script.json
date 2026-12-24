@@ -1,0 +1,79 @@
+{
+  "slug": "gift-swap",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook, NORMAL-length arm (~2.8 s): in a gift swap with stealing, go first or last? last gets nearly triple (HookText 'Go first or go last?' over $28 vs $77); rule out: first gets the whole pile, but every gift in it is wrapped; context: 10 guests, 10 gifts worth up to $100, unwrap or steal; step 1 unwrapping averages $50; step 2 steal whenever something open beats that, best of 9 open averages $90; step 3 first has nothing to steal, and a good find gets taken; re-hook: so last gets $90? not quite, a gift stolen 3 times is locked; step 4 200,000 simulated swaps: first $28, last $77; step 5 the house rule: a final swap for guest 1 flips it, first $91, last $57; payoff: ask about the final swap before drawing numbers; CTA tied subscribe. Christmas Eve. Experiment: hook length (normal arm), speed 1.15.",
+  "title": "Gift swap with stealing: go first or go last?",
+  "description": "In a stealing gift swap (white elephant, Yankee swap), the last guest has the best seat. We simulated 200,000 swaps with 10 guests and 10 gifts worth $0 to $100: the first guest goes home with a gift worth $28 on average, the last with $77. A wrapped gift averages $50, so stealing pays whenever something open is better, and only the last guest gets to see every other gift first. But if your house rules give the first guest a final swap at the end, it flips: first gets $91, last drops to $57.\n\nChecked in code (verify.py). The model: everyone agrees what each gift is worth, everyone steals the best open gift if it beats $50, a gift stolen 3 times is locked, and the final swap ignores the lock. The best seat stayed the same in all 24 variants tried (6, 10 or 20 guests, shared or personal tastes, robbed guests may steal or must unwrap). Rules: Wikipedia, 'White elephant gift exchange'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Swapping gifts with stealing tonight? One house rule decides whether you want to go first or last.",
+  "tags": [
+    "white elephant",
+    "yankee swap",
+    "gift exchange",
+    "christmas game",
+    "secret santa",
+    "game theory",
+    "probability",
+    "math",
+    "maths"
+  ],
+  "music": "digital-lemonade.mp3",
+  "speed": 1.15,
+  "facts_checked": [
+    "White elephant rules: first person opens, later players unwrap or steal, a robbed player may unwrap or steal, a gift can be stolen a limited number of times, commonly three; in some variations the first player gets a last swap, even for a gift that is out of play (https://en.wikipedia.org/wiki/White_elephant_gift_exchange, fetched 2026-12-24; the final-swap sentence is tagged 'citation needed' there, so the video says 'some families')",
+    "200,000 simulated swaps, 10 guests: first $28, last $77; with a final swap first $91, last $57; best seat unchanged in 24 rule variants (verify.py)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "In a gift swap, go first or go last? Last gets nearly triple.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "First sounds great: you get the whole pile. But every gift in it is still wrapped."
+    },
+    {
+      "id": "context",
+      "say": "10 guests, 10 gifts, each worth up to 100 dollars. On your turn, unwrap one, or steal one that's open."
+    },
+    {
+      "id": "unwrap",
+      "say": "Unwrapping is a gamble. On average, you get 50 dollars."
+    },
+    {
+      "id": "steal",
+      "say": "So steal whenever something open beats that. With 9 gifts open, the best one averages 90."
+    },
+    {
+      "id": "first",
+      "say": "Go first, and there's nothing to steal. Unwrap something good, and somebody takes it."
+    },
+    {
+      "id": "rehook",
+      "say": "So last walks off with 90? Not quite."
+    },
+    {
+      "id": "lock",
+      "say": "Steal a gift 3 times, and it's locked. Some of the best ones are gone before the last turn."
+    },
+    {
+      "id": "result",
+      "say": "We simulated 200,000 swaps. The first guest went home with 28 dollars. The last, with 77."
+    },
+    {
+      "id": "twist",
+      "say": "Now check the house rules. Some families give the first guest one final swap. Then first gets 91, and last drops to 57."
+    },
+    {
+      "id": "payoff",
+      "say": "So before you draw numbers, ask. Final swap? Go first. No final swap? Go last."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if your best gift ever got stolen."
+    }
+  ]
+}

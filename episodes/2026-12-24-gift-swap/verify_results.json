@@ -1,0 +1,10 @@
+{
+ "wrapped gift averages $50": 49.896,
+ "best of 9 open gifts averages $90 (100*9/10)": 90.03,
+ "first guest, no final swap ($)": 28.063,
+ "last guest, no final swap ($)": 76.678,
+ "last / first: nearly triple": 2.732,
+ "first guest with a final swap ($)": 90.938,
+ "last guest with a final swap ($)": 56.502,
+ "rule variants where last (no swap) or first (swap) isn't best, of 24": 0
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "fifty-hours",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook, SHORT arm (under ~2 s): Christmas Day lasts 50 hours (HookText 'Christmas Day = 50 hours' over a 24 h bar and a 50 h bar); rule out: your clock gives you 24, the date lives longer; step 1 it starts on Kiritimati (Christmas Island), 14 h ahead of London; step 2 midnight moves west: Tokyo 5 h later, Paris 13, New York 19; step 3 last stop Baker Island, 12 h behind London, 26 h after the start; step 4 its own day is 24: 26 + 24 = 50; re-hook: a planet has 24 time zones, where do the extra 2 hours come from?; step 5 Kiribati bent the date line in 1995 and skipped a day; use it: Samoa to American Samoa, 150 km, 24 h apart: two Christmases; payoff: you get 24, the date gets 50; CTA checkable comment: for 2 hours every day, how many dates are there on Earth at once? (3). Experiment: hook length (short arm), speed 1.15.",
+  "title": "Christmas Day lasts 50 hours",
+  "description": "Any calendar date exists somewhere on Earth for 50 hours. December 25 starts on Kiritimati (Christmas Island, Kiribati), 14 hours ahead of UTC, and midnight then moves west: Tokyo 5 hours later, Paris 13, New York 19, and finally uninhabited Baker Island, 12 hours behind UTC, 26 hours after the start. Baker's own day lasts 24 more: 26 + 24 = 50. The clocks run past 12 hours ahead because Kiribati moved the date line in 1995 so the whole country shares one date. And since Samoa is exactly 24 hours ahead of American Samoa, about 150 km away, crossing over on December 26 puts you back on the 25th.\n\nChecked in code against the IANA time zone database (verify.py). Sources: Wikipedia, 'International Date Line', 'Kiritimati', 'UTC-12:00'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Your Christmas Day lasts 24 hours. The date itself lasts 50. Here's how it crosses the planet.",
+  "tags": [
+    "christmas",
+    "time zones",
+    "international date line",
+    "kiritimati",
+    "christmas island",
+    "geography",
+    "samoa",
+    "math",
+    "maths"
+  ],
+  "music": "wallpaper.mp3",
+  "speed": 1.15,
+  "facts_checked": [
+    "Three different dates on Earth 10:00-12:00 UTC every day; Line Islands UTC+14 have the latest time on Earth, Howland and Baker UTC-12 the earliest; Kiribati skipped 31 December 1994 (its eastern islands); Samoa (UTC+13) and American Samoa celebrate a day apart (https://en.wikipedia.org/wiki/International_Date_Line, fetched 2026-12-24)",
+    "Kiritimati is the Gilbertese form of 'Christmas', also called Christmas Island, UTC+14 (https://en.wikipedia.org/wiki/Kiritimati, fetched 2026-12-24)",
+    "UTC-12 is kept only by Baker and Howland Islands, uninhabited, the last place on Earth a date exists (https://en.wikipedia.org/wiki/UTC-12:00, fetched 2026-12-24)",
+    "50 h, +5/+13/+19/+26 h, the 24 h jump in 1995, Samoa 24 h ahead, 151 km (verify.py with the IANA database)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Christmas Day lasts 50 hours.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Not for you. Your clock gives you 24. But the date stays alive on Earth for more than two days."
+    },
+    {
+      "id": "start",
+      "say": "Follow it. December 25th begins on a Pacific island. Its name? Christmas Island. Its clocks run 14 hours ahead of London."
+    },
+    {
+      "id": "west",
+      "say": "From there, midnight rolls west. Tokyo, 5 hours later. Paris, 13. New York, 19."
+    },
+    {
+      "id": "baker",
+      "say": "Last stop: Baker Island, 12 hours behind London. Nobody lives there, but Christmas still arrives, 26 hours after it began."
+    },
+    {
+      "id": "sum",
+      "say": "And Baker's own day lasts another 24. 26 plus 24. 50 hours."
+    },
+    {
+      "id": "rehook",
+      "say": "But 12 hours either side of London should give you 48. Where do the extra 2 come from?"
+    },
+    {
+      "id": "line",
+      "say": "From a country that moved the date line. Kiribati had two dates at once. So as 1995 began, its eastern islands skipped a day, and jumped to 14 hours ahead."
+    },
+    {
+      "id": "two",
+      "say": "You can use this. Samoa is 24 hours ahead of American Samoa, just 150 kilometers away. Cross over on the 26th, and it's Christmas again."
+    },
+    {
+      "id": "payoff",
+      "say": "You get 24 hours. The date gets 50."
+    },
+    {
+      "id": "cta",
+      "say": "Now try this: for 2 hours every day, how many dates does Earth have at once?"
+    }
+  ]
+}

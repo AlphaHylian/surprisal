@@ -1,0 +1,17 @@
+{
+ "starts on Kiritimati (UTC)": "2026-12-24T10:00:00+00:00",
+ "largest offset in use": 14.0,
+ "smallest place offset in the database (American Samoa; Baker is UTC-12)": -11.0,
+ "hours after Kiritimati: Asia/Tokyo": 5.0,
+ "hours after Kiritimati: Europe/Paris": 13.0,
+ "hours after Kiritimati: America/New_York": 19.0,
+ "hours until it reaches Baker Island": 26.0,
+ "whole life of the date (h)": 50.0,
+ "brute force: minutes when it is 25 Dec somewhere / 60": 50.0,
+ "Line Islands jumped 24 h at the 1995 change": 24.0,
+ "offset before (h)": -10.0,
+ "Samoa minus American Samoa (h)": 24.0,
+ "Apia (APW) to Pago Pago (PPG), km": 151,
+ "most dates at once (CTA answer)": 3,
+ "hours a day with three dates (CTA)": 2.0
+}
