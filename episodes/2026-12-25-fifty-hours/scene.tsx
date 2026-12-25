@@ -48,7 +48,7 @@ const HookBody: React.FC = () => {
     <Riser to={t50} volume={0.45} />
     <HookText y={290} size={108}>{"Christmas Day\n= **50 hours**"}</HookText>
     <At x={CX} y={610}><Page d="25" size={290} /></At>
-    <At x={225} y={835}><Text size={50} color={C.muted}>your day</Text></At>
+    <At x={225} y={812}><Text size={50} color={C.muted}>your day</Text></At>
     <Hours y={905} h={24} color={C.mint} label="24 h" />
     <Punch at={t50}><Hours y={1055} h={tween(t, 0, t50, 42, 50)} color={C.amber} label="50 h" height={110} /></Punch>
     <Sfx name="pack/ding" at={t50} volume={0.3} />
@@ -107,7 +107,7 @@ const SumBody: React.FC = () => {
   const t24 = at.word("24", 1, 2), a = at.word("26", 1, 2.8), b = at.word("24", 2, 3.6), s = at.word("50", 1, 4.4);
   return (<>
     <Headline>First start to last end</Headline>
-    <At x={300} y={420}><Text size={50} color={C.mint}>crossing the planet</Text></At>
+    <At x={345} y={420}><Text size={50} color={C.mint}>crossing the planet</Text></At>
     <Hours y={510} h={tween(t, 0, 0.6, 0, 26)} color={C.mint} label="26 h" height={110} />
     <At x={770} y={610}><Appear at={t24 - 0.5} from="fade"><Text size={50} color={C.coral}>Baker's own day</Text></Appear></At>
     <Hours y={700} from={26} h={tween(t, t24 - 0.3, t24 + 0.3, 0, 24)} color={C.coral} label={t > t24 ? "24 h" : undefined} height={110} />

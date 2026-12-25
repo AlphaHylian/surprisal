@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 67.0,
+ "size_mb": 4.0,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9951456310679612,
+ "heard": "Christmas Day lasts 50 hours, not for you. Your clock gives you 24, but the date stays alive on Earth for more than two days. Follow it. December 25th begins on a Pacific Island. Its name? Christmas Island. Its clocks run 14 hours ahead of London. From there, midnight rolls west. Tokyo five hours later. Paris 13, New York 19. Last stop Baker Island 12 hours behind London. Nobody lives there, but Christmas still arrives 26 hours after it began. And Baker's own day lasts another 24, 26 plus 24, 50 hours. But 12 hours either side of London should give you 48. Where do the extra two come from? From a country that moved the date line. Kiribati had two dates at once. So as 1995 began, its eastern island skipped a day and jumped to 14 hours ahead. You can use this. Samoa is 24 hours ahead of American Samoa, just 150 kilometers away. Cross over on the 26th and it's Christmas again. You get 24 hours. The date gets 50. Now try this for two hours every day. How many dates does Earth have at once?",
+ "music": "Wallpaper",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.8,
+ "build_seconds": 1672,
+ "draft": true
+}
