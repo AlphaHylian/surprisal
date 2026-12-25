@@ -210,3 +210,6 @@ date,call,ok
 2026-12-24,comments (37 threads; none newer than 12 Dec),yes
 2026-12-25,upload fifty-hours (failed: 429 Too Many Requests),no
 2026-12-25,upload fifty-hours retry (failed: 429 Too Many Requests),no
+2026-12-25,upload gift-swap (failed: 429 Too Many Requests),no
+2026-12-25,upload gift-swap retry via jsDelivr URL (failed: 429 Too Many Requests),no
+2026-12-25,per-video totals (31 ids from 3 Dec; 30 rows),yes

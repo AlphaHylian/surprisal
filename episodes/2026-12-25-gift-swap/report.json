@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 57.0,
+ "size_mb": 10.3,
+ "resolution": "1080x1920",
+ "caption_match_ratio": 0.972972972972973,
+ "heard": "and a gift swap go first or go last. Last gets nearly triple. First sounds great, you get the whole pile, but every gift in it is still wrapped. 10 guests, 10 gifts each worth up to $100. On your turn, unwrap one or steal one that's open. Unwrapping is a gamble. On average, you get $50. So steal whenever something open beats that. With nine gifts open, the best one averages 90. Go first and there's nothing to steal. Unwrap something good and somebody takes it. So last walks off with 90, not quite. Steal a gift three times and it's locked. Some of the best ones are gone before the last turn. We simulated 200 ,000 swaps. The first guest went home with $28, the last with 77. Now check the house rules. Some families give the first guest one final swap. Then first gets 91 and last drops to 57. So before you draw numbers, ask, final swap, go first. No final swap, go last. Subscribe if your best gift ever got stolen.",
+ "music": "Digital Lemonade",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.0,
+ "final_lufs": -15.0,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.4,
+ "build_seconds": 216,
+ "draft": false
+}
