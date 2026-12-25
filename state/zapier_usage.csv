@@ -208,3 +208,5 @@ date,call,ok
 2026-12-23,upload zipper-merge (429),no
 2026-12-23,upload zipper-merge retry (429),no
 2026-12-24,comments (37 threads; none newer than 12 Dec),yes
+2026-12-25,upload fifty-hours (failed: 429 Too Many Requests),no
+2026-12-25,upload fifty-hours retry (failed: 429 Too Many Requests),no
