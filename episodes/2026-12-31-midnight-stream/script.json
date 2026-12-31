@@ -1,0 +1,82 @@
+{
+  "slug": "midnight-stream",
+  "format": "short",
+  "series": "tech",
+  "hook_style": "how-to",
+  "hook_type": "versus",
+  "angle": "versus hook, NORMAL-length arm (~2.8 s): midnight on TV or on a stream? one is half a minute late (HookText over an antenna TV at 0:00 with fireworks and a stream still counting 34); rule out: not your Wi-Fi, the wait is built in; step 1 a stream is cut into files of about 6 s; step 2 a file can't be sent until it's finished, and the player starts 3 files back = 18 s on purpose; step 3 an antenna has no files, a wave crosses 100 km in a third of a ms; step 4 measured, Super Bowl 2026: antenna 19 s, YouTube TV 53 s; re-hook: both are late, so what do you count down with?; step 5 your phone asks a time server; step 6 it times the round trip and adds half: 80 ms, off by at most 40 ms; payoff: count from the phone; CTA tied subscribe. New Year's Eve. Experiment: hook length (normal arm), speed 1.15.",
+  "title": "Midnight on TV or a stream? One is 34 seconds late",
+  "description": "A live stream isn't a flow, it's a list of small files, usually about 6 seconds each. A file can't be sent before it's finished, and the streaming standard tells players to start at least 3 files back, so 18 seconds of delay are there on purpose. At the 2026 Super Bowl, Stats Perform measured an antenna 19 seconds behind the field and YouTube TV 53 seconds behind: 34 seconds apart. For the countdown, use your phone's clock: it asks a time server, times the round trip and adds half, so an 80 millisecond round trip can't be off by more than 40.\n\nChecked in code (verify.py). Delays differ by service and country, and low-latency streams are faster. A phone's clock can drift a second or so between time checks. Sources: RFC 8216 (6.3.3), Apple's HLS authoring specification, TV Technology on the Stats Perform study, Wikipedia (Network Time Protocol), Android's time docs.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "Counting down to midnight with a stream? You'll be about half a minute late. Here's what to use instead.",
+  "tags": [
+    "new years eve",
+    "countdown",
+    "live stream delay",
+    "streaming latency",
+    "ntp",
+    "midnight",
+    "computer science",
+    "math",
+    "maths"
+  ],
+  "music": "chill-wave.mp3",
+  "speed": 1.15,
+  "facts_checked": [
+    "Players SHOULD NOT start less than three target durations from the end of a live playlist (https://datatracker.ietf.org/doc/html/rfc8216 section 6.3.3, fetched 2026-12-31)",
+    "Target durations SHOULD be 6 seconds (https://developer.apple.com/library/archive/documentation/General/Reference/HLSAuthoringSpec/Requirements.html, 7.5, fetched 2026-12-31)",
+    "Super Bowl LX average latency: over the air 19 s, cable 38, YouTube TV 53 (Stats Perform via https://www.tvtechnology.com/platform/study-ota-broadcasts-offered-lowest-latency-of-super-bowl-lx-feeds, fetched 2026-12-31)",
+    "NTP offset = ((t1-t0)+(t2-t3))/2, error is half the difference between the two directions (https://en.wikipedia.org/wiki/Network_Time_Protocol, fetched 2026-12-31)",
+    "Android sets its clock from a network time server (SNTP), about once a day (https://source.android.com/docs/core/connect/time/network-time-detection, fetched 2026-12-31)"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Midnight on TV, or on a stream? One is half a minute late.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Don't blame your Wi-Fi. A faster line won't fix it. The wait is built in."
+    },
+    {
+      "id": "chunks",
+      "say": "A stream doesn't flow. It's cut into little files, about 6 seconds each."
+    },
+    {
+      "id": "wait",
+      "say": "No file can be sent until it's finished. And your player starts 3 files back, so a hiccup won't freeze the picture. That's 18 seconds, on purpose."
+    },
+    {
+      "id": "antenna",
+      "say": "An antenna has no files to wait for. Its signal crosses 100 kilometers in a third of a millisecond."
+    },
+    {
+      "id": "measured",
+      "say": "At the 2026 Super Bowl, antenna viewers were 19 seconds behind the field. YouTube TV viewers, 53."
+    },
+    {
+      "id": "rehook",
+      "say": "So even TV is late. What do you count down with?"
+    },
+    {
+      "id": "phone",
+      "say": "Your phone. It asks a time server for the exact time."
+    },
+    {
+      "id": "half",
+      "say": "But the answer takes time to arrive. So your phone times the round trip, say 80 milliseconds, and adds half."
+    },
+    {
+      "id": "worst",
+      "say": "Even if all the delay was on one side, that's off by 40 milliseconds at most."
+    },
+    {
+      "id": "payoff",
+      "say": "So count down from your phone's clock, and let the stream catch up."
+    },
+    {
+      "id": "cta",
+      "say": "Subscribe if your neighbors always cheer first."
+    }
+  ]
+}

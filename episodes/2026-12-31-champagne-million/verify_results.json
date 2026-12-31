@@ -1,0 +1,13 @@
+{
+ "dissolved CO2 in the glass (g), 'three quarters of a gram'": 0.74,
+ "as gas (L), 'nearly 4 glasses' of 0.1 L": 3.9585,
+ "all of it as bubbles (millions)": 6.0482,
+ "after what never leaves (millions)": 4.3318,
+ "one fifth of that, 'about 870,000'": 866360.3439,
+ "naive / full-model million, '6 times too many'": 6.0482,
+ "twice as wide: bubbles divide by": 8.0,
+ "90% range (inputs varied)": [
+  517437,
+  1476013
+ ]
+}

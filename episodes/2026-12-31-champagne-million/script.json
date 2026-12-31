@@ -1,0 +1,82 @@
+{
+  "slug": "champagne-million",
+  "format": "short",
+  "series": "everyday",
+  "hook_style": "how-to",
+  "hook_type": "claim",
+  "angle": "claim hook, SHORT arm (under ~2.2 s): one glass of champagne makes a million bubbles (HookText over a fizzing flute); rule out: don't count them, at one a second you'd finish on January 12th, weigh the gas; step 1 a 100 mL glass holds 3/4 g of dissolved CO2; step 2 as gas that fills nearly 4 glasses; step 3 cut into half-millimetre bubbles = 6 million; re-hook: 6 times too many, where do the rest go?; step 4 some gas never leaves, 4.3 million; step 5 4 of 5 molecules slip off the surface with no bubble; step 6 a fifth = about 870,000; payoff: the physicist's full model says about a million; tip: tilt the glass, tens of thousands more; CTA checkable: twice as wide, how many? New Year's Eve. Experiment: hook length (short arm), speed 1.15.",
+  "title": "One glass of champagne makes a million bubbles",
+  "description": "How do you count the bubbles in a glass of champagne without counting? Weigh the gas. A 100 mL glass holds about 0.74 g of dissolved CO2 just after pouring, which would fill nearly 4 glasses as gas. Cut into bubbles half a millimeter wide, that's 6 million. But about 2 g per liter never comes out as bubbles, and around 80% of what does leave slips straight off the surface. That leaves roughly 870,000, close to the one million that physicist Gérard Liger-Belair gets with his full model (for a glass nobody drinks from).\n\nChecked in code (verify.py). The half-millimeter bubble is our round-number assumption; varying every input gives about 0.5 to 1.5 million. Sources: Liger-Belair, 'Six secrets of champagne' (Physics World); PLoS ONE 7(2): e30628; ACS Omega 2021 (PMC8047704); Compound Interest, 'The Chemistry of Champagne'.\n\nThe math behind real problems, twice a day. Subscribe and the next one finds you.\nFound an error? Comment and it gets pinned.\n#math #mathematics #shorts",
+  "social_caption": "One glass of champagne makes about a million bubbles. Here's how to count them without counting.",
+  "tags": [
+    "champagne",
+    "new years eve",
+    "bubbles",
+    "fermi estimate",
+    "carbon dioxide",
+    "physics",
+    "chemistry",
+    "math",
+    "maths"
+  ],
+  "music": "late-night-radio.mp3",
+  "speed": 1.15,
+  "facts_checked": [
+    "About one million bubbles likely to nucleate in a flute if 100 mL is poured straight down a vertical flute; tens of thousands more if poured down the wall of a tilted one (https://pmc.ncbi.nlm.nih.gov/articles/PMC8047704 and https://physicsworld.com/a/six-secrets-of-champagne/, fetched 2026-12-31)",
+    "7.4 g/L dissolved CO2 after pouring a flute, 100 mL poured (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0030628, fetched 2026-12-31)",
+    "Henry's constant for champagne about 2.1 g/L/bar at 10 C, so about 2.1 g/L can't leave into a CO2 bubble at 1 bar (PMC8047704)",
+    "About 20% of the CO2 leaves as bubbles, 80% by direct diffusion (https://www.compoundchem.com/2014/12/30/champagne/, fetched 2026-12-31; also reported in search results for Liger-Belair's work)",
+    "Bubble width 0.5 mm is an assumption, stated as such in the description; all arithmetic in verify.py"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "say": "One glass of champagne makes a million bubbles.",
+      "speed": 1.3
+    },
+    {
+      "id": "ruleout",
+      "say": "Don't count them. At one a second, you'd finish on January 12th. Weigh the gas instead."
+    },
+    {
+      "id": "gas",
+      "say": "Your glass holds three quarters of a gram of dissolved carbon dioxide."
+    },
+    {
+      "id": "litre",
+      "say": "Let it all out, and that gas would fill nearly 4 glasses."
+    },
+    {
+      "id": "divide",
+      "say": "Now cut it into bubbles half a millimeter wide. You get 6 million."
+    },
+    {
+      "id": "rehook",
+      "say": "That's 6 times too many. So where do the rest go?"
+    },
+    {
+      "id": "stay",
+      "say": "First, some gas never leaves. It stays dissolved, even when the wine goes flat. Now you're down to 4.3 million."
+    },
+    {
+      "id": "surface",
+      "say": "Then, the big leak. 4 out of 5 molecules slip straight off the surface, with no bubble at all."
+    },
+    {
+      "id": "result",
+      "say": "Keep the other fifth, and you have about 870,000."
+    },
+    {
+      "id": "payoff",
+      "say": "A champagne physicist ran the full model. His answer? About a million."
+    },
+    {
+      "id": "tilt",
+      "say": "Want more? Tilt the glass, and pour down the side. More gas survives, and you get tens of thousands extra."
+    },
+    {
+      "id": "cta",
+      "say": "Now make every bubble twice as wide. How many do you get?"
+    }
+  ]
+}

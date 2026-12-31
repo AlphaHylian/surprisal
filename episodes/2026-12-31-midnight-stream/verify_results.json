@@ -1,0 +1,10 @@
+{
+ "start 3 segments back (s)": 18,
+ "smallest possible delay (s), 'at least 18'": 18.0,
+ "mean delay, zero network time": 21.0,
+ "YouTube TV minus antenna, Super Bowl LX (s)": 34,
+ "radio wave over 100 km (ms), 'a third of a millisecond'": 0.3336,
+ "half of an 80 ms round trip (ms)": 40.0,
+ "worst error for any split of 80 ms (ms)": 39.9996,
+ "drift over 18 h at 20 ppm (s)": 1.3
+}
