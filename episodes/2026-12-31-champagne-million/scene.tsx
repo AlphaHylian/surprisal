@@ -32,13 +32,35 @@ const Flute: React.FC<{ x?: number; y?: number; s?: number; fizz?: number; rot?:
     );
   };
 
+/** A tilted flute: the wine's surface stays level, and bubbles rise straight up. */
+const Tilted: React.FC<{ rot: number; level: number }> = ({ rot, level }) => {
+  const t = useT();
+  const top = 80 + (1 - level) * 380;
+  return (
+    <At x={CX - 30} y={700} rotate={rot}>
+      <svg width={270} height={684} viewBox="0 0 300 760" style={{ overflow: "visible" }}>
+        <clipPath id="bowl"><path d="M 32 40 L 32 330 Q 40 505 150 520 Q 260 505 268 330 L 268 40 Z" /></clipPath>
+        <g clipPath="url(#bowl)"><g transform={`rotate(${-rot} 150 ${top})`}>
+          <rect x={-500} y={top} width={1300} height={1000} fill={C.amber} opacity={0.5} />
+          {Array.from({ length: 170 }, (_, i) => {
+            const p = (t * (0.28 + 0.3 * rnd(i, 2)) + rnd(i, 3)) % 1;
+            return <circle key={i} cx={-250 + 650 * rnd(i, 4)} cy={top + 8 + (1 - p) * 420} r={2.5 + 5.5 * p} fill="none" stroke={C.ink} strokeWidth={2.5} opacity={0.9} />;
+          })}
+        </g></g>
+        <path d="M 32 40 L 32 330 Q 40 510 150 522 Q 260 510 268 330 L 268 40" fill="none" stroke={C.ink} strokeWidth={7} strokeLinecap="round" />
+        <path d="M 150 522 L 150 725 M 65 730 L 235 730" stroke={C.ink} strokeWidth={9} strokeLinecap="round" />
+      </svg>
+    </At>
+  );
+};
+
 const HookBody: React.FC = () => {
   const at = useAt();
   const tM = at.word("million", 1, 1.3);
   return (<>
     <Riser to={tM} volume={0.45} />
     <HookText y={270} size={104}>{"1 glass =\n**1,000,000 bubbles**"}</HookText>
-    <Punch at={tM}><Flute y={790} s={0.98} fizz={110} /></Punch>
+    <Punch at={tM}><Flute y={775} s={0.96} fizz={110} /></Punch>
     <Sfx name="pack/cork" at={0.05} volume={0.6} />
   </>);
 };
@@ -203,8 +225,8 @@ const TiltBody: React.FC = () => {
   const lvl = tween(t, tP, tX, 0.15, 0.62);
   return (<>
     <Headline>Want more? Tilt it</Headline>
-    <Flute x={CX} y={690} s={0.9} rot={rot} fizz={Math.round(lvl * 80)} level={lvl} />
-    <At x={870} y={420}><Appear at={tP - 0.2} from="drop"><div style={{ transform: "rotate(-120deg)" }}><Emoji char="🍾" size={210} /></div></Appear></At>
+    <Tilted rot={rot} level={lvl} />
+    <At x={890} y={450}><Appear at={tP - 0.2} from="drop"><div style={{ transform: "rotate(-120deg)" }}><Emoji char="🍾" size={210} /></div></Appear></At>
     <At x={CX} y={1090}><Appear at={tX} from="up"><Text size={72} color={C.mint}>+ tens of thousands</Text></Appear></At>
   </>);
 };

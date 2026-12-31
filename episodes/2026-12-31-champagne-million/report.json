@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "warnings": [],
+ "duration_s": 52.5,
+ "size_mb": 3.8,
+ "resolution": "540x960",
+ "caption_match_ratio": 0.9823529411764705,
+ "heard": "One glass of champagne makes a million bubbles. Don't count them. At one a second you'd finish on January 12th. Way the gas instead. Your glass holds three quarters of a gram of dissolved carbon dioxide. Let it all out and that gas would fill nearly four glasses. Now cut it into bubbles half a millimeter wide. You get six million. That's six times too many. So where do the rest go? First some gas never leaves. It stays dissolved even when the wine goes flat. Now you're down to 4 .3 million. Then the big leak. Four out of five molecules slips straight off the surface with no bubble at all. Keep the other fifth and you have about 870 ,000. A champagne physicist ran the full model. His answer? About a million. Want more? Tilt the glass and pour down the side. More gas survives and you get tens of thousands extra. Now make every bubble twice as wide. How many do you get?",
+ "music": "Late Night Radio",
+ "music_gap_db": 8.0,
+ "speech_starts_at_s": 0.01,
+ "final_lufs": -14.9,
+ "voice_engine": "omnivoice",
+ "contact_sheet_every_s": 2.2,
+ "build_seconds": 1116,
+ "draft": true
+}
