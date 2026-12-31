@@ -214,3 +214,4 @@ date,call,ok
 2026-12-25,upload gift-swap retry via jsDelivr URL (failed: 429 Too Many Requests),no
 2026-12-25,per-video totals (31 ids from 3 Dec; 30 rows),yes
 2026-12-31,"per-video totals (6-31 Dec, whole channel; 50 rows)",yes
+2026-12-31,upload champagne-million (mqLZCd2mgLg; publishAt 10:00Z ok),yes
